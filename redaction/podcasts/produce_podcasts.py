@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
-ÇabukÇabuk Broadcast Audio Producer (v2 — Studio HD Voices & Verified Pronunciation)
-Generates <= 60s daily news flash podcasts with:
+ÇabukÇabuk Broadcast Audio Producer (v2.1 — Studio HD Voices, Verified Pronunciation & 1m30s Format)
+Generates <= 90s (1 min 30 s max) daily news flash podcasts with:
 - Next-gen HD French Multilingual neural voices (VivienneMultilingualNeural & RemyMultilingualNeural)
 - Natural human broadcast cadence (+0% to +5% max, never rushed)
 - Verified phonetic pronunciation map for African & international proper nouns
@@ -417,7 +417,7 @@ async def build_edition_podcast(ed_key, variant=0):
             print(f"[{ed_key}] rate={rate_str} -> estimated total duration = {est:.2f}s")
             chosen_clips = clips
             chosen_rate = rate_str
-            if est <= 58.8:
+            if est <= 88.5:
                 break
 
         opening = synth_opening_jingle(variant=variant)
@@ -439,8 +439,8 @@ async def build_edition_podcast(ed_key, variant=0):
                 cursor += 0.24
 
         total_sec = cursor + 1.45
-        if total_sec > 59.5:
-            total_sec = 59.5
+        if total_sec > 89.5:
+            total_sec = 89.5
         n_total = int(total_sec * SR)
 
         bg = synth_bg_music(total_sec, variant=variant)
@@ -500,7 +500,7 @@ async def build_edition_podcast(ed_key, variant=0):
         )
         final_dur = float(probe.stdout.strip())
         print(f"[{ed_key}] BUILT: {out_mp3} | rate={chosen_rate} | duration={final_dur:.2f}s | size={out_mp3.stat().st_size/1024:.1f} KB")
-        assert final_dur <= 60.0, f"Podcast exceeded 60s: {final_dur:.2f}s"
+        assert final_dur <= 90.0, f"Podcast exceeded 90s (1m30s): {final_dur:.2f}s"
         return {
             "edition": ed_key,
             "path": str(out_mp3),

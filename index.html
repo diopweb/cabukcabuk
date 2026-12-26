@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ÇabukÇabuk — Édition n° 03 · Samedi 26 décembre 2026</title>
-  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 03 illustrée du samedi 26 décembre 2026, archives Éditions n° 02 et n° 01, infographies et flashs podcasts HD d'une minute." />
+  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 03 illustrée du samedi 26 décembre 2026, archives Éditions n° 02 et n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -190,7 +190,7 @@
         <div class="hidden sm:flex items-center gap-4 text-xs text-[var(--muted-foreground)]">
           <div class="text-right">
             <div class="text-[var(--foreground)] font-medium">6 rôles en rédaction</div>
-            <div>4 journalistes · Rédac' chef · Dir. pub.</div>
+            <div>4 journalistes (3 art./éd.) · Rédac' chef · Dir. pub.</div>
           </div>
         </div>
       </div>
@@ -201,7 +201,7 @@
           <input
             id="search-input"
             type="search"
-            placeholder="Rechercher dans cette édition (ex. Tchad, Mohamed Mounir, AfroBasket, Mali, Ouganda)..."
+            placeholder="Rechercher un article (ex. Tchad, Ouganda, Mohamed Mounir, AfroBasket, Mali, Cédéao)..."
             class="w-full px-3 py-2 text-sm rounded-md border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] placeholder-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]"
           />
           <button
@@ -214,14 +214,14 @@
         </div>
       </div>
 
-      <!-- Primary Section Nav -->
-      <nav aria-label="Rubriques ÇabukÇabuk" class="flex items-center gap-5 overflow-x-auto whitespace-nowrap no-scrollbar -mb-px text-sm">
-        <button id="nav-all" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="all" aria-selected="true">À la Une</button>
-        <button id="nav-politique" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="politique-africaine" aria-selected="false">Politique africaine</button>
-        <button id="nav-culture" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="culture-divertissement" aria-selected="false">Culture &amp; Divertissement</button>
-        <button id="nav-sports" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="sports" aria-selected="false">Sports</button>
-        <button id="nav-tech" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="technologie" aria-selected="false">Technologie</button>
-        <button id="nav-redaction" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="redaction" aria-selected="false">Édito &amp; Coulisses PAD</button>
+      <!-- Primary Rubriques Menu -->
+      <nav aria-label="Menu des rubriques ÇabukÇabuk" class="flex items-center gap-5 overflow-x-auto whitespace-nowrap no-scrollbar -mb-px text-sm">
+        <button id="nav-all" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="all" aria-selected="true">À la Une</button>
+        <button id="nav-politique" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="politique-africaine" aria-selected="false">Politique <span class="nav-count px-1.5 py-0.5 rounded-full text-xs font-mono bg-[var(--secondary)] text-[var(--secondary-foreground)]" data-count-for="politique-africaine"></span></button>
+        <button id="nav-culture" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="culture-divertissement" aria-selected="false">Culture <span class="nav-count px-1.5 py-0.5 rounded-full text-xs font-mono bg-[var(--secondary)] text-[var(--secondary-foreground)]" data-count-for="culture-divertissement"></span></button>
+        <button id="nav-sports" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="sports" aria-selected="false">Sports <span class="nav-count px-1.5 py-0.5 rounded-full text-xs font-mono bg-[var(--secondary)] text-[var(--secondary-foreground)]" data-count-for="sports"></span></button>
+        <button id="nav-tech" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="technologie" aria-selected="false">Technologie <span class="nav-count px-1.5 py-0.5 rounded-full text-xs font-mono bg-[var(--secondary)] text-[var(--secondary-foreground)]" data-count-for="technologie"></span></button>
+        <button id="nav-redaction" type="button" class="tab-btn py-2.5 cursor-pointer inline-flex items-center gap-1.5" data-section="redaction" aria-selected="false">Édito &amp; PAD</button>
       </nav>
     </div>
   </header>
@@ -241,7 +241,7 @@
         <span id="filter-status-text" class="text-[var(--muted-foreground)] shrink-0"></span>
       </section>
 
-      <!-- Podcast Flash Audio Bar (<= 1 min) -->
+      <!-- Podcast Flash Audio Bar (<= 1 min 30) -->
       <section id="podcast-bar-section" aria-label="Podcast Flash Audio ÇabukÇabuk">
         <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3.5">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
@@ -256,7 +256,7 @@
               </button>
               <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
-                  <span class="uppercase tracking-wider font-semibold text-[var(--primary)]">Podcast · 1 min</span>
+                  <span class="uppercase tracking-wider font-semibold text-[var(--primary)]">Podcast · ≤ 1 min 30</span>
                   <span class="text-[var(--muted-foreground)]">·</span>
                   <span id="pod-duration-badge" class="text-[var(--muted-foreground)]">00:57</span>
                 </div>
@@ -292,7 +292,7 @@
               id="pod-scrubber"
               type="range"
               min="0"
-              max="60"
+              max="90"
               step="0.1"
               value="0"
               aria-label="Progression du podcast"
@@ -336,7 +336,7 @@
       </section>
 
       <!-- Edito Teaser -->
-      <section class="pt-4">
+      <section id="edito-teaser-section" class="pt-4">
         <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div class="space-y-1.5 max-w-3xl">
             <div id="edito-teaser-kicker" class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]"></div>
@@ -1708,8 +1708,34 @@
     };
 
     // App State (defaults to today's Edition 02!)
+    const RUBRIQUE_META = {
+      "politique-africaine": {
+        short: "Politique",
+        label: "Politique africaine",
+        desc: "Décryptages institutionnels, diplomatie, gouvernance et équilibres sécuritaires sur le continent."
+      },
+      "culture-divertissement": {
+        short: "Culture",
+        label: "Culture & Divertissement",
+        desc: "Musiques, cinéma, patrimoine, festivals et récits créatifs africains et internationaux."
+      },
+      "sports": {
+        short: "Sports",
+        label: "Sports",
+        desc: "Football, athlétisme, basketball et grandes compétitions africaines et mondiales."
+      },
+      "technologie": {
+        short: "Technologie",
+        label: "Technologie",
+        desc: "Startups, cybersécurité, IA, fintech et transformation numérique des services publics."
+      }
+    };
+
+    const EDITION_ORDER = Object.keys(EDITIONS);
+
     let state = {
       activeEditionId: "ed03",
+      activeArticleEditionId: "ed03",
       activeSection: "all",
       activeArticleId: null,
       activeChart: "foncier",
@@ -1738,9 +1764,44 @@
     const searchInput = document.getElementById("search-input");
     const btnToggleSearch = document.getElementById("btn-toggle-search");
     const padAuditTbody = document.getElementById("pad-audit-tbody");
+    const podcastBarSection = document.getElementById("podcast-bar-section");
+    const editoTeaserSection = document.getElementById("edito-teaser-section");
+    const btnBackFrontpage = document.getElementById("btn-back-frontpage");
+    const btnOpenEdito = document.getElementById("btn-open-edito");
 
-    function getEdition() {
-      return EDITIONS[state.activeEditionId];
+    function getEdition(edId) {
+      return EDITIONS[edId || state.activeEditionId];
+    }
+
+    function isRubriqueView() {
+      return Boolean(RUBRIQUE_META[state.activeSection]);
+    }
+
+    function getAllArticlesFlat() {
+      const list = [];
+      for (const edId of EDITION_ORDER) {
+        const ed = EDITIONS[edId];
+        if (!ed) continue;
+        for (const a of ed.articles) {
+          list.push({
+            ...a,
+            editionId: ed.id,
+            editionNumber: ed.number,
+            editionDateLong: ed.dateLong,
+            editionDateShort: ed.dateShort
+          });
+        }
+      }
+      return list;
+    }
+
+    function updateNavCounts() {
+      const all = getAllArticlesFlat();
+      document.querySelectorAll(".nav-count[data-count-for]").forEach((el) => {
+        const rub = el.dataset.countFor;
+        const n = all.filter((a) => a.rubrique === rub).length;
+        el.textContent = String(n);
+      });
     }
 
     function updateChrome() {
@@ -1751,6 +1812,11 @@
       document.getElementById("thread-edition-pill").textContent = ed.number;
       document.getElementById("thread-theme-text").textContent = ed.filConducteur;
       document.getElementById("footer-edition-label").textContent = `${ed.number} — ${ed.dateLong}`;
+
+      if (btnOpenEdito) {
+        btnOpenEdito.textContent = `Édito & PAD (${ed.articles.length}/${ed.articles.length})`;
+      }
+      updateNavCounts();
 
       document.getElementById("edito-teaser-kicker").textContent = `Édito du Directeur de publication · ${ed.number}`;
       document.getElementById("edito-teaser-title").textContent = `« ${ed.edito.titre} »`;
@@ -1774,23 +1840,172 @@
       });
     }
 
+    function matchesQuery(a, q) {
+      if (!q) return true;
+      const haystack = [
+        a.titre,
+        a.chapo,
+        a.rubriqueLabel,
+        a.editionNumber || "",
+        a.date || "",
+        ...a.motsCles,
+        ...a.essentiel.map((e) => e.label + " " + e.text),
+        ...a.sections.flatMap((s) => [s.heading, ...s.paragraphs])
+      ].join(" ").toLowerCase();
+      return haystack.includes(q);
+    }
+
     function getFilteredArticles() {
-      const ed = getEdition();
       const q = state.searchQuery.trim().toLowerCase();
-      return ed.articles.filter((a) => {
-        const matchSection = state.activeSection === "all" || a.rubrique === state.activeSection;
-        if (!matchSection) return false;
-        if (!q) return true;
-        const haystack = [
-          a.titre,
-          a.chapo,
-          a.rubriqueLabel,
-          ...a.motsCles,
-          ...a.essentiel.map((e) => e.label + " " + e.text),
-          ...a.sections.flatMap((s) => [s.heading, ...s.paragraphs])
-        ].join(" ").toLowerCase();
-        return haystack.includes(q);
+      if (isRubriqueView()) {
+        return getAllArticlesFlat().filter((a) => a.rubrique === state.activeSection && matchesQuery(a, q));
+      }
+      if (q) {
+        return getAllArticlesFlat().filter((a) => matchesQuery(a, q));
+      }
+      const ed = getEdition();
+      return ed.articles.map((a) => ({
+        ...a,
+        editionId: ed.id,
+        editionNumber: ed.number,
+        editionDateLong: ed.dateLong,
+        editionDateShort: ed.dateShort
+      }));
+    }
+
+    function bindArticleOpeners(rootEl = document) {
+      rootEl.querySelectorAll("[data-open-article]").forEach((el) => {
+        const open = () => openArticle(el.dataset.openArticle, el.dataset.openEdition || state.activeEditionId);
+        el.addEventListener("click", open);
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            open();
+          }
+        });
       });
+    }
+
+    function renderRubriqueView(filtered) {
+      const meta = RUBRIQUE_META[state.activeSection];
+      const edCount = new Set(filtered.map((a) => a.editionId)).size;
+
+      document.getElementById("thread-edition-pill").textContent = `Rubrique · ${meta.short}`;
+      document.getElementById("thread-theme-text").textContent = meta.desc;
+      filterStatusText.textContent = state.searchQuery.trim()
+        ? `${filtered.length} article${filtered.length > 1 ? "s" : ""} dans ${meta.short} pour « ${state.searchQuery.trim()} »`
+        : `${filtered.length} article${filtered.length > 1 ? "s" : ""} sur ${edCount} édition${edCount > 1 ? "s" : ""} · Tous validés PAD`;
+
+      if (podcastBarSection) podcastBarSection.classList.add("hidden");
+      if (editoTeaserSection) editoTeaserSection.classList.add("hidden");
+      secondarySection.classList.add("hidden");
+      dataSpotlightSection.classList.add("hidden");
+
+      if (filtered.length === 0) {
+        leadSlot.innerHTML = `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center space-y-2">
+            <div class="font-editorial text-lg font-bold">Aucun article trouvé dans la rubrique ${meta.label}</div>
+            <p class="text-sm text-[var(--muted-foreground)]">Essayez un autre mot-clé ou réinitialisez la recherche.</p>
+            <button type="button" id="btn-reset-empty" class="mt-2 px-4 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer">
+              Afficher toute la rubrique ${meta.short}
+            </button>
+          </div>
+        `;
+        const resetBtn = document.getElementById("btn-reset-empty");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => {
+            state.searchQuery = "";
+            searchInput.value = "";
+            render();
+          });
+        }
+        return;
+      }
+
+      leadSlot.innerHTML = `
+        <div class="space-y-6">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="space-y-1">
+              <div class="text-xs font-mono uppercase tracking-widest text-[var(--primary)] font-semibold">
+                Menu Rubrique · Toutes éditions confondues
+              </div>
+              <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-[var(--foreground)]">
+                ${meta.label}
+              </h1>
+              <p class="text-sm text-[var(--muted-foreground)]">
+                ${meta.desc}
+              </p>
+            </div>
+            <div class="flex items-center gap-2 shrink-0">
+              <span class="px-3 py-1.5 rounded-md bg-[var(--background)] border border-[var(--card-border)] text-xs font-mono font-semibold text-[var(--foreground)]">
+                ${filtered.length} article${filtered.length > 1 ? "s" : ""} · PAD ✓
+              </span>
+              <button type="button" id="btn-rubrique-home" class="px-3 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-semibold text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer">
+                ← À la Une
+              </button>
+            </div>
+          </div>
+
+          <div class="space-y-5">
+            ${filtered.map((a) => `
+              <article
+                class="card-interactive bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-6 cursor-pointer"
+                data-open-article="${a.id}"
+                data-open-edition="${a.editionId}"
+                tabindex="0"
+                role="button"
+                aria-label="Lire ${a.titre}"
+              >
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+                  <div class="md:col-span-4">
+                    <div class="rounded-lg overflow-hidden border border-[var(--card-border)]">
+                      ${renderEditorialArt(a.id)}
+                    </div>
+                  </div>
+                  <div class="md:col-span-8 flex flex-col justify-between gap-3">
+                    <div class="space-y-2.5">
+                      <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                        <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${a.editionNumber}</span>
+                        <span class="text-[var(--muted-foreground)]">${a.date}</span>
+                        <span class="text-[var(--muted-foreground)]">·</span>
+                        <span class="text-[var(--primary)] font-semibold">${a.placementShort}</span>
+                        <span class="text-[var(--muted-foreground)]">·</span>
+                        <span class="text-[var(--muted-foreground)]">${a.readingTime}</span>
+                        <span class="text-[var(--muted-foreground)]">·</span>
+                        <span class="text-[var(--success)] font-semibold">PAD ✓</span>
+                      </div>
+                      <h2 class="font-editorial text-xl sm:text-2xl font-bold leading-snug text-[var(--foreground)]">
+                        ${a.titre}
+                      </h2>
+                      <p class="text-sm sm:text-base text-[var(--muted-foreground)] leading-relaxed">
+                        ${a.chapo}
+                      </p>
+                    </div>
+                    <div class="pt-3 border-t border-[var(--card-border)] flex flex-wrap items-center justify-between gap-3 text-xs">
+                      <div class="flex flex-wrap items-center gap-2 text-[var(--muted-foreground)]">
+                        <span>Par ${a.auteur}</span>
+                        <span>·</span>
+                        <span class="font-mono text-[var(--foreground)] font-semibold">${a.keyMetric}</span>
+                      </div>
+                      <span class="font-semibold text-[var(--primary)] shrink-0">Lire l'article complet →</span>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            `).join("")}
+          </div>
+        </div>
+      `;
+
+      const backHome = document.getElementById("btn-rubrique-home");
+      if (backHome) {
+        backHome.addEventListener("click", () => {
+          state.activeSection = "all";
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      }
+      bindArticleOpeners(leadSlot);
     }
 
     function renderFrontpage() {
@@ -1802,20 +2017,25 @@
 
       const filtered = getFilteredArticles();
 
+      if (isRubriqueView()) {
+        renderRubriqueView(filtered);
+        return;
+      }
+
+      if (podcastBarSection) podcastBarSection.classList.remove("hidden");
+      if (editoTeaserSection) editoTeaserSection.classList.remove("hidden");
+
       if (state.searchQuery.trim()) {
-        filterStatusText.textContent = `${filtered.length} article${filtered.length > 1 ? "s" : ""} correspondant à « ${state.searchQuery.trim()} »`;
-      } else if (state.activeSection === "all") {
-        filterStatusText.textContent = "4 décryptages publiés · Tous validés PAD";
+        filterStatusText.textContent = `${filtered.length} article${filtered.length > 1 ? "s" : ""} (toutes éditions) pour « ${state.searchQuery.trim()} »`;
       } else {
-        const label = filtered[0] ? filtered[0].rubriqueLabel : state.activeSection;
-        filterStatusText.textContent = `Rubrique : ${label} · 1 décryptage publié`;
+        filterStatusText.textContent = `${ed.articles.length} articles publiés · Tous validés PAD`;
       }
 
       if (filtered.length === 0) {
         leadSlot.innerHTML = `
           <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center space-y-2">
-            <div class="font-editorial text-lg font-bold">Aucun article trouvé dans ${ed.number}</div>
-            <p class="text-sm text-[var(--muted-foreground)]">Essayez un autre mot-clé ou basculez vers l'autre édition.</p>
+            <div class="font-editorial text-lg font-bold">Aucun article trouvé</div>
+            <p class="text-sm text-[var(--muted-foreground)]">Essayez un autre mot-clé ou parcourez les rubriques du menu.</p>
             <button type="button" id="btn-reset-empty" class="mt-2 px-4 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer">
               Afficher toute l'édition
             </button>
@@ -1837,11 +2057,13 @@
 
       const lead = filtered[0];
       const rest = filtered.slice(1);
+      const isSearch = Boolean(state.searchQuery.trim());
 
       leadSlot.innerHTML = `
         <article
           class="card-interactive bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-7 cursor-pointer"
           data-open-article="${lead.id}"
+          data-open-edition="${lead.editionId}"
           tabindex="0"
           role="button"
           aria-label="Lire ${lead.titre}"
@@ -1849,6 +2071,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
             <div class="lg:col-span-7 space-y-3.5">
               <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                ${isSearch ? `<span class="px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${lead.editionNumber}</span>` : ""}
                 <span class="font-semibold text-[var(--primary)]">${lead.placement}</span>
                 <span class="text-[var(--muted-foreground)]">·</span>
                 <span class="text-[var(--muted-foreground)]">${lead.format} · ${lead.readingTime}</span>
@@ -1895,14 +2118,14 @@
 
       if (rest.length > 0) {
         secondarySection.classList.remove("hidden");
-        secondaryGridTitle.textContent =
-          state.activeSection === "all" && !state.searchQuery.trim()
-            ? `Dans ${ed.number} — Co-Une Magazine & Rubriques`
-            : "Autres résultats dans l'édition";
+        secondaryGridTitle.textContent = !isSearch
+          ? `Dans ${ed.number} — Co-Une Magazine & Rubriques`
+          : "Autres résultats (toutes éditions)";
         secondarySlot.innerHTML = rest.map((a) => `
           <article
             class="card-interactive bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 flex flex-col justify-between gap-4 cursor-pointer"
             data-open-article="${a.id}"
+            data-open-edition="${a.editionId}"
             tabindex="0"
             role="button"
             aria-label="Lire ${a.titre}"
@@ -1912,7 +2135,7 @@
                 ${renderEditorialArt(a.id)}
               </div>
               <div class="flex items-center justify-between gap-2 text-xs font-mono">
-                <span class="font-semibold text-[var(--primary)]">${a.placementShort}</span>
+                <span class="font-semibold text-[var(--primary)]">${isSearch ? `${a.editionNumber} · ${a.placementShort}` : a.placementShort}</span>
                 <span class="text-[var(--muted-foreground)]">${a.readingTime} · PAD ✓</span>
               </div>
               <h3 class="font-editorial text-xl font-bold leading-snug text-[var(--foreground)]">
@@ -1932,23 +2155,14 @@
         secondarySection.classList.add("hidden");
       }
 
-      if (state.activeSection === "all" && !state.searchQuery.trim()) {
+      if (!isSearch) {
         dataSpotlightSection.classList.remove("hidden");
         renderDataSpotlight();
       } else {
         dataSpotlightSection.classList.add("hidden");
       }
 
-      document.querySelectorAll("[data-open-article]").forEach((el) => {
-        const open = () => openArticle(el.dataset.openArticle);
-        el.addEventListener("click", open);
-        el.addEventListener("keydown", (e) => {
-          if (e.key === "Enter" || e.key === " ") {
-            e.preventDefault();
-            open();
-          }
-        });
-      });
+      bindArticleOpeners(viewFrontpage);
     }
 
     function renderDataSpotlight() {
@@ -1975,30 +2189,57 @@
       dataSpotlightBody.innerHTML = DATA_SPOTLIGHTS[state.activeChart]();
     }
 
-    function openArticle(articleId) {
+    function openArticle(articleId, editionId) {
       state.activeArticleId = articleId;
+      state.activeArticleEditionId = editionId || state.activeEditionId;
       render();
       window.scrollTo({ top: 0, behavior: "smooth" });
     }
 
+    function findActiveArticleContext() {
+      const targetEd = getEdition(state.activeArticleEditionId);
+      let idx = targetEd ? targetEd.articles.findIndex((a) => a.id === state.activeArticleId) : -1;
+      if (idx !== -1) {
+        return { ed: targetEd, a: targetEd.articles[idx], idx };
+      }
+      for (const edId of EDITION_ORDER) {
+        const ed = EDITIONS[edId];
+        idx = ed.articles.findIndex((a) => a.id === state.activeArticleId);
+        if (idx !== -1) {
+          state.activeArticleEditionId = ed.id;
+          return { ed, a: ed.articles[idx], idx };
+        }
+      }
+      return null;
+    }
+
     function renderReader() {
-      const ed = getEdition();
-      const idx = ed.articles.findIndex((a) => a.id === state.activeArticleId);
-      if (idx === -1) {
+      const ctx = findActiveArticleContext();
+      if (!ctx) {
         state.activeArticleId = null;
         renderFrontpage();
         return;
       }
-      const a = ed.articles[idx];
+      const { ed, a } = ctx;
       viewFrontpage.classList.add("hidden");
       viewRedaction.classList.add("hidden");
       viewReader.classList.remove("hidden");
       readingProgressWrap.classList.remove("hidden");
 
+      if (btnBackFrontpage) {
+        if (isRubriqueView()) {
+          btnBackFrontpage.textContent = `← Retour à la rubrique ${RUBRIQUE_META[state.activeSection].short}`;
+        } else if (state.activeSection === "redaction") {
+          btnBackFrontpage.textContent = "← Retour à l'Édito & PAD";
+        } else {
+          btnBackFrontpage.textContent = "← Retour à la Une ÇabukÇabuk";
+        }
+      }
+
       readerContent.innerHTML = `
         <header class="space-y-4 pb-6 border-b border-[var(--border)]">
           <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
-            <span class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">${a.rubriqueLabel}</span>
+            <button type="button" data-jump-rubrique="${a.rubrique}" class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold hover:opacity-90 cursor-pointer">${a.rubriqueLabel}</button>
             <span class="text-[var(--muted-foreground)]">${ed.number} · ${a.placement}</span>
             <span class="text-[var(--muted-foreground)]">·</span>
             <span class="text-[var(--muted-foreground)]">${a.format} · ${a.readingTime}</span>
@@ -2094,6 +2335,15 @@
         </details>
       `;
 
+      readerContent.querySelectorAll("[data-jump-rubrique]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeArticleId = null;
+          state.activeSection = btn.dataset.jumpRubrique;
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+
       readerContent.querySelectorAll(".kw-pill").forEach((pill) => {
         pill.addEventListener("click", () => {
           state.activeArticleId = null;
@@ -2106,20 +2356,28 @@
         });
       });
 
-      const prev = ed.articles[(idx - 1 + ed.articles.length) % ed.articles.length];
-      const next = ed.articles[(idx + 1) % ed.articles.length];
+      // Context-aware Prev/Next pagination (within rubrique across editions, or within edition)
+      const pool = isRubriqueView()
+        ? getAllArticlesFlat().filter((item) => item.rubrique === state.activeSection)
+        : ed.articles.map((item) => ({ ...item, editionId: ed.id, editionNumber: ed.number }));
+      const curIdx = Math.max(0, pool.findIndex((item) => item.id === a.id && item.editionId === ed.id));
+      const prev = pool[(curIdx - 1 + pool.length) % pool.length];
+      const next = pool[(curIdx + 1) % pool.length];
+      const prevLabel = isRubriqueView() ? prev.editionNumber : prev.rubriqueLabel;
+      const nextLabel = isRubriqueView() ? next.editionNumber : next.rubriqueLabel;
+
       readerPagination.innerHTML = `
-        <button type="button" data-jump="${prev.id}" class="text-left p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
-          <div class="text-xs font-mono text-[var(--muted-foreground)]">← Article précédent · ${prev.rubriqueLabel}</div>
+        <button type="button" data-jump="${prev.id}" data-jump-edition="${prev.editionId}" class="text-left p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">← Article précédent · ${prevLabel}</div>
           <div class="font-editorial text-sm font-bold mt-1 text-[var(--foreground)]">${prev.titre}</div>
         </button>
-        <button type="button" data-jump="${next.id}" class="text-left sm:text-right p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
-          <div class="text-xs font-mono text-[var(--muted-foreground)]">${next.rubriqueLabel} · Article suivant →</div>
+        <button type="button" data-jump="${next.id}" data-jump-edition="${next.editionId}" class="text-left sm:text-right p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">${nextLabel} · Article suivant →</div>
           <div class="font-editorial text-sm font-bold mt-1 text-[var(--foreground)]">${next.titre}</div>
         </button>
       `;
       readerPagination.querySelectorAll("[data-jump]").forEach((btn) => {
-        btn.addEventListener("click", () => openArticle(btn.dataset.jump));
+        btn.addEventListener("click", () => openArticle(btn.dataset.jump, btn.dataset.jumpEdition));
       });
 
       updateReadingProgress();
@@ -2172,7 +2430,7 @@
       `).join("");
 
       padAuditTbody.querySelectorAll("[data-audit-open]").forEach((btn) => {
-        btn.addEventListener("click", () => openArticle(btn.dataset.auditOpen));
+        btn.addEventListener("click", () => openArticle(btn.dataset.auditOpen, state.activeEditionId));
       });
     }
 
@@ -2287,9 +2545,9 @@
     });
 
     document.getElementById("btn-copy-summary").addEventListener("click", (e) => {
-      const ed = getEdition();
-      const a = ed.articles.find((item) => item.id === state.activeArticleId);
-      if (!a) return;
+      const ctx = findActiveArticleContext();
+      if (!ctx) return;
+      const { ed, a } = ctx;
       const text = [
         `ÇabukÇabuk (${ed.number}) — ${a.rubriqueLabel} (${a.date})`,
         a.titre,

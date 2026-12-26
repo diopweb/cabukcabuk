@@ -51,23 +51,25 @@ Chaque article suit un cycle strict matérialisé par les dossiers de `/home/ant
 
 1. **Conférence de rédaction (`conferences/`)**
    - Le **Directeur de publication** fixe les priorités stratégiques ou thématiques si besoin.
+   - Chaque **journaliste** (Sports, Politique africaine, Culture & Divertissement, Technologie) propose désormais **3 sujets/articles vérifiés par édition** (soit **12 propositions/articles par édition** au total sur les 4 rubriques).
    - Le **Rédacteur en chef** valide les sujets, définit l'angle, le format et la longueur cible, puis brieffe les journalistes concernés.
 2. **Rédaction (`brouillons/<rubrique>/`)**
-   - Le **journaliste** recherche, vérifie les faits et rédige le brouillon à partir du gabarit `templates/article.md` (`statut: brouillon`).
+   - Chaque **journaliste** recherche, vérifie les faits et rédige ses **3 articles** à partir du gabarit `templates/article.md` (`statut: brouillon`).
 3. **Relecture & Édition (`relecture/`)**
-   - Le **Rédacteur en chef** relit l'article : solidité de l'angle, exactitude factuelle, rythme digital, titraille, chapô, équilibre et conformité à la charte.
+   - Le **Rédacteur en chef** relit chaque article : solidité de l'angle, exactitude factuelle, rythme digital, titraille, chapô, équilibre et conformité à la charte.
    - Deux issues : renvoi au journaliste avec demandes précises de révision, ou passage en `validation/` (`statut: pret_pour_pad`).
 4. **Validation finale / Prêt à diffuser (`validation/` → `publies/`)**
    - Le **Directeur de publication** effectue le contrôle final : cohérence globale de l'édition, risques juridiques/diffamation, sensibilité politique/déontologique, qualité de la Une.
-   - Si validé, il appose son **PAD** (`statut: publie`, `pad_directeur: approuve`) et déplace l'article dans `publies/`.
+   - Si validé, il appose son **PAD** (`statut: publie`, `pad_directeur: approuve`) et déplace les articles dans `publies/`.
 
 ---
 
-## 4. Formats éditoriaux standards
+## 4. Formats éditoriaux & Audio standards
 
-| Format | Longueur cible | Usage |
+| Format | Longueur / Durée cible | Usage |
 |---|---|---|
 | **Flash / Brève enrichie** | 250 – 400 mots | Info chaude, annonce, résultat sportif, sortie |
 | **Article standard / Décryptage** | 500 – 850 mots | Format cœur du média : contexte + enjeux + 3 points clés |
 | **Grand format / Portrait / Dossier** | 1 000 – 1 500 mots | Enquête légère, dossier spécial, portrait fouillé |
-| **Newsletter / Une du jour** | Synthèse 4 rubriques | Édition quotidienne ou hebdomadaire assemblée par le Rédacteur en chef |
+| **Édition complète (4 rubriques)** | **3 articles par journaliste (12 articles)** | Édition quotidienne assemblée par le Rédacteur en chef jusqu'au PAD |
+| **Podcast Flash quotidien** | **1 min 30 s maximum (`≤ 90 s`)** | Synthèse audio HD (voix naturelles Vivienne & Rémy), musique de fond avec *ducking*, jingles inter-rubriques et prononciation des noms propres vérifiée à l'écoute |
