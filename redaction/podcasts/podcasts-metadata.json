@@ -1,0 +1,50 @@
+{
+  "ed03": {
+    "edition": "ed03",
+    "path": "/home/antigravity/redaction/podcasts/cabukcabuk-edition-03-2026-12-26.mp3",
+    "duration": 57.5,
+    "rate": "+0%",
+    "size_kb": 899.1,
+    "voices": "Vivienne & Rémy (Multilingual HD)",
+    "chapters": {
+      "intro": 1.4,
+      "actu1": 6.58,
+      "actu2": 18.17,
+      "actu3": 29.38,
+      "actu4": 42.09,
+      "outro": 51.33
+    }
+  },
+  "ed02": {
+    "edition": "ed02",
+    "path": "/home/antigravity/redaction/podcasts/cabukcabuk-edition-02-2026-12-25.mp3",
+    "duration": 58.46,
+    "rate": "+8%",
+    "size_kb": 914.1,
+    "voices": "Vivienne & Rémy (Multilingual HD)",
+    "chapters": {
+      "intro": 1.4,
+      "actu1": 9.14,
+      "actu2": 21.34,
+      "actu3": 31.44,
+      "actu4": 43.09,
+      "outro": 52.0
+    }
+  },
+  "ed01": {
+    "edition": "ed01",
+    "path": "/home/antigravity/redaction/podcasts/cabukcabuk-edition-01-2026-12-24.mp3",
+    "duration": 57.89,
+    "rate": "+0%",
+    "size_kb": 905.1,
+    "voices": "Vivienne & Rémy (Multilingual HD)",
+    "chapters": {
+      "intro": 1.4,
+      "actu1": 7.17,
+      "actu2": 19.92,
+      "actu3": 30.49,
+      "actu4": 41.78,
+      "outro": 51.02
+    }
+  }
+}

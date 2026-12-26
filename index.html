@@ -1,0 +1,2443 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ÇabukÇabuk — Édition n° 03 · Samedi 26 décembre 2026</title>
+  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 03 illustrée du samedi 26 décembre 2026, archives Éditions n° 02 et n° 01, infographies et flashs podcasts HD d'une minute." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root {
+      --background: #faf8f4;
+      --content: #faf8f4;
+      --card: #ffffff;
+      --sidebar: #f3efe7;
+      --border: #dfd9ce;
+      --card-border: #ebe6dc;
+      --foreground: #181715;
+      --muted-foreground: #5f5b53;
+      --placeholder: #8a8479;
+      --primary: #c8432b;
+      --primary-foreground: #ffffff;
+      --secondary: #efe9de;
+      --secondary-foreground: #2e2b26;
+      --link: #b83a24;
+      --success: #1f7a4c;
+      --chart-1: #c8432b;
+      --chart-2: #245f8c;
+      --chart-3: #c77d1a;
+      --chart-4: #1f7a4c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #141413;
+        --content: #141413;
+        --card: #1d1c1a;
+        --sidebar: #252420;
+        --border: #33312c;
+        --card-border: #2a2824;
+        --foreground: #f4f1ea;
+        --muted-foreground: #a8a296;
+        --placeholder: #7a746a;
+        --primary: #e05d44;
+        --primary-foreground: #ffffff;
+        --secondary: #2a2824;
+        --secondary-foreground: #e8e3d9;
+        --link: #f07b65;
+        --success: #4ade80;
+        --chart-1: #e05d44;
+        --chart-2: #5aa3d8;
+        --chart-3: #e5a340;
+        --chart-4: #4ade80;
+      }
+    }
+
+    .font-editorial {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua", serif;
+      letter-spacing: -0.015em;
+    }
+    .font-masthead {
+      font-family: Georgia, "Iowan Old Style", "Times New Roman", serif;
+      letter-spacing: -0.03em;
+    }
+    .editorial-rule {
+      border-top: 2px solid var(--foreground);
+    }
+    .article-prose p {
+      margin-bottom: 1.15rem;
+      line-height: 1.78;
+    }
+    .article-prose h2 {
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+      font-size: 1.35rem;
+      line-height: 1.3;
+      font-weight: 700;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      letter-spacing: -0.01em;
+    }
+    .tab-btn[aria-selected="true"] {
+      color: var(--foreground);
+      border-bottom: 2px solid var(--primary);
+      font-weight: 600;
+    }
+    .tab-btn[aria-selected="false"] {
+      color: var(--muted-foreground);
+      border-bottom: 2px solid transparent;
+    }
+    .tab-btn:hover {
+      color: var(--foreground);
+    }
+    .card-interactive {
+      transition: transform 180ms ease, border-color 180ms ease, background-color 180ms ease;
+    }
+    .card-interactive:hover {
+      transform: translateY(-2px);
+      border-color: var(--primary);
+    }
+    .photo-zoom {
+      transition: transform 360ms ease;
+    }
+    .card-interactive:hover .photo-zoom {
+      transform: scale(1.03);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased m-0 p-0">
+  <!-- Reading progress bar -->
+  <div id="reading-progress-wrap" class="fixed top-0 left-0 right-0 h-1 bg-[var(--border)] z-50 hidden">
+    <div id="reading-progress-bar" class="h-full bg-[var(--primary)] transition-all duration-100" style="width: 0%"></div>
+  </div>
+
+  <!-- Sticky Masthead & Nav -->
+  <header class="border-b border-[var(--border)] bg-[var(--background)] sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6">
+      <!-- Top utility bar with Edition Switcher -->
+      <div class="flex flex-wrap items-center justify-between gap-2 py-2 border-b border-[var(--card-border)] text-xs text-[var(--muted-foreground)]">
+        <div class="flex items-center gap-2 min-w-0">
+          <div class="inline-flex items-center rounded-md border border-[var(--border)] bg-[var(--card)] p-0.5" role="group" aria-label="Choisir l'édition">
+            <button
+              id="btn-ed-03"
+              type="button"
+              data-edition="ed03"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 03 · 26 déc.
+            </button>
+            <button
+              id="btn-ed-02"
+              type="button"
+              data-edition="ed02"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 02 · 25 déc.
+            </button>
+            <button
+              id="btn-ed-01"
+              type="button"
+              data-edition="ed01"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 01 · 24 déc.
+            </button>
+          </div>
+          <span id="header-date-label" class="hidden sm:inline truncate">Samedi 26 décembre 2026</span>
+        </div>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="btn-open-edito"
+            type="button"
+            class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-xs text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer"
+          >
+            Édito &amp; BAT (4/4)
+          </button>
+          <button
+            id="btn-toggle-search"
+            type="button"
+            aria-expanded="false"
+            aria-controls="search-drawer"
+            class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-xs text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer"
+          >
+            Rechercher
+          </button>
+        </div>
+      </div>
+
+      <!-- Masthead -->
+      <div class="py-3.5 sm:py-5 flex flex-col sm:flex-row sm:items-end sm:justify-between gap-2">
+        <button id="brand-home-btn" type="button" class="text-left group cursor-pointer focus:outline-none">
+          <div class="flex items-baseline gap-2.5">
+            <span class="font-masthead text-3xl sm:text-4xl font-bold text-[var(--foreground)] leading-none">
+              Çabuk<span class="text-[var(--primary)]">Çabuk</span>
+            </span>
+            <span id="masthead-badge" class="text-xs font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
+              Éd. 03 · BAT
+            </span>
+          </div>
+          <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
+            Informer vite, vérifier mieux, éclairer juste — Média digital panafricain &amp; international
+          </p>
+        </button>
+
+        <div class="hidden sm:flex items-center gap-4 text-xs text-[var(--muted-foreground)]">
+          <div class="text-right">
+            <div class="text-[var(--foreground)] font-medium">6 rôles en rédaction</div>
+            <div>4 journalistes · Rédac' chef · Dir. pub.</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible Search Bar -->
+      <div id="search-drawer" class="hidden pb-3">
+        <div class="flex items-center gap-2">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Rechercher dans cette édition (ex. Tchad, Mohamed Mounir, AfroBasket, Mali, Ouganda)..."
+            class="w-full px-3 py-2 text-sm rounded-md border border-[var(--border)] bg-[var(--card)] text-[var(--foreground)] placeholder-[var(--placeholder)] focus:outline-none focus:border-[var(--primary)]"
+          />
+          <button
+            id="btn-clear-search"
+            type="button"
+            class="px-3 py-2 text-xs rounded-md border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] cursor-pointer shrink-0"
+          >
+            Effacer
+          </button>
+        </div>
+      </div>
+
+      <!-- Primary Section Nav -->
+      <nav aria-label="Rubriques ÇabukÇabuk" class="flex items-center gap-5 overflow-x-auto whitespace-nowrap no-scrollbar -mb-px text-sm">
+        <button id="nav-all" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="all" aria-selected="true">À la Une</button>
+        <button id="nav-politique" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="politique-africaine" aria-selected="false">Politique africaine</button>
+        <button id="nav-culture" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="culture-divertissement" aria-selected="false">Culture &amp; Divertissement</button>
+        <button id="nav-sports" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="sports" aria-selected="false">Sports</button>
+        <button id="nav-tech" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="technologie" aria-selected="false">Technologie</button>
+        <button id="nav-redaction" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="redaction" aria-selected="false">Édito &amp; Coulisses BAT</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-8">
+    <!-- FRONT PAGE VIEW -->
+    <div id="view-frontpage" class="space-y-8">
+      <!-- Edition Thread Strip -->
+      <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--card-border)] text-xs">
+        <div class="flex items-center gap-2 min-w-0">
+          <span id="thread-edition-pill" class="font-mono uppercase tracking-wider font-semibold px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">
+            Édition n° 03
+          </span>
+          <span id="thread-theme-text" class="text-[var(--muted-foreground)] truncate"></span>
+        </div>
+        <span id="filter-status-text" class="text-[var(--muted-foreground)] shrink-0"></span>
+      </section>
+
+      <!-- Podcast Flash Audio Bar (<= 1 min) -->
+      <section id="podcast-bar-section" aria-label="Podcast Flash Audio ÇabukÇabuk">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 sm:p-5 space-y-3.5">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="flex items-center gap-3 min-w-0">
+              <button
+                id="pod-play-btn"
+                type="button"
+                aria-label="Lire ou mettre en pause le flash audio"
+                class="w-11 h-11 rounded-full bg-[var(--primary)] text-[var(--primary-foreground)] flex items-center justify-center shrink-0 hover:opacity-90 transition-opacity cursor-pointer font-bold text-sm"
+              >
+                ▶
+              </button>
+              <div class="min-w-0">
+                <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                  <span class="uppercase tracking-wider font-semibold text-[var(--primary)]">Podcast · 1 min</span>
+                  <span class="text-[var(--muted-foreground)]">·</span>
+                  <span id="pod-duration-badge" class="text-[var(--muted-foreground)]">00:57</span>
+                </div>
+                <div id="pod-title" class="font-editorial text-base sm:text-lg font-bold text-[var(--foreground)] truncate"></div>
+                <div id="pod-subtitle" class="text-xs text-[var(--muted-foreground)] truncate"></div>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 shrink-0">
+              <button
+                id="pod-speed-btn"
+                type="button"
+                class="px-2.5 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs font-mono text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer"
+                title="Changer la vitesse de lecture"
+              >
+                1×
+              </button>
+              <a
+                id="pod-download-link"
+                href="#"
+                download="cabukcabuk-flash.mp3"
+                class="px-3 py-1.5 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs text-[var(--foreground)] hover:border-[var(--primary)] transition-colors"
+              >
+                MP3 ↓
+              </a>
+            </div>
+          </div>
+
+          <!-- Progress Scrubber -->
+          <div class="flex items-center gap-3">
+            <span id="pod-time-cur" class="text-xs font-mono tabular-nums text-[var(--muted-foreground)] w-10">00:00</span>
+            <input
+              id="pod-scrubber"
+              type="range"
+              min="0"
+              max="60"
+              step="0.1"
+              value="0"
+              aria-label="Progression du podcast"
+              class="w-full accent-[var(--primary)] cursor-pointer"
+            />
+            <span id="pod-time-tot" class="text-xs font-mono tabular-nums text-[var(--muted-foreground)] w-10 text-right">00:57</span>
+          </div>
+
+          <!-- Clickable Chapter Chips -->
+          <div id="pod-chapters" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap no-scrollbar pt-0.5"></div>
+          <audio id="pod-audio" preload="metadata" class="hidden"></audio>
+        </div>
+      </section>
+
+      <!-- Lead Story -->
+      <section id="lead-story-slot"></section>
+
+      <!-- Secondary Grid -->
+      <section id="secondary-grid-section" class="pt-6 editorial-rule">
+        <div class="flex items-center justify-between mb-5 gap-2">
+          <h2 id="secondary-grid-title" class="text-xs font-mono uppercase tracking-widest font-semibold text-[var(--muted-foreground)]"></h2>
+          <span class="text-xs text-[var(--muted-foreground)] hidden sm:inline">Cliquez sur un papier pour ouvrir le décryptage complet</span>
+        </div>
+        <div id="secondary-grid-slot" class="grid grid-cols-1 md:grid-cols-3 gap-6"></div>
+      </section>
+
+      <!-- Interactive Data Spotlight -->
+      <section id="data-spotlight-section" class="pt-6 border-t border-[var(--border)]">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-6">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-[var(--card-border)]">
+            <div>
+              <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]">
+                L'édition en chiffres vérifiés
+              </div>
+              <h2 id="data-spotlight-heading" class="font-editorial text-xl font-bold mt-0.5 text-[var(--foreground)]"></h2>
+            </div>
+            <div id="data-spotlight-tabs" class="flex items-center gap-1.5 overflow-x-auto whitespace-nowrap no-scrollbar" role="tablist"></div>
+          </div>
+          <div id="data-spotlight-body" class="pt-5"></div>
+        </div>
+      </section>
+
+      <!-- Edito Teaser -->
+      <section class="pt-4">
+        <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
+          <div class="space-y-1.5 max-w-3xl">
+            <div id="edito-teaser-kicker" class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]"></div>
+            <h3 id="edito-teaser-title" class="font-editorial text-lg font-bold text-[var(--foreground)]"></h3>
+            <p id="edito-teaser-excerpt" class="text-sm text-[var(--muted-foreground)] leading-relaxed"></p>
+          </div>
+          <button
+            id="btn-read-full-edito"
+            type="button"
+            class="px-4 py-2.5 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold shrink-0 hover:opacity-90 transition-opacity cursor-pointer"
+          >
+            Lire l'édito &amp; voir les BAT →
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <!-- ARTICLE READER VIEW -->
+    <article id="view-reader" class="hidden max-w-3xl mx-auto">
+      <div class="flex flex-wrap items-center justify-between gap-3 pb-4 mb-6 border-b border-[var(--border)]">
+        <button
+          id="btn-back-frontpage"
+          type="button"
+          class="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--foreground)] hover:text-[var(--primary)] cursor-pointer"
+        >
+          ← Retour à la Une ÇabukÇabuk
+        </button>
+        <div class="flex items-center gap-2 text-xs">
+          <span class="text-[var(--muted-foreground)] hidden sm:inline">Taille du texte</span>
+          <button id="btn-font-dec" type="button" class="px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] cursor-pointer" aria-label="Réduire la taille du texte">A−</button>
+          <button id="btn-font-inc" type="button" class="px-2 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] cursor-pointer" aria-label="Agrandir la taille du texte">A+</button>
+          <button id="btn-copy-summary" type="button" class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] hover:border-[var(--primary)] cursor-pointer">
+            Copier l'essentiel
+          </button>
+        </div>
+      </div>
+
+      <div id="reader-content"></div>
+      <div id="reader-pagination" class="mt-10 pt-6 border-t border-[var(--border)] grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
+    </article>
+
+    <!-- EDITO & BAT AUDIT VIEW -->
+    <section id="view-redaction" class="hidden space-y-8">
+      <div class="flex items-center justify-between pb-4 border-b border-[var(--border)]">
+        <button
+          id="btn-redaction-back"
+          type="button"
+          class="text-xs font-semibold text-[var(--foreground)] hover:text-[var(--primary)] cursor-pointer"
+        >
+          ← Retour à la Une ÇabukÇabuk
+        </button>
+        <span id="redaction-bat-date" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
+      </div>
+
+      <!-- Full Edito Card -->
+      <div id="full-edito-slot" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-6 sm:p-8 max-w-4xl"></div>
+
+      <!-- 6-Agent Newsroom Organigramme -->
+      <div class="space-y-4">
+        <div>
+          <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]">Organisation éditoriale</div>
+          <h2 class="font-editorial text-xl font-bold text-[var(--foreground)] mt-1">
+            La rédaction ÇabukÇabuk — 6 rôles et un circuit strict de validation
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono uppercase text-[var(--primary)] font-semibold">Direction</div>
+            <div class="font-editorial text-lg font-bold mt-0.5">Directeur de publication</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
+              Garant de la ligne éditoriale, de la déontologie et de la sécurisation juridique. Contrôle final des 4 papiers et délivrance du Bon à Tirer (BAT).
+            </p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono uppercase text-[var(--primary)] font-semibold">Encadrement</div>
+            <div class="font-editorial text-lg font-bold mt-0.5">Rédacteur en chef</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
+              Anime la conférence de rédaction, attribue les angles et longueurs cibles, vérifie chaque chiffre/citation ligne par ligne et propose la hiérarchie de Une.
+            </p>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">Rubrique 01 · Une</div>
+            <div class="font-semibold text-sm mt-1">Journaliste Politique africaine</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Institutions, successions, diplomatie, organisations régionales et pluralisme strict.</p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">Rubrique 02 · Co-Une</div>
+            <div class="font-semibold text-sm mt-1">Journaliste Culture &amp; Divertissement</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Cinéma, musique, biennales, patrimoine Unesco, diasporas et industries créatives.</p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">Rubrique 03</div>
+            <div class="font-semibold text-sm mt-1">Journaliste Sports</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Football africain, athlétisme mondial, gouvernance sportive et relève continentale.</p>
+          </div>
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">Rubrique 04</div>
+            <div class="font-semibold text-sm mt-1">Journaliste Technologie</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Startups, fintech, cybersécurité mobile, télécoms, IA et souveraineté numérique.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- BAT Audit Table -->
+      <div class="space-y-3">
+        <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]">Traçabilité éditoriale</div>
+        <h2 id="bat-audit-heading" class="font-editorial text-xl font-bold text-[var(--foreground)]"></h2>
+        <div class="overflow-x-auto bg-[var(--card)] border border-[var(--border)] rounded-xl">
+          <table class="w-full text-left border-collapse text-xs">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)] font-mono uppercase">
+                <th class="p-3.5">Placement</th>
+                <th class="p-3.5">Rubrique &amp; Titre</th>
+                <th class="p-3.5">Statut BAT</th>
+                <th class="p-3.5">Arbitrages clés (Direction &amp; Rédac' chef)</th>
+              </tr>
+            </thead>
+            <tbody id="bat-audit-tbody" class="divide-y divide-[var(--card-border)]"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-[var(--border)] mt-12 bg-[var(--card)]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[var(--muted-foreground)]">
+      <div>
+        <span class="font-masthead font-bold text-base text-[var(--foreground)]">Çabuk<span class="text-[var(--primary)]">Çabuk</span></span>
+        <span class="mx-2">·</span>
+        <span id="footer-edition-label">Édition n° 02 — Vendredi 25 décembre 2026</span>
+      </div>
+      <div>
+        Rédaction 4 rubriques · Fact-checking Rédacteur en chef · Bon à Tirer Directeur de publication
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const EDITIONS = {
+      ed03: {
+      "id": "ed03",
+      "number": "Édition n° 03",
+      "badge": "Éd. 03 · BAT",
+      "dateLong": "Samedi 26 décembre 2026",
+      "dateShort": "26/12/2026",
+      "filConducteur": "Résilience et réinvention : du lac Tchad à Yaoundé, de la Nubie à Bamako",
+      "edito": {
+            "titre": "Dire le réel avec dignité, sans céder au vacarme",
+            "excerpt": "Résilience et réinvention : de l'attaque meurtrière de Ligui 3 au lac Tchad à l'hommage à Mohamed Mounir, de l'AfroBasket féminin 2027 à Yaoundé au guichet foncier numérique malien.",
+            "paragraphs": [
+                  "Avec cette <strong>Édition n° 03 du samedi 26 décembre 2026</strong>, <strong>ÇabukÇabuk</strong> aborde l'actualité du week-end sous le signe de la <strong>résilience et de la réinvention</strong>, tout en réaffirmant une règle cardinale de notre métier : <strong>la justesse du ton face aux drames comme face aux promesses</strong>.",
+                  "En <strong>Une</strong>, l'attaque meurtrière de Ligui 3, qui coûte la vie à 56 soldats tchadiens dans la province du Lac, exige rigueur et retenue. Nous nous tenons au plus près des faits vérifiés : distinguer clairement les pertes officiellement reconnues par l'état-major tchadien des bilans infligés aux assaillants revendiqués sans vérification indépendante, replacer cet assaut dans la durée d'une crise sécuritaire cyclique, et ne jamais oublier les civils pris en étau autour du lac Tchad.",
+                  "En <strong>Co-Une Magazine</strong>, nous rendons hommage à Mohamed Mounir — « Al-Malik » —, une voix nubienne et égyptienne qui a su transformer le déracinement en langage commun, du cinéma de Youssef Chahine jusqu'à la place Tahrir. Enfin, nos rubriques <strong>Sports</strong> (l'attribution de l'AfroBasket féminin 2027 à Yaoundé) et <strong>Technologie</strong> (le guichet foncier numérique malien, observé sans complaisance) confirment notre cap : diversifier les terrains, les disciplines et les regards d'un numéro à l'autre. Bonne lecture sur <strong>ÇabukÇabuk</strong>."
+            ]
+      },
+      "defaultChart": "foncier",
+      "charts": [
+            {
+                  "id": "foncier",
+                  "label": "Foncier & Justice (Mali)"
+            },
+            {
+                  "id": "tchad",
+                  "label": "Lac Tchad · Repères"
+            },
+            {
+                  "id": "afrobasket",
+                  "label": "AfroBasket 2027"
+            }
+      ],
+      "articles": [
+            {
+                  "id": "tchad",
+                  "placement": "À LA UNE · OUVERTURE INFO",
+                  "placementShort": "Une (Info)",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Décryptage",
+                  "readingTime": "4 min",
+                  "date": "26 décembre 2026",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Tchad : 56 soldats tués à Ligui 3, le lac Tchad sous haute tension",
+                  "chapo": "L'armée tchadienne a subi un lourd revers à Ligui 3, dans la province du Lac, près de la frontière nigérienne. Selon le bilan officiel relayé ce 26 décembre 2026, 56 militaires ont été tués et 145 blessés. Ce nouvel assaut rappelle la persistance d'une insurrection cyclique dans le bassin du lac Tchad, malgré les offensives menées par N'Djamena.",
+                  "keyMetric": "56 tués",
+                  "keyMetricLabel": "Bilan officiel tchadien · 145 blessés (Ligui 3)",
+                  "motsCles": [
+                        "Tchad",
+                        "Ligui 3",
+                        "lac Tchad",
+                        "Boko Haram",
+                        "Mahamat Idriss Déby Itno",
+                        "ISWAP",
+                        "JAS",
+                        "sécurité",
+                        "Afrique centrale"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Lourd bilan officiel",
+                              "text": "selon l'état-major tchadien, 56 soldats ont été tués et 145 blessés après cinq heures de combats ; l'armée affirme avoir tué plus de 200 combattants de Boko Haram."
+                        },
+                        {
+                              "label": "N'Djamena et Paris en ligne",
+                              "text": "le maréchal Mahamat Idriss Déby Itno promet de poursuivre la traque, tandis qu'Emmanuel Macron a condamné l'attaque le 25 décembre sur X."
+                        },
+                        {
+                              "label": "Crise sécuritaire cyclique",
+                              "text": "après Bohoma (2020), Barkaram (2024) et Barka Tolorom (mai 2026), les factions JAS et ISWAP maintiennent la pression sur l'armée et les civils."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Cinq heures de combats à Ligui 3 et un bilan très lourd",
+                              "paragraphs": [
+                                    "L'attaque a visé une patrouille de routine des forces tchadiennes dans la zone de Ligui 3, dans la province du Lac, près de la frontière avec le Niger. Selon les informations officielles relayées ce samedi 26 décembre 2026 par APAnews, les affrontements se sont étirés sur environ cinq heures, témoignant de l'intensité de l'engagement sur cette ligne frontalière.",
+                                    "Le bilan communiqué par l'état-major général des armées et le porte-parole de l'armée, le général Chanane Issakha Acheikh, fait état de 56 soldats tchadiens tués et de 145 blessés, dont trois graves.",
+                                    "Face à ces pertes sévères dans ses propres rangs, l'armée affirme avoir tué plus de 200 combattants de Boko Haram, dont quatre hauts responsables, et avoir mis l'ennemi en déroute. Comme souvent sur un théâtre d'opérations aussi enclavé, ces pertes infligées aux assaillants reposent uniquement sur le bilan militaire officiel, sans vérification indépendante.",
+                                    "À N'Djamena, le président tchadien, le maréchal Mahamat Idriss Déby Itno, a promis de poursuivre les opérations et la traque contre Boko Haram.",
+                                    "Sur le plan diplomatique, le président français Emmanuel Macron a condamné l'attaque dès vendredi 25 décembre sur le réseau social X. « Le terrorisme frappe à nouveau le Tchad », a-t-il écrit, ajoutant : « La France condamne fermement cette attaque de Boko Haram et se tient aux côtés du peuple tchadien », avant d'adresser sa solidarité aux familles et aux blessés."
+                              ]
+                        },
+                        {
+                              "heading": "Bohoma, Barkaram, Barka Tolorom : une crise cyclique",
+                              "paragraphs": [
+                                    "L'attaque de Ligui 3 s'ajoute à une longue séquence de revers meurtriers dans la province du Lac, qui illustre la difficulté d'éradiquer durablement l'insurrection malgré des campagnes militaires d'envergure.",
+                                    "En mars 2020, l'assaut contre la base de Bohoma avait coûté la vie à près d'une centaine de soldats tchadiens. Quatre ans et demi plus tard, le 27 octobre 2024, une attaque visant la position de Barkaram avait tué une quarantaine de militaires, déclenchant l'opération Haskanite.",
+                                    "À la clôture annoncée de cette offensive en février 2025, l'état-major tchadien avait revendiqué la neutralisation de 297 combattants de Boko Haram, contre un bilan officiel de 24 militaires et de trois civils tchadiens tués.",
+                                    "Le répit n'a toutefois été que temporaire. Dans la nuit du 4 au 5 mai 2026, une attaque à Barka Tolorom avait fait 23 morts et 26 blessés parmi les militaires, conduisant les autorités à décréter trois jours de deuil national et vingt jours d'état d'urgence dans la province du Lac.",
+                                    "Cette capacité de résurgence s'explique notamment par la présence, dans le bassin du lac Tchad, de deux factions rivales : Jama'atu Ahlis Sunna Lidda'awati wal-Jihad (JAS) et l'État islamique en Afrique de l'Ouest (ISWAP). Leur implantation durable dans cette zone frontalière complique la sécurisation des positions militaires comme des axes de patrouille."
+                              ]
+                        },
+                        {
+                              "heading": "Des civils pris en étau et une traque relancée",
+                              "paragraphs": [
+                                    "Au-delà du lourd tribut militaire, cette instabilité chronique pèse directement sur les populations de la province du Lac. Pêcheurs, agriculteurs, éleveurs et commerçants vivent sous la menace constante des enlèvements, des pillages et des restrictions de déplacement, qui fragilisent au quotidien les activités économiques du bassin.",
+                                    "À chaque flambée de violence, le même dilemme sécuritaire resurgit : sécuriser un territoire frontalier étendu tout en permettant aux habitants de circuler et de travailler. Entre Bohoma, Barkaram, Barka Tolorom et désormais Ligui 3, les coups portés aux forces régulières rappellent la capacité d'adaptation des groupes armés dans cette zone.",
+                                    "Alors que le maréchal Mahamat Idriss Déby Itno promet de maintenir la pression militaire après Ligui 3, le dispositif sécuritaire tchadien se retrouve de nouveau à l'épreuve. Pour N'Djamena, le défi dépasse la seule riposte immédiate : il s'agit de briser un cycle où ni les offensives revendiquées ni les mesures d'urgence n'ont suffi, jusqu'ici, à empêcher le retour d'attaques d'ampleur contre les patrouilles et les habitants du lac Tchad."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews — « Tchad : 56 soldats et plus de 200 combattants de Boko Haram tués dans la province du Lac » (26 déc. 2026)",
+                              "url": "https://fr.apanews.net/news/tchad-56-soldats-et-plus-de-200-combattants-de-boko-haram-tues-dans-la-province-du-lac/"
+                        },
+                        {
+                              "label": "APAnews — « Tchad : Déby promet de poursuivre la traque de Boko Haram après la mort de 56 soldats » (26 déc. 2026)",
+                              "url": "https://fr.apanews.net/news/tchad-deby-promet-de-poursuivre-la-traque-de-boko-haram-apres-la-mort-de-56-soldats/"
+                        },
+                        {
+                              "label": "APAnews — « Tchad/Attaque de Ligui 3 : Emmanuel Macron rassure le Tchad du soutien de la France » (26 déc. 2026)",
+                              "url": "https://fr.apanews.net/security/tchad-attaque-de-ligui-3-emmanuel-macron-rassure-le-tchad-du-soutien-de-la-france/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Attribution stricte des bilans militaires officiels (état-major / général Chanane Issakha Acheikh), distinction explicite des pertes ennemies revendiquées (>200 à Ligui 3, 297 Haskanite) sans vérification indépendante ; aucune date non sourcée inventée.",
+                        "redacteur": "Scission du paragraphe sur les bilans pour détacher visuellement la nuance déontologique ; vérification des précédents (Bohoma, Barkaram, Barka Tolorom) et citations exactes d'Emmanuel Macron. Confirmé en Une.",
+                        "directeur": "BAT accordé (publie). Neutralité exemplaire sur les bilans de guerre (titre centré sur les 56 soldats reconnus par l'état-major). Ultime micro-précision chronologique appliquée : « Quatre ans et demi plus tard » entre mars 2020 et octobre 2024."
+                  }
+            },
+            {
+                  "id": "mounir",
+                  "placement": "CO-UNE · OUVERTURE MAGAZINE",
+                  "placementShort": "Co-Une Magazine",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Décryptage",
+                  "readingTime": "4 min",
+                  "date": "26 décembre 2026",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Mohamed Mounir : l'héritage d'« Al-Malik », de la Nubie à Tahrir",
+                  "chapo": "Disparu à 72 ans fin décembre 2026, le chanteur égyptien Mohamed Mounir laisse une empreinte à part dans la chanson égyptienne et sur le continent africain. Né en Nubie près d'Assouan, celui que l'on surnommait « Al-Malik » — le Roi — a transformé le déracinement en force musicale, du film Le Destin de Youssef Chahine jusqu'aux chants de la place Tahrir en 2011.",
+                  "keyMetric": "72 ans",
+                  "keyMetricLabel": "Disparition de « Al-Malik » · Né en 1954 près d'Assouan",
+                  "motsCles": [
+                        "Mohamed Mounir",
+                        "Al-Malik",
+                        "Égypte",
+                        "Nubie",
+                        "Assouan",
+                        "Youssef Chahine",
+                        "place Tahrir",
+                        "musique égyptienne"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une matrice nubienne vivante",
+                              "text": "né en 1954 près d'Assouan et déplacé vers Le Caire lors de la construction du haut barrage, il a irrigué toute son œuvre de sa culture d'origine."
+                        },
+                        {
+                              "label": "Deux chansons devenues emblèmes civiques",
+                              "text": "« Alli Sotak Bel Ghona » pour Le Destin de Youssef Chahine et « Ezzay », reprise sur la place Tahrir en 2011."
+                        },
+                        {
+                              "label": "Un artiste fédérateur",
+                              "text": "entre mélancolie, contestation, fête et espoir, sa voix a réuni étudiants, intellectuels, jeunes contestataires et familles."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "La Nubie en héritage, du déracinement au Caire",
+                              "paragraphs": [
+                                    "On l'appelait « Al-Malik » — le Roi, ou encore le King. Pourtant, la singularité de Mohamed Mounir ne tient pas à une posture distante, mais à une blessure fondatrice convertie en chant. Né en 1954 dans un village nubien près d'Assouan, dans le sud de l'Égypte, le futur chanteur connaît très tôt l'épreuve du déracinement.",
+                                    "Sa jeunesse est marquée par le déplacement de sa famille vers Le Caire, au moment de la construction du haut barrage d'Assouan et de la submersion de villages nubiens. Cet exil intérieur aurait pu le réduire au silence ou à la seule nostalgie. Il en fait au contraire le socle vibrant de son identité artistique.",
+                                    "Tout au long de son parcours, la Nubie ne reste jamais un décor figé ni un simple souvenir d'enfance. Elle demeure une matrice musicale et culturelle vivante, qui traverse toute son œuvre et lui confère une couleur immédiatement reconnaissable dans le paysage musical égyptien.",
+                                    "En portant la mémoire du Sud jusqu'au cœur du Caire, Mohamed Mounir a refusé l'effacement : il a inscrit la culture nubienne au centre de la chanson égyptienne, reliant l'Égypte urbaine à un horizon pleinement africain."
+                              ]
+                        },
+                        {
+                              "heading": "De Youssef Chahine à Tahrir, une voix civique",
+                              "paragraphs": [
+                                    "Si la disparition à 72 ans de Mohamed Mounir — annoncée fin décembre et saluée par La Presse de Tunisie le 24 décembre 2026 — suscite une telle émotion, c'est aussi parce que son répertoire a accompagné des moments charnières de la conscience collective égyptienne.",
+                                    "Avec « Alli Sotak Bel Ghona », écrite pour Le Destin du cinéaste Youssef Chahine, sa voix épouse le grand écran pour porter un manifeste limpide : un appel à faire entendre sa voix et à défendre la liberté de création. Dans cette rencontre entre le cinéma et la chanson, l'art ne sert plus seulement à divertir ; il s'affirme comme un espace de dignité et de résistance face à l'enfermement.",
+                                    "En 2011, cette portée civique s'incarne dans la rue. Sur la place Tahrir, les manifestants reprennent « Ezzay », faisant du titre l'expression musicale d'une génération en quête de changement. Du cinéma à la place publique, un même fil relie ces deux chansons emblématiques : sans jamais s'enfermer dans un slogan figé, « Al-Malik » a donné aux aspirations de son temps un langage musical capable de dire le doute, l'exigence et l'élan vers l'avenir."
+                              ]
+                        },
+                        {
+                              "heading": "L'art rare de rassembler, et ce qui demeure",
+                              "paragraphs": [
+                                    "Peu d'artistes parviennent à traverser les frontières sociales et générationnelles sans perdre leur singularité. Mohamed Mounir y a excellé en refusant d'opposer des registres que l'on croit souvent inconciliables. Chez lui, la contestation côtoie la fête, et la mélancolie n'efface jamais l'espoir.",
+                                    "Cette alchimie explique la largeur exceptionnelle de son public. Il était écouté avec la même ferveur par les étudiants, les intellectuels et les jeunes contestataires que par les familles. Là résidait la véritable royauté d'« Al-Malik » : une autorité culturelle bâtie non sur la division, mais sur la capacité rare à faire chanter ensemble des mondes différents, sans jamais diluer son exigence artistique.",
+                                    "C'est aussi ce qui explique l'écho durable de sa voix hors de son pays natal. Entre le sud nubien et la métropole du Caire, entre la mémoire d'un territoire submergé et l'élan d'une jeunesse tournée vers l'avenir, son répertoire incarne un pont rare entre l'Égypte, le monde arabe et le continent africain.",
+                                    "Au lendemain de sa disparition, son héritage continue donc de résonner comme une boussole vivante. Alors que de nouvelles générations de créateurs cherchent comment conjuguer ancrage local, liberté de ton et souffle collectif, la trajectoire de Mohamed Mounir rappelle qu'une mémoire déplacée peut devenir le rythme partagé de tout un peuple."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "La Presse de Tunisie (Asma Drissi) — « Décès de Mohamed Mounir : Le King singulier de la chanson égyptienne » (24 déc. 2026)",
+                              "url": "https://www.lapresse.tn/2026/12/24/deces-de-mohamed-mounir-le-king-singulier-de-la-chanson-egyptienne/"
+                        },
+                        {
+                              "label": "APAnews — Fil d'actualité du 21 décembre 2026 confirmant le décès à 72 ans de Mohamed Mounir.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Portrait-hommage analytique strictement cadré sur la veille vérifiée : zéro extrapolation biographique (aucune date de décès au jour près, aucune cause ni autre œuvre ajoutée de mémoire).",
+                        "redacteur": "Micro-retouches de fluidité (« du film Le Destin » dans le chapô, scission du 3e paragraphe mobile-first) ; discipline anti-extrapolation irréprochable. Confirmé en Co-Une Magazine.",
+                        "directeur": "BAT accordé (publie) en l'état. Très belle tenue littéraire et diversité de format pour l'ouverture magazine du week-end."
+                  }
+            },
+            {
+                  "id": "afrobasket",
+                  "placement": "RUBRIQUE SPORTS",
+                  "placementShort": "Sports",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Décryptage",
+                  "readingTime": "4 min",
+                  "date": "26 décembre 2026",
+                  "auteur": "Journaliste Sports",
+                  "titre": "AfroBasket féminin 2027 : le Cameroun hôte d'un choc continental",
+                  "chapo": "Annoncée par la Fédération camerounaise de basketball le 24 décembre 2026, l'attribution de la 28e édition de l'AfroBasket féminin ramène la compétition à Yaoundé du 23 juillet au 1er août 2027. Pour son troisième accueil en douze ans, le Cameroun s'offre un plateau déjà relevé, entre la rivalité Nigeria–Sénégal et la percée du Soudan du Sud.",
+                  "keyMetric": "3e accueil",
+                  "keyMetricLabel": "Yaoundé 2027 (23 juil. – 1er août) · Après 2015 et 2021",
+                  "motsCles": [
+                        "AfroBasket féminin 2027",
+                        "Cameroun",
+                        "Yaoundé",
+                        "basketball africain",
+                        "Nigeria",
+                        "Sénégal",
+                        "Soudan du Sud",
+                        "Mali"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Yaoundé pour la 3e fois",
+                              "text": "après 2015 et 2021, le Palais polyvalent des sports accueillera la 28e édition du 23 juillet au 1er août 2027."
+                        },
+                        {
+                              "label": "Cinq qualifiés connus",
+                              "text": "Nigeria (tenant du titre), Mali, Soudan du Sud, Sénégal et Cameroun (pays hôte) ; éliminatoires en mai et juin 2027 pour les autres nations."
+                        },
+                        {
+                              "label": "Hiérarchie sous pression",
+                              "text": "le Sénégal (11 sacres) reste en tête du palmarès devant le Nigeria (7 trophées), mais le Soudan du Sud bouscule les géants."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Yaoundé, capitale familière du basketball féminin africain",
+                              "paragraphs": [
+                                    "Le rendez-vous est officiel. Mercredi 24 décembre 2026, la Fédération camerounaise de basketball (FECABASKET) a annoncé sur ses réseaux sociaux la désignation du Cameroun comme pays hôte de la 28e édition de l'AfroBasket féminin. Le tournoi se disputera du 23 juillet au 1er août 2027 sur le parquet du Palais polyvalent des sports de Yaoundé.",
+                                    "Ce choix confirme l'ancrage particulier de la capitale camerounaise dans le basketball africain. En douze ans, Yaoundé va accueillir la compétition continentale pour la troisième fois, après les éditions de 2015 et de 2021. Rares sont les enceintes africaines à bénéficier d'une telle continuité organisationnelle.",
+                                    "Mais ce retour a aussi une forte charge émotionnelle pour le pays hôte. En 2015, devant son public, la sélection camerounaise avait atteint la finale avant de s'incliner face au Sénégal. Six ans plus tard, en 2021, le tournoi organisé à Yaoundé avait cette fois couronné le Nigeria aux dépens du Mali. Revenir au Palais polyvalent des sports offre donc au Cameroun l'occasion de transformer son expérience logistique en véritable élan sportif."
+                              ]
+                        },
+                        {
+                              "heading": "Nigeria, Sénégal, Mali, Soudan du Sud : un choc déjà annoncé",
+                              "paragraphs": [
+                                    "À près de sept mois de l'entre-deux initial, l'affiche de Yaoundé 2027 a déjà fière allure. Cinq sélections sont d'ores et déjà assurées de participer au tournoi : le Nigeria, tenant du titre, le Mali, finaliste en 2025, le Soudan du Sud, le Sénégal et le Cameroun en tant que pays hôte.",
+                                    "Au sommet, le duel à distance entre les deux géants historiques du continent structure toute la compétition. Avec onze sacres au compteur, le Sénégal demeure la nation la plus titrée de l'histoire de l'AfroBasket féminin. Mais le Nigeria, fort de sept trophées, impose aujourd'hui sa cadence sur le continent.",
+                                    "L'édition 2025, disputée à Abidjan, en Côte d'Ivoire, du 26 juillet au 3 août 2025, a rappelé cette solidité nigériane : en finale, les tenantes du titre ont dominé le Mali (78–64) pour décrocher leur septième couronne, rééditant le scénario de la finale de 2021 déjà remportée à Yaoundé face aux mêmes adversaires.",
+                                    "Pourtant, le tournoi abidjanais a aussi montré que la hiérarchie continentale n'est plus figée. Dans la petite finale, le Soudan du Sud a créé la sensation en arrachant la troisième place face au Sénégal sur le fil (66–65). Un écart d'un point qui résume le resserrement du haut niveau africain et place les Sud-Soudanaises parmi les équipes les plus attendues au Cameroun."
+                              ]
+                        },
+                        {
+                              "heading": "Cap sur mai–juin 2027 : éliminatoires, revanches et pression populaire",
+                              "paragraphs": [
+                                    "Avant de poser les valises à Yaoundé, la route vers le tournoi passera par les éliminatoires programmés en mai et juin 2027. Ces fenêtres qualificatives détermineront les autres nations appelées à rejoindre le quintette déjà qualifié, juste avant le sprint final menant à l'ouverture du 23 juillet.",
+                                    "D'ici là, chaque cador aborde le rendez-vous camerounais avec une équation précise. Le Nigeria retrouvera un parquet de Yaoundé qui lui avait souri en 2021, avec l'ambition de défendre sa couronne et de se rapprocher encore du record historique sénégalais. Le Mali, battu en finale en 2021 comme en 2025, cherchera enfin à franchir la dernière marche face à sa bête noire.",
+                                    "Pour le Sénégal, l'enjeu sera double : protéger son statut de référence historique et effacer le revers d'un point subi contre le Soudan du Sud à Abidjan. De leur côté, les Sud-Soudanaises auront à cœur de confirmer que leur podium abidjanais n'était pas un coup d'éclat isolé.",
+                                    "Quant au Cameroun, poussé par la ferveur du Palais polyvalent des sports, il devra répondre à une attente populaire immédiate — et prouver que le retour à domicile peut, douze ans après la finale de 2015, relancer ses ambitions continentales."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews — « Afrobasket féminin 2027 : le Cameroun désigné pays hôte » (26 déc. 2026)",
+                              "url": "https://fr.apanews.net/sport/afrobasket-feminin-2027-le-cameroun-designe-pays-hote/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Exactitude complète des dates (24 déc. 2026, mai–juin 2027, 23 juil.–1er août 2027, Abidjan 2025), scores (78–64, 66–65) et palmarès (11 et 7 sacres) ; zéro nom ou statistique extrapolé.",
+                        "redacteur": "Fact-checking intégralement conforme ; scission du dernier paragraphe pour isoler la chute sur les ambitions camerounaises à domicile.",
+                        "directeur": "BAT accordé (publie) en l'état. Excellent renouvellement sportif vers le basketball féminin en Afrique centrale après le football (Éd. 01) et l'athlétisme (Éd. 02)."
+                  }
+            },
+            {
+                  "id": "mali",
+                  "placement": "RUBRIQUE TECHNOLOGIE",
+                  "placementShort": "Technologie",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Décryptage",
+                  "readingTime": "4 min",
+                  "date": "26 décembre 2026",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Mali : un guichet numérique pour désengorger les litiges fonciers",
+                  "chapo": "Au Mali, le foncier engorge la justice. Jeudi 24 décembre 2026, les autorités ont présenté en Conseil des ministres un guichet numérique, foncier.finances.ml, ouvert à Bamako et dans neuf cercles. Un pari technologique ambitieux, mais muet sur les délais et son déploiement national.",
+                  "keyMetric": "40 % à 90 %",
+                  "keyMetricLabel": "Part du foncier dans les affaires judiciaires & administratives (CNDH)",
+                  "motsCles": [
+                        "Mali",
+                        "titres fonciers",
+                        "e-gouvernance",
+                        "foncier.finances.ml",
+                        "justice",
+                        "CNDH",
+                        "CNT",
+                        "numérique"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Guichet ciblé",
+                              "text": "foncier.finances.ml permet aux particuliers et entreprises de déposer et suivre leurs demandes de titres fonciers à Bamako et dans neuf cercles."
+                        },
+                        {
+                              "label": "Justice engorgée",
+                              "text": "selon la CNDH (rapport 2025) citant le ministère de la Justice, le foncier pèse près de 40 % des affaires judiciaires et jusqu'à 90 % des contentieux administratifs."
+                        },
+                        {
+                              "label": "Zones d'ombre",
+                              "text": "aucun délai de traitement ni calendrier d'extension nationale n'a été communiqué."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Ce que change concrètement le portail foncier.finances.ml",
+                              "paragraphs": [
+                                    "Présenté jeudi 24 décembre 2026 en Conseil des ministres, selon une dépêche d'APAnews publiée le 25 décembre, le guichet numérique foncier.finances.ml ouvre un nouveau chapitre dans la dématérialisation des services publics au Mali. Son fonctionnement vise un usage direct : particuliers et entreprises peuvent déposer à distance leur demande de titre foncier — le document officiel qui sécurise juridiquement la propriété d'une parcelle — et suivre en ligne l'avancement de leur dossier.",
+                                    "Les pièces justificatives à fournir varient toutefois selon le statut administratif des terrains concernés, ce qui implique que la complexité juridique de chaque parcelle reste au cœur de la procédure. Pour l'heure, la plateforme ne couvre pas tout le territoire. Elle est opérationnelle dans le district de Bamako et dans neuf cercles : Koulikoro, Kati, Ségou, Mopti, Sikasso, Bougouni, Ouélessébougou, Fana et Dioïla.",
+                                    "Les objectifs affichés par les autorités sont clairs : faciliter les démarches administratives, accroître la transparence du traitement des dossiers et réduire les incertitudes pour les citoyens comme pour les investisseurs. En substituant un suivi en ligne à une partie des déplacements physiques, l'outil ambitionne d'abord de rendre le parcours d'une demande plus lisible."
+                              ]
+                        },
+                        {
+                              "heading": "Derrière l'outil numérique, une justice asphyxiée par le foncier",
+                              "paragraphs": [
+                                    "Si ce portail dépasse le stade d'une simple modernisation technique, c'est en raison de l'ampleur de la crise foncière dans les tribunaux maliens. Selon le rapport annuel 2025 de la Commission nationale des droits de l'Homme (CNDH), qui cite des données du ministère de la Justice, les contentieux fonciers représenteraient près de 40 % des affaires soumises aux juridictions judiciaires — chargées notamment des litiges civils ou pénaux entre particuliers — et jusqu'à 90 % devant les juridictions administratives, qui tranchent les conflits impliquant l'administration.",
+                                    "Ce poids écrasant éclaire l'enjeu économique et social du numérique public. Pour un ménage qui cherche à sécuriser un terrain comme pour un investisseur qui planifie un projet, l'opacité d'une procédure ou l'incertitude sur le statut administratif d'une parcelle peuvent rapidement déboucher sur des conflits durables devant les tribunaux. Lorsque jusqu'à neuf contentieux administratifs sur dix touchent au foncier, c'est toute la relation quotidienne entre les citoyens, les acteurs économiques et l'administration qui se retrouve grippée.",
+                                    "Le lancement de foncier.finances.ml s'articule ainsi avec un volet institutionnel récent. Le 22 octobre 2026, le Conseil national de Transition (CNT) avait adopté un texte organisant un pôle judiciaire spécialisé en matière foncière. Sur le papier, la stratégie combine donc deux leviers : plus de traçabilité en amont grâce au guichet en ligne, et une justice dédiée en aval lorsque les différends persistent."
+                              ]
+                        },
+                        {
+                              "heading": "Et après ? Délais, couverture et gouvernance sous surveillance",
+                              "paragraphs": [
+                                    "La mise en service d'une plateforme ne suffit toutefois pas, à elle seule, à résoudre des dysfonctionnements profonds de gouvernance foncière. Le communiqué du Conseil des ministres laisse d'ailleurs deux zones d'ombre majeures.",
+                                    "D'abord, aucune indication n'a été fournie sur les délais de traitement des dossiers déposés via foncier.finances.ml. Or, pour les usagers, la crédibilité d'un service numérique se mesure moins à la facilité du dépôt qu'à la prévisibilité de la réponse : sans engagement clair, le risque est de voir l'attente simplement déplacée du guichet physique vers un écran de suivi, sans résoudre les blocages d'instruction en coulisses.",
+                                    "Ensuite, aucun calendrier de déploiement dans les autres localités du pays n'a été annoncé. Cantonné à Bamako et à neuf cercles, l'outil laisse pour l'instant le reste du territoire hors de son périmètre.",
+                                    "En 2027, l'impact réel de la réforme se jugera donc sur des preuves tangibles : des délais d'instruction publiés, une extension progressive au-delà du district de Bamako et des neuf cercles déjà couverts, et, aux côtés du pôle judiciaire spécialisé, un reflux concret des litiges fonciers devant les tribunaux maliens."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews — « Mali : les demandes de titres fonciers désormais accessibles en ligne » (25 déc. 2026)",
+                              "url": "https://fr.apanews.net/news/mali-les-demandes-de-titres-fonciers-desormais-accessibles-en-ligne/"
+                        },
+                        {
+                              "label": "Conseil des ministres du 24 déc. 2026 · Rapport annuel 2025 CNDH (données ministère de la Justice) · Texte CNT du 22 oct. 2026 (cités par APAnews).",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Orthographe vérifiée des neuf cercles maliens, vulgarisation des statistiques CNDH 2025 / Justice (40 % / 90 %) et distance analytique sur les deux angles morts (délais et calendrier national).",
+                        "redacteur": "Vérification intégrale de l'URL foncier.finances.ml, des chiffres et du calendrier CNT ; finition typographique presse homogène.",
+                        "directeur": "BAT accordé (publie) en l'état. Indépendance éditoriale rigoureuse face au communiqué gouvernemental et bel élargissement vers l'e-gouvernance."
+                  }
+            }
+      ]
+},
+      ed02: {
+        id: "ed02",
+        number: "Édition n° 02",
+        badge: "Éd. 02 · BAT",
+        dateLong: "Vendredi 25 décembre 2026",
+        dateShort: "25/12/2026",
+        filConducteur: "Succession, records, récits et boucliers : l'Afrique à l'heure des bascules",
+        edito: {
+          titre: "Garder la tête froide face aux bascules",
+          excerpt: "Précision factuelle, recul critique et équilibre déontologique : de la succession sensible en Ouganda à la souveraineté culturelle à l'Unesco, de l'athlétisme mondial à la cybersécurité mobile au Nigeria.",
+          paragraphs: [
+            "Pour ce deuxième numéro de <strong>ÇabukÇabuk</strong>, publié en ce vendredi 25 décembre 2026, la rédaction change d'horizon géographique et thématique sans rien céder sur sa boussole : <strong>précision factuelle, recul critique et équilibre déontologique</strong>.",
+            "Notre <strong>Une</strong> se tourne vers l'Afrique de l'Est, où la question de la succession de Yoweri Museveni en Ouganda franchit un cap sensible à l'horizon 2031. Sur un dossier aussi chargé, notre devoir n'est ni d'anticiper ni de dramatiser : maintenir le conditionnel tant qu'une décision interne n'est pas officialisée, citer les réserves du parti au pouvoir comme les critiques documentées, et éclairer les équilibres réels du pays.",
+            "En <strong>Co-Une Magazine</strong>, le bilan culturel 2026 montre un continent qui ne veut plus seulement créer, mais aussi maîtriser ses marchés, ses récits et son patrimoine — de Marrakech à Dakar, de Bamako à l'Unesco, où nous traitons la controverse autour du zellige avec une stricte neutralité. Enfin, l'athlétisme mondial (neuf nations africaines mises en lumière par World Athletics) et la cybersécurité mobile au Nigeria complètent ce numéro placé sous le signe des bascules : politiques, culturelles, sportives et numériques. Bonne lecture sur <strong>ÇabukÇabuk</strong>."
+          ]
+        },
+        defaultChart: "truecaller",
+        charts: [
+          { id: "truecaller", label: "Cybersécurité Nigeria" },
+          { id: "athletisme", label: "Pistes 2026 (World Athletics)" },
+          { id: "patrimoine", label: "Culture & Unesco 2026" }
+        ],
+        articles: [
+          {
+            id: "ouganda",
+            placement: "À LA UNE · OUVERTURE INFO",
+            placementShort: "Une (Info)",
+            rubrique: "politique-africaine",
+            rubriqueLabel: "Politique africaine",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "25 décembre 2026",
+            auteur: "Journaliste Politique africaine",
+            titre: "Ouganda : Muhoozi Kainerugaba, la succession qui divise pour 2031",
+            chapo: "En Ouganda, l'après-Yoweri Museveni s'accélère fin 2026. Le Comité exécutif central du NRM, le parti au pouvoir, aurait soutenu cette semaine le fils du président et chef des forces armées, Muhoozi Kainerugaba, pour la présidentielle de 2031. Une étape non officialisée qui cristallise déjà résistances politiques, opposition d'une partie de la jeunesse et vives critiques sur ses méthodes.",
+            keyMetric: "40+ ans",
+            keyMetricLabel: "Pouvoir de Yoweri Museveni (depuis 1986)",
+            motsCles: ["Ouganda", "Yoweri Museveni", "Muhoozi Kainerugaba", "NRM", "présidentielle 2031", "Mugisha Muntu", "Bobi Wine", "Afrique de l'Est"],
+            essentiel: [
+              { label: "Feu vert au conditionnel", text: "réuni mardi à Entebbe, le Comité exécutif central du NRM aurait soutenu Muhoozi Kainerugaba (52 ans) pour 2031, sans confirmation officielle et avant ratification de la Conférence nationale." },
+              { label: "Profil controversé", text: "selon APAnews, le chef des forces armées cristallise les critiques après l'arrestation de Mugisha Muntu et ses menaces et déclarations polémiques en ligne." },
+              { label: "Succession contestée", text: "après plus de quarante ans de présidence Museveni, une transmission familiale du pouvoir suscite l'opposition de figures politiques et de jeunes Ougandais." }
+            ],
+            sections: [
+              {
+                heading: "Entebbe : un soutien décisif mais encore non officiel",
+                paragraphs: [
+                  "Après plus de quatre décennies à la tête de l'Ouganda, l'ombre de la succession de Yoweri Museveni se précise. Arrivé au pouvoir en 1986 en tant qu'ancien chef de guérilla après le renversement de Milton Obote, le chef de l'État voit la question de son héritage politique s'accélérer au cœur même de son appareil partisan.",
+                  "Selon plusieurs médias cités par APAnews, le Comité exécutif central du Mouvement de résistance nationale (NRM), le parti au pouvoir, aurait apporté son soutien cette semaine à Muhoozi Kainerugaba en vue de l'élection présidentielle de 2031. Âgé de 52 ans, le fils du président occupe aujourd'hui le poste stratégique de chef des forces armées.",
+                  "La décision aurait été arrêtée mardi lors d'une réunion à la résidence présidentielle d'Entebbe. Elle demeure toutefois entourée de prudence institutionnelle. Le porte-parole du NRM, Emmanuel Dombo, a bien confirmé la tenue de cette rencontre, mais s'est gardé de confirmer tout aval en faveur de Muhoozi Kainerugaba.",
+                  "Emmanuel Dombo a précisé que Yoweri Museveni communiquerait d'abord les conclusions de la réunion aux autres instances du parti. En parallèle, deux sources proches du dossier — dont un participant à la rencontre d'Entebbe — ont confirmé à plusieurs médias le soutien exprimé par le Comité exécutif central.",
+                  "Même si ce signal interne venait à être officialisé, il ne vaudrait pas investiture définitive. Cette décision devrait encore être ratifiée par la Conférence nationale du parti, étape politique décisive dans l'équilibre interne du mouvement présidentiel."
+                ]
+              },
+              {
+                heading: "Ascension militaire, arrestations et polémiques en ligne",
+                paragraphs: [
+                  "Déjà considéré comme l'une des personnalités les plus puissantes d'Ouganda après son père, Muhoozi Kainerugaba s'appuie sur son poids au sein de l'appareil sécuritaire. D'après la dépêche d'APAnews, il a mis à profit ses fonctions de chef militaire pour renforcer son influence, écarter des rivaux potentiels et isoler ses détracteurs.",
+                  "Cette montée en puissance s'accompagne de séquences très critiquées. La semaine dernière, rapporte APAnews, il a ordonné l'arrestation de l'ancien chef militaire et opposant politique Mugisha Muntu, soupçonné d'implication dans des « activités subversives ». Mugisha Muntu s'était illustré par ses critiques publiques contre le gouvernement et contre Muhoozi Kainerugaba.",
+                  "Ses prises de parole sur les réseaux sociaux nourrissent également la controverse, en Ouganda comme au-delà de ses frontières. APAnews rappelle que ses publications ont notamment comporté des menaces de décapitation visant le principal opposant ougandais, Bobi Wine.",
+                  "Il avait aussi suscité la controverse en évoquant en ligne une invasion du Kenya voisin — des propos qu'il avait ensuite présentés comme une plaisanterie malvenue.",
+                  "Un autre épisode, survenu l'an dernier sur le réseau social X et rappelé par APAnews, reste au cœur des critiques. Muhoozi Kainerugaba y avait affirmé détenir un militant de l'opposition dans son sous-sol, en le menaçant de castration. Le militant avait ensuite été présenté en boitant devant un tribunal, avant d'être inculpé pour vol."
+                ]
+              },
+              {
+                heading: "Résistances internes et inconnues d'ici 2031",
+                paragraphs: [
+                  "Loin de faire consensus, l'hypothèse d'une candidature de Muhoozi Kainerugaba ouvre une période d'incertitude politique. Ses ambitions présidentielles se heurtent déjà à des résistances chez certaines figures politiques de premier plan, attentives aux équilibres internes après plus de quarante ans de pouvoir de Yoweri Museveni.",
+                  "Le rejet s'exprime aussi sur le plan générationnel. Une partie des jeunes Ougandais s'oppose ouvertement à la perspective d'une transmission du pouvoir au sein d'une même famille, faisant de la succession présidentielle un marqueur sensible du débat public.",
+                  "Les prochaines étapes institutionnelles seront donc scrutées de près. La communication attendue de Yoweri Museveni auprès des instances du NRM, puis l'épreuve de la ratification devant la Conférence nationale du parti, diront si le choix attribué au Comité exécutif central s'impose comme une feuille de route officielle pour 2031 — ou s'il ravive les lignes de fracture au sein de la scène politique ougandaise."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Ouganda : le fils de Museveni dans la course à la succession » (24 déc. 2026)", url: "https://fr.apanews.net/news/ouganda-le-fils-de-museveni-dans-la-course-a-la-succession/" }
+            ],
+            journal: {
+              journaliste: "Conditionnel strict sur le soutien attribué au Comité exécutif central du NRM (réserve d'Emmanuel Dombo + 2 sources + ratification Conférence nationale) ; attribution systématique à APAnews et aux médias de tous les faits sensibles.",
+              redacteur: "Micro-retouches de fidélité exacte (« menaces et déclarations polémiques en ligne », maintien du conditionnel sur la ratification, suppression de « récemment »). Confirmé en Une.",
+              directeur: "BAT accordé (publie). Sécurisation juridique validée et ultime retouche de sobriété factuelle (« suscité la controverse » au lieu de « provoqué des remous régionaux ») pour coller strictement aux faits attestés."
+            }
+          },
+          {
+            id: "patrimoine",
+            placement: "CO-UNE · OUVERTURE MAGAZINE",
+            placementShort: "Co-Une Magazine",
+            rubrique: "culture-divertissement",
+            rubriqueLabel: "Culture & Divertissement",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "25 décembre 2026",
+            auteur: "Journaliste Culture & Divertissement",
+            titre: "Culture africaine : création au sommet et bataille du patrimoine",
+            chapo: "En 2026, la scène culturelle africaine a changé de posture : elle ne se contente plus de rayonner, elle s'organise pour maîtriser ses récits et défendre son héritage. De Marrakech à Dakar et Bamako jusqu'à l'Unesco à Xiamen, cette fin d'année consacre une génération de créateurs tout en ouvrant une bataille diplomatique autour du patrimoine et des restitutions.",
+            keyMetric: "74 films",
+            keyMetricLabel: "23e FIFM Marrakech (38 pays · ~50 000 spectateurs)",
+            motsCles: ["culture africaine", "souveraineté culturelle", "Unesco", "Dak'Art", "Marrakech", "Rencontres de Bamako", "Cheikh Hamidou Kane", "zellige", "restitutions"],
+            essentiel: [
+              { label: "Écrans et biennales en pleine affirmation", text: "le cinéma africain a brillé à Marrakech et Khouribga, tandis que Dak'Art et les Rencontres de Bamako misent sur un marché structuré de l'art." },
+              { label: "Entre relève littéraire et deuil", text: "le Prix Caine sacre le Zimbabwéen Simbarashe Kundizeza, l'année où le continent perd l'écrivain sénégalais Cheikh Hamidou Kane à 98 ans." },
+              { label: "Offensive patrimoniale", text: "à l'Unesco, la parenté à plaisanterie entre au patrimoine immatériel, le zellige ravive le débat entre Alger et Rabat, et Pretoria appelle à coordonner les restitutions coloniales." }
+            ],
+            sections: [
+              {
+                heading: "Cinéma et industries créatives : reprendre la main sur les récits",
+                paragraphs: [
+                  "Au printemps, lors du 14e MASA d'Abidjan (11–18 avril), Louise Mushikiwabo donnait le ton de l'année : « l'art n'est ni un ornement, ni un luxe, mais un espace de convergence des imaginaires ». De Lagos, où Afreximbank a réuni en novembre les acteurs créatifs au CANEX WKND 2026, aux grands festivals de cinéma, le continent a multiplié les preuves de cette ambition.",
+                  "Sur grand écran, l'automne a consacré la vitalité des regards africains. Au 23e Festival international du film de Marrakech (20–28 novembre) — 74 films de 38 pays et près de 50 000 spectateurs gratuits —, le Camerounais Auguste Bernard Kouemo Yanghu a décroché l'Étoile d'Or pour La Maison du vent.",
+                  "La Rwandaise Marie-Clémentine Dusabejambo (Ben'imana) a reçu une mention spéciale et le Centrafricain Rafiki Fariala (Congo Boy) le prix de la mise en scène, pendant que les Ateliers de l'Atlas dotaient 10 projets lauréats de 125 000 euros sur 410 candidatures.",
+                  "Cette dynamique avait déjà percé au 26e Festival de Khouribga (30 mai–6 juin), où la Tunisienne Kaouther Ben Hania (La Voix de Hind Rajab) a remporté le Grand Prix Ousmane-Sembène, aux côtés de l'Égyptien Mohamed Rashad (The Settlement, Prix du jury) et de la Kényane Michelle Lemuya Ikeny (Nawi Dear Future Me, meilleure actrice). En novembre, le 47e Festival du Caire a aussi célébré son cinquantenaire."
+                ]
+              },
+              {
+                heading: "Biennales, mémoire et passage de témoin",
+                paragraphs: [
+                  "La même volonté de souveraineté traverse les arts visuels. Ouverte le 19 novembre autour du thème « (Anti)fragilité » avec la RDC en invitée d'honneur, la 16e Biennale de Dakar (Dak'Art) a couronné le Congolais Beau Disundi Nzazi (Grand Prix Léopold-Sédar-Senghor, 20 millions FCFA), la designer éthiopienne Miriam Hillawi Abraham (prix de la révélation, 10 millions FCFA) et honoré Papisto Boy à titre posthume (prix de la ville de Dakar).",
+                  "En ouverture, Bassirou Diomaye Faye y a appelé à bâtir, avec l'Union africaine, un marché commun de l'art africain. À Bamako, les 15e Rencontres de la photographie (« Refabulation(s) »), du 26 novembre 2026 au 26 janvier 2027, réunissent 49 artistes de 26 pays, dont 25 femmes, dans le sillage du premier Marché national de l'art contemporain malien.",
+                  "En littérature, l'année aura mêlé consécration et recueillement. Si le Zimbabwéen Simbarashe Kundizeza a remporté le Prix Caine 2026 (10 000 livres sterling) pour The Blue Fighter, le continent a perdu l'une de ses grandes voix : Cheikh Hamidou Kane, auteur de L'Aventure ambiguë (1961), s'est éteint le 3 octobre à Dakar à 98 ans, salué par le président de la Commission de l'UA, Mahmoud Ali Youssouf."
+                ]
+              },
+              {
+                heading: "Unesco, zellige et restitutions : cap sur 2027",
+                paragraphs: [
+                  "Cette quête de maîtrise culturelle s'est aussi jouée sur le terrain diplomatique début décembre, lors de la 21e session de l'Unesco à Xiamen (Chine). Le 2 décembre, les pratiques de parenté et d'alliance à plaisanterie du Burkina Faso, du Mali et du Niger — vecteurs de prévention des tensions et de cohésion sociale — ont rejoint le patrimoine culturel immatériel de l'humanité.",
+                  "Dès le 3 décembre, le débat autour du zellige a illustré la charge politique de ces classements. L'Unesco a retenu le dossier algérien (zellidje), tout en précisant qu'il ne s'agit ni d'une reconnaissance d'origine historique ni d'une propriété exclusive. Le lendemain, le Maroc a annoncé une candidature 2027 pour « l'art du zellige de Fès et de Tétouan » et une démarche juridique auprès de l'OMPI (Organisation mondiale de la propriété intellectuelle).",
+                  "Ce même 3 décembre, le président sud-africain Cyril Ramaphosa appelait les États africains à coordonner leurs démarches diplomatiques, juridiques et scientifiques pour la restitution des restes humains ancestraux et biens culturels coloniaux. Des Rencontres de Bamako aux dossiers de 2027, l'enjeu est posé : convertir l'effervescence créative en puissance institutionnelle durable."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Culture : l'Afrique entre création et patrimoine en 2026 » (14 déc. 2026)", url: "https://fr.apanews.net/news/culture-lafrique-entre-creation-et-patrimoine-en-2026/" }
+            ],
+            journal: {
+              journaliste: "Fil narratif transversal sur la souveraineté culturelle évitant l'effet catalogue ; neutralité diplomatique stricte sur le zellige (Algérie/Maroc).",
+              redacteur: "Scission des paragraphes les plus denses pour le rythme mobile-first et resserrement sous 800 mots tout compris. Confirmé en Co-Une Magazine.",
+              directeur: "BAT accordé (publie). Exactitude complète des palmarès, montants et dates ; neutralité diplomatique irréprochable sur la décision Unesco et la réponse marocaine."
+            }
+          },
+          {
+            id: "athletisme",
+            placement: "RUBRIQUE SPORTS",
+            placementShort: "Sports",
+            rubrique: "sports",
+            rubriqueLabel: "Sports",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "25 décembre 2026",
+            auteur: "Journaliste Sports",
+            titre: "Athlétisme 2026 : El Bakkali, Cherotich et Amusan portent l'Afrique",
+            chapo: "Publié le 24 décembre 2026 par World Athletics, le bilan annuel des épreuves de steeple et de haies confirme la puissance africaine sur les pistes mondiales. Hégémonique sur le 3 000 m steeple, le continent s'appuie sur Tobi Amusan et une nouvelle garde pour bousculer la hiérarchie des haies.",
+            keyMetric: "7 min 57 s 25",
+            keyMetricLabel: "MPM 3 000 m steeple · Soufiane El Bakkali",
+            motsCles: ["athlétisme", "World Athletics", "Soufiane El Bakkali", "Faith Cherotich", "Tobi Amusan", "3 000 m steeple", "haies"],
+            essentiel: [
+              { label: "Rois et reines du steeple", text: "Soufiane El Bakkali (Maroc) et Faith Cherotich (Kenya) terminent n° 1 mondiaux du 3 000 m steeple en 2026." },
+              { label: "Amusan au contact du sommet", text: "la Nigériane finit 2e mondiale du 100 m haies derrière l'Américaine Masai Russell, avec un chrono de 12 s 23 à Zurich." },
+              { label: "Une carte panafricaine élargie", text: "du Nigeria au Niger, du Botswana à la Tunisie, neuf nations africaines s'illustrent entre classements mondiaux, titres continentaux et Jeux du Commonwealth." }
+            ],
+            sections: [
+              {
+                heading: "3 000 m steeple : l'hégémonie africaine, de Rabat à Nairobi",
+                paragraphs: [
+                  "Le verdict de World Athletics, publié jeudi 24 décembre 2026, est sans appel : sur le 3 000 m steeple, l'Afrique règne presque sans partage, chez les hommes comme chez les femmes.",
+                  "Côté masculin, le double champion olympique marocain Soufiane El Bakkali reste le patron. Il boucle la saison n° 1 mondial avec la meilleure performance mondiale de l'année (MPM — le meilleur chrono enregistré sur la saison), signée en 7 min 57 s 25 au meeting de la Ligue de diamant de Rabat, le 31 mai 2026.",
+                  "Derrière lui, la densité éthiopienne s'affirme. Gemechu Godana termine 2e mondial après avoir décroché le titre africain à Accra (8 min 38 s 37) puis remporté la finale de la Ligue de diamant à Bruxelles (8 min 08 s 67). Son compatriote Samuel Firewu figure aussi dans le top 5 mondial.",
+                  "Chez les femmes, la hiérarchie est tout aussi verrouillée par les athlètes issues du continent, mais encore plus serrée. La Kényane Faith Cherotich conclut l'année n° 1 mondiale grâce à sa maîtrise des grands rendez-vous : victorieuse de la finale de la Ligue de diamant à Bruxelles (8 min 51 s 61) et des Jeux du Commonwealth à Glasgow (9 min 01 s 76).",
+                  "Le chrono référence revient toutefois à l'Ougandaise Peruth Chemutai, auteure de la MPM en 8 min 51 s 06 au meeting de Xiamen — soit 55 centièmes plus vite que le temps victorieux de Cherotich à Bruxelles. À la 2e place mondiale figure la Bahreïnie d'origine kényane Winfred Yavi, tandis que la Kényane Doris Lemngole et la Tunisienne Marwa Bouzayani s'invitent elles aussi dans le top 5 mondial."
+                ]
+              },
+              {
+                heading: "Haies : Tobi Amusan tient le choc, la relève pousse",
+                paragraphs: [
+                  "Si le steeple reste une chasse gardée africaine, les haies offrent un combat plus âpre face à l'école américaine. Sur 100 m haies féminin, Tobi Amusan demeure le fer de lance du continent au plus haut niveau.",
+                  "La Nigériane finit 2e mondiale, uniquement devancée par l'Américaine Masai Russell. Elle a conjugué vitesse et régularité toute la saison : 12 s 23 à Zurich, titre aux Championnats d'Afrique (12 s 84) et 2e place en finale du championnat Ultimate à Budapest.",
+                  "Derrière cette tête d'affiche, une relève géographiquement diverse s'installe sur le tour de piste et les haies hautes. Sur 400 m haies masculin, le Botswanais Kemorena Tisang a remporté les Championnats d'Afrique (48 s 66), tandis que le Nigérian Ezekiel Nathaniel a décroché l'or aux Jeux du Commonwealth (48 s 47).",
+                  "Sur 400 m haies féminin, la Sud-Africaine Rogail Joseph a conquis le titre africain (54 s 74). Sur 110 m haies masculin, le Nigérien Saguirou Badamassi s'est imposé au niveau continental (13 s 73), dans une épreuve dont les classements mondiaux restent dominés par les Américains."
+                ]
+              },
+              {
+                heading: "Et après ? Tenir le trône du steeple, bousculer les haies",
+                paragraphs: [
+                  "Cette photographie de fin d'année révèle un athlétisme africain à deux visages — mais plus diversifié que jamais, du Maghreb à l'Afrique australe, de la Corne de l'Afrique au Sahel.",
+                  "Sur le 3 000 m steeple, la pression viendra d'abord de l'intérieur : Soufiane El Bakkali devra contenir la montée en puissance éthiopienne incarnée par Gemechu Godana et Samuel Firewu, tandis que Faith Cherotich, Peruth Chemutai, Winfred Yavi, Doris Lemngole et Marwa Bouzayani se disputent la suprématie féminine au centième près.",
+                  "Sur les haies, le défi est plus exigeant encore : convertir les titres africains et du Commonwealth en places régulières dans le top 5 mondial. Aux côtés de Tobi Amusan, déjà installée au coude-à-coude avec Masai Russell, la progression d'Ezekiel Nathaniel, Kemorena Tisang, Rogail Joseph et Saguirou Badamassi dira si le continent peut fissurer l'hégémonie américaine."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Athlétisme : El Bakkali, Amusan et Cherotich marquent la saison 2026 » (25 déc. 2026, citant World Athletics)", url: "https://fr.apanews.net/sport/athletisme-el-bakkali-amusan-et-cherotich-marquent-la-saison-2026/" }
+            ],
+            journal: {
+              journaliste: "Contrôle au centième de tous les chronos ; distinction nette entre n° 1 mondiale (Faith Cherotich) et MPM (Peruth Chemutai) ; mention exacte « Bahreïnie d'origine kényane » pour Winfred Yavi.",
+              redacteur: "Vérification des 9 nations africaines et reformulation prudente sur le top 5 du steeple féminin sans extrapoler le rang exact de Peruth Chemutai.",
+              directeur: "BAT accordé (publie). Précision irréprochable et excellent renouvellement thématique hors football par rapport à l'Édition n° 01."
+            }
+          },
+          {
+            id: "truecaller",
+            placement: "RUBRIQUE TECHNOLOGIE",
+            placementShort: "Technologie",
+            rubrique: "technologie",
+            rubriqueLabel: "Technologie",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "25 décembre 2026",
+            auteur: "Journaliste Technologie",
+            titre: "Nigeria : la guerre contre 48,9 milliards d'appels indésirables",
+            chapo: "Au Nigeria, le téléphone est devenu une ligne de front contre le harcèlement et l'escroquerie. Entre janvier et le 15 décembre 2026, l'application Truecaller affirme y avoir bloqué 48,9 milliards d'appels indésirables. Un volume vertigineux qui rappelle l'enjeu vital de la confiance numérique sur des réseaux ouest-africains en pleine expansion.",
+            keyMetric: "48,9 Md",
+            keyMetricLabel: "Appels indésirables bloqués (janv.–15 déc.)",
+            motsCles: ["Nigeria", "Truecaller", "appels indésirables", "fraude mobile", "cybersécurité", "Maroc Telecom", "SBIN", "Bénin"],
+            essentiel: [
+              { label: "Des volumes massifs", text: "selon Truecaller, 48,9 milliards d'appels indésirables ont été bloqués sur 69,2 milliards identifiés au Nigeria en 2026, plus 15,7 milliards de messages." },
+              { label: "Filtre plus fin, fraude tenace", text: "le taux de réponse chute de 4,6 % à 2,3 %, mais les alertes fraude ont presque doublé entre janvier et novembre." },
+              { label: "Enjeu régional", text: "alors que Maroc Telecom vise l'acquisition de la SBIN au Bénin, sécuriser des millions d'abonnés mobiles et financiers devient prioritaire." }
+            ],
+            sections: [
+              {
+                heading: "Des chiffres vertigineux face à un harcèlement de masse",
+                paragraphs: [
+                  "Les données publiées mercredi à Lagos par Truecaller, et relayées par APAnews, donnent la mesure du phénomène. Entre janvier et le 15 décembre 2026, la plateforme d'identification d'appels indique avoir bloqué 48,9 milliards d'appels indésirables au Nigeria, sur 69,2 milliards identifiés, ainsi que 15,7 milliards de messages indésirables repérés sur la même période.",
+                  "Selon les chiffres présentés par Ogochukwu Onwuzurike, directeur principal du développement et de l'expansion du marché chez Truecaller, le filtrage s'est nettement resserré au fil de l'année. Le taux de blocage est passé de 65 % en janvier à 74 % en novembre, soit « près de trois appels indésirables sur quatre », affirme l'entreprise.",
+                  "Pour les abonnés nigérians, l'impact se traduit directement dans les usages quotidiens. D'après la plateforme, le taux de réponse aux appels indésirables a été divisé par deux sur l'année, reculant de 4,6 % en janvier à 2,3 % en décembre. Autrement dit, les utilisateurs décrochent deux fois moins souvent face à des numéros identifiés comme suspects.",
+                  "La ventilation des signalements montre aussi ce qui expose concrètement les ménages. Si 67 % visent des appels commerciaux jugés intrusifs, 16 % concernent directement les services financiers — banques, assurances et prêts — et 8 % les télécommunications, deux secteurs sensibles où l'usurpation d'identité peut rapidement coûter cher aux victimes."
+                ]
+              },
+              {
+                heading: "Bouclier collectif contre fraudeurs en constante adaptation",
+                paragraphs: [
+                  "Pour expliquer cette progression du blocage, Truecaller met en avant l'alliance entre détection automatisée et mobilisation communautaire. Selon les données publiées par l'entreprise, les utilisateurs nigérians signalent les numéros suspects près de 70 % plus souvent que la moyenne mondiale de la plateforme et publient environ 60 % de commentaires supplémentaires pour avertir les autres abonnés.",
+                  "« Chaque signalement correspond à un utilisateur nigérian qui protège une personne qu'il ne rencontrera jamais. À mesure que les escrocs font évoluer leurs tactiques, nous continuerons à améliorer nos systèmes de détection », a déclaré Ogochukwu Onwuzurike à Lagos.",
+                  "Sur le plan technique, l'éditeur met également en avant un recul des nouveaux numéros frauduleux détectés chaque semaine : d'environ 14 millions en janvier à 10 millions en fin d'année. Selon la plateforme, cette baisse s'explique par une détection capable d'identifier des réseaux de fraude entiers à partir d'un seul numéro déjà repéré, afin de neutraliser plusieurs lignes liées avant qu'elles ne multiplient les victimes.",
+                  "Ces résultats, issus exclusivement des statistiques internes de Truecaller, ne signifient toutefois pas que la bataille est gagnée. Sur l'année 2026, l'application a émis environ 630 millions d'alertes fraude au Nigeria, et leur rythme mensuel a presque doublé, passant de 39,4 millions en janvier à 74,3 millions en novembre. Même lorsque les filtres gagnent en précision et que les usagers décrochent moins, la pression des escrocs ne faiblit pas : leurs méthodes continuent de muter à grande échelle."
+                ]
+              },
+              {
+                heading: "Et après ? La confiance numérique face à la consolidation télécoms",
+                paragraphs: [
+                  "Cette course entre filtres et fraudeurs concerne toute la région, alors que les réseaux changent d'échelle. Au Bénin, Maroc Telecom et l'État béninois ont signé un contrat pour l'acquisition de la Société Béninoise d'Infrastructures Numériques (SBIN) par Moov Africa Bénin, en vue d'une fusion-absorption (regroupement au sein d'une même entité), selon APAnews.",
+                  "Avec 61 % du capital, Maroc Telecom formerait le premier opérateur télécoms du Bénin, fort de plus de 11 millions d'abonnements mobiles, en s'élargissant au fixe, à la fibre optique, au très haut débit et aux services financiers mobiles. Le montant et le détenteur des 39 % restants ne sont pas communiqués, et l'accord reste soumis aux autorisations réglementaires et aux conditions suspensives usuelles. À cette échelle, sécuriser les abonnés devient un enjeu décisif de confiance."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Nigéria : Truecaller bloque près de 49 milliards d'appels indésirables en 2026 » (24 déc. 2026)", url: "https://fr.apanews.net/news/nigeria-truecaller-bloque-pres-de-49-milliards-dappels-indesirables-en-2026/" },
+              { label: "APAnews — « Maroc Telecom se renforce en Afrique avec une acquisition au Bénin » (23 déc. 2026)", url: "https://fr.apanews.net/technologies/maroc-telecom-se-renforce-en-afrique-avec-une-acquisition-au-benin/" }
+            ],
+            journal: {
+              journaliste: "Distance anti-publireportage tenue : chiffres attribués à Truecaller et mis en tension avec le quasi-doublement des alertes fraude (39,4 M → 74,3 M) ; réserves réglementaires explicites sur Maroc Telecom–SBIN.",
+              redacteur: "Allègement du gras pour homogénéiser la lisibilité, précision chronologique (« sur l'année ») et prudence juridique renforcée dès le 3e point clé (« vise l'acquisition »).",
+              directeur: "BAT accordé (publie). Indépendance éditoriale, exactitude statistique et prudence financière pleinement confirmées."
+            }
+          }
+        ]
+      },
+      ed01: {
+        id: "ed01",
+        number: "Édition n° 01",
+        badge: "Éd. 01 · Archive",
+        dateLong: "Jeudi 24 décembre 2026",
+        dateShort: "24/12/2026",
+        filConducteur: "Fin 2026 : une Afrique en recomposition, entre pragmatisme et puissance d'attraction",
+        edito: {
+          titre: "Informer vite, vérifier mieux, éclairer juste",
+          excerpt: "Lire vite ne doit jamais signifier lire approximativement. Chaque fait publié dans nos colonnes est sourcé, daté, mis en perspective et validé jusqu'au Bon à Tirer.",
+          paragraphs: [
+            "En lançant cette <strong>Première Édition du 24 décembre 2026</strong>, notre rédaction digitale se fixe une exigence simple : conjuguer la vivacité d'un média mobile-first avec une discipline journalistique inflexible. Lire vite ne doit jamais signifier lire approximativement. Chaque fait publié dans nos colonnes est sourcé, daté, mis en perspective et dégagé de tout sensationnalisme.",
+            "Pour ouvrir ce premier numéro, un fil rouge s'est imposé à l'examen de l'actualité de fin d'année : <strong>une Afrique en recomposition, partagée entre réalisme stratégique et force d'attraction culturelle, sportive et économique</strong>. En <strong>Une</strong>, nous choisissons l'analyse politique avec le nouveau pragmatisme qui redessine les relations entre la Cédéao, l'AES, l'UEMOA et leurs partenaires internationaux — un sujet sensible que nous traitons dans toute sa complexité, sans slogan ni angle mort. En <strong>Co-Une Magazine</strong>, la mécanique du <em>Detty December</em> et du <em>Babi December</em> illustre la vitalité des diasporas autant que les défis très concrets d'infrastructures et de coût de la vie.",
+            "Enfin, nos rubriques <strong>Sports</strong> et <strong>Technologie</strong> complètent ce panorama continental — de l'Afrique de l'Ouest à l'Afrique de l'Est, du Maroc à l'Afrique du Sud — en montrant deux écosystèmes à l'heure des comptes avant 2027. Bienvenue dans cette première édition."
+          ]
+        },
+        defaultChart: "tech",
+        charts: [
+          { id: "tech", label: "Tech & Startups" },
+          { id: "caf", label: "CAF & Jeunes" },
+          { id: "culture", label: "Detty December" }
+        ],
+        articles: [
+          {
+            id: "politique",
+            placement: "À LA UNE · OUVERTURE INFO",
+            placementShort: "Une (Info)",
+            rubrique: "politique-africaine",
+            rubriqueLabel: "Politique africaine",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "24 décembre 2026",
+            auteur: "Journaliste Politique africaine",
+            titre: "Cédéao-AES : le nouveau pragmatisme qui redessine la région",
+            chapo: "Près de deux ans après le départ du Mali, du Niger et du Burkina Faso de la Cédéao, l'Afrique de l'Ouest change de cap fin décembre 2026. D'Abuja à Abidjan, l'organisation régionale et ses partenaires occidentaux renoncent à un retour de l'Alliance des États du Sahel (AES) pour miser sur le dialogue de voisinage, tandis que Dakar et Abidjan consolident l'UEMOA. Un tournant réaliste mais contesté, sur fond de violences jihadistes, de méfiance bilatérale et d'alertes sur les droits humains.",
+            keyMetric: "2 Md$",
+            keyMetricLabel: "Programme FMI Sénégal (36 mois)",
+            motsCles: ["Cédéao", "AES", "UEMOA", "Sahel", "Bassirou Diomaye Faye", "Alassane Ouattara", "FMI", "Eco", "diplomatie africaine"],
+            essentiel: [
+              { label: "Divorce acté", text: "après le 70e sommet d'Abuja (13 décembre 2026), la Cédéao tourne la page d'un retour de l'AES et privilégie une coopération sécuritaire pragmatique." },
+              { label: "Réengagement sous tension", text: "États-Unis et Européens renouent prudemment avec le Sahel, mais la FIDH redoute un blanc-seing face à la répression." },
+              { label: "Bouclier UEMOA", text: "après l'accord FMI du Sénégal (21 décembre), Bassirou Diomaye Faye et Alassane Ouattara affichent un front commun avant 2027." }
+            ],
+            sections: [
+              {
+                heading: "Du divorce acté au pragmatisme de voisinage",
+                paragraphs: [
+                  "Près de deux ans après le retrait officiel du Mali, du Niger et du Burkina Faso de la Cédéao, en janvier 2025, la page d'une réintégration se tourne.",
+                  "Mi-décembre à l'AFP, le général sénégalais Birame Diop — nommé en juillet à la tête de la Commission pour 2026-2030 — l'a confirmé : il n'est plus « question d'un retour de l'AES », mais de « maintenir les meilleures relations possibles entre voisins ».",
+                  "Au 70e sommet d'Abuja (Nigeria), le 13 décembre 2026, le président sénégalais Bassirou Diomaye Faye — élu président en exercice pour un an le 19 juillet à Lungi (Sierra Leone) — a appelé à un « sursaut collectif ». Invoquant un « destin géographique commun », il salue « la dynamique de concertation en cours entre la Cédéao et l'AES afin de parvenir à un cadre de coopération équilibré, réaliste et qui préserve les intérêts de leurs peuples ».",
+                  "L'urgence sécuritaire impose ce réalisme : à Abuja, les dirigeants ont pointé l'insécurité au Sahel central, les drones kamikazes, l'insécurité maritime, la criminalité transfrontalière, les cyberattaques et la désinformation.",
+                  "Alors que les violences jihadistes persistent en 2026 jusqu'à Bamako et Niamey, Bassirou Diomaye Faye presse d'opérationnaliser la force régionale antiterroriste : « Aucun État ne peut se protéger efficacement seul contre une menace transfrontalière. »"
+                ]
+              },
+              {
+                heading: "Fermeté de l'AES, calcul occidental et alerte droits humains",
+                paragraphs: [
+                  "Ce rapprochement reste un rapport de force évolutif. Début décembre, le ministre malien des Affaires étrangères, Abdoulaye Diop, a évoqué des « avancées importantes » avec la Cédéao, tout en exigeant davantage de confiance sécuritaire et « une approche plus respectueuse » : « On ne peut pas raser la tête de quelqu'un en son absence », a-t-il lancé.",
+                  "La méfiance bilatérale demeure vive, notamment entre Ouagadougou et Abidjan, tandis que le dirigeant burkinabè Ibrahim Traoré maintient un discours ferme envers tout voisin qui chercherait à déstabiliser son pays.",
+                  "Les partenaires occidentaux ajustent aussi leur ligne. Après la tournée de Nick Checker (département d'État américain) dans l'AES en février-mars 2026, la cheffe de la diplomatie européenne, Kaja Kallas, a défendu mi-décembre à Abidjan une « approche sur mesure », estimant que « si nous ne nous engageons pas avec ces pays, le vide sera comblé par quelqu'un d'autre ».",
+                  "Ce virage divise toutefois l'Union européenne : en novembre, neuf États membres — dont l'Allemagne, l'Italie, l'Espagne et la Belgique — ont plaidé pour un engagement concret au Sahel, quand la France privilégie un dialogue politique préalable.",
+                  "Surtout, les défenseurs des droits humains tirent la sonnette d'alarme. « L'UE ne devrait pas récompenser la répression par un renouveau de la coopération », avertit Drissa Traoré, secrétaire général de la Fédération internationale pour les droits humains (FIDH). Des ONG pointent dans l'AES l'absence d'élections, la dissolution de partis, la suspension de médias et font état d'accusations d'exactions."
+                ]
+              },
+              {
+                heading: "Axe Dakar-Abidjan, FMI et cap sur 2027",
+                paragraphs: [
+                  "Côté économie, l'Union économique et monétaire ouest-africaine (UEMOA) consolide son socle. Le 21 décembre 2026, le Fonds monétaire international (FMI) a approuvé un nouveau programme de 36 mois pour le Sénégal d'environ 2 milliards de dollars — dont 365,6 millions (près de 224,5 milliards FCFA) décaissés d'emblée —, après la suspension du précédent programme due à des dettes publiques non déclarées sous l'ancienne administration.",
+                  "Reçu par Alassane Ouattara le 23 décembre à Abidjan, Bassirou Diomaye Faye a rappelé que « la stabilité macroéconomique de l'UEMOA dépend des efforts de chaque État membre ». Le président ivoirien a salué « une bonne nouvelle pour le Sénégal, pour l'UEMOA » et la solidité des réserves de change.",
+                  "L'année 2027 servira de test : première étape espérée de la monnaie unique Eco pour les pays remplissant les critères de convergence, médiation sénégalaise dans la transition contestée en Guinée-Bissau — après les scrutins salués au Cabo Verde et en Gambie — et arrivée attendue en janvier du président ghanéen John Dramani Mahama à la tête de l'Union africaine."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Cédéao : Diomaye Faye appelle à dépasser les divisions » (13 déc. 2026)", url: "https://fr.apanews.net/diplomacy/cedeao-diomaye-faye-appelle-a-depasser-les-divisions-pour-preserver-lunite-regionale/" },
+              { label: "TV5MONDE / AFP — « Sahel : le Mali, le Niger et le Burkina Faso... » (18 déc. 2026)", url: "https://information.tv5monde.com/afrique/sahel-le-mali-le-niger-et-le-burkina-faso-en-passe-de-gagner-leur-pari-diplomatique-2849457" },
+              { label: "APAnews — « Faye et Ouattara affichent un front commun pour préserver la stabilité de l'UEMOA » (24 déc. 2026)", url: "https://fr.apanews.net/diplomacy/faye-et-ouattara-affichent-un-front-commun-pour-preserver-la-stabilite-de-luemoa/" }
+            ],
+            journal: {
+              journaliste: "Équilibre des 4 pôles (Cédéao/UEMOA, AES, Occidentaux, FIDH) et attribution stricte de chaque citation et critique.",
+              redacteur: "Dissociation chronologique Abuja (13 déc.) vs entretien AFP de Birame Diop (18 déc.) et sécurisation juridique. Confirmé en Une.",
+              directeur: "BAT accordé (publie). Précision syntaxique finale (« tandis que » au lieu de « où » sur Ibrahim Traoré) pour écarter toute ambiguïté géographique avec Abidjan."
+            }
+          },
+          {
+            id: "culture",
+            placement: "CO-UNE · OUVERTURE MAGAZINE",
+            placementShort: "Co-Une Magazine",
+            rubrique: "culture-divertissement",
+            rubriqueLabel: "Culture & Divertissement",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "24 décembre 2026",
+            auteur: "Journaliste Culture & Divertissement",
+            titre: "De Lagos à Abidjan, la machine économique du « Detty December »",
+            chapo: "En ce 24 décembre 2026, Lagos, Accra, Abidjan et Cotonou vibrent au rythme du « Detty December » et de son cousin francophone, le « Babi December ». En dix ans, les retrouvailles de fin d'année se sont muées en industrie culturelle et touristique stratégique — déjà rattrapée par les bouchons et la flambée des vols.",
+            keyMetric: "+300",
+            keyMetricLabel: "Artistes au Detty December Fest (Lagos)",
+            motsCles: ["Detty December", "Babi December", "diaspora africaine", "festivals", "Lagos", "Abidjan", "Cotonou", "tourisme culturel"],
+            essentiel: [
+              { label: "Des affiches géantes", text: "à Lagos, le Detty December Fest réunit plus de 300 artistes (18–30 décembre) ; Abidjan (Mother Africa) et Cotonou (WeLovEya) fêtent leur 5e édition." },
+              { label: "Un moteur touristique", text: "porté par les 20–30 ans, ce pic s'appuie sur des stratégies d'États, jusqu'aux réductions de vols Paris–Cotonou financées par le Bénin." },
+              { label: "Le revers du succès", text: "congestion routière à Abidjan et billets d'avion hors de prix pèsent aussi sur les familles habituées à rentrer pour les fêtes." }
+            ],
+            sections: [
+              {
+                heading: "De Mr Eazi aux méga-festivals, la fabrique d'un rituel",
+                paragraphs: [
+                  "L'expression fête ses dix ans et n'a jamais paru aussi puissante. Née en 2016 avec le chanteur Mr Eazi — qui l'avait popularisée via son slogan Life is Eazi, puis son festival Detty Rave à Accra —, la formule « Detty December » dépasse le simple agenda festif. Elle structure la haute saison culturelle ouest-africaine, jusqu'à engendrer sa déclinaison francophone : le « Babi December », à Abidjan.",
+                  "Cette édition 2026 confirme le changement d'échelle. À Lagos, le Detty December Fest déploie du 18 au 30 décembre plus de 300 artistes, parmi lesquels Wizkid (sur scène le 19 décembre), Lauryn Hill et Davido, en concert le 20 décembre.",
+                  "Côté francophone, Mother Africa (Abidjan) et WeLovEya (Cotonou) célèbrent leur cinquième édition, aux côtés du BHIM Festival au Ghana. En 2025, les deux rendez-vous avaient respectivement attiré plus de 40 000 et 50 000 festivaliers sur deux jours, selon des médias locaux cités par TV5MONDE.",
+                  "Les programmations consacrent aussi le pont avec la diaspora européenne : Niska, Theodora, L2B, Triangle des Bermudes ou encore Tiakola — en concert le 20 décembre au parc des Expositions d'Abidjan — incarnent cette circulation entre scènes européennes et capitales ouest-africaines.",
+                  "Pour Saskia Cousin Kouton, professeure de sociologie à l'Université Paris Nanterre, l'engouement dépasse le simple attrait hivernal. Façonnée par les artistes, les industries culturelles et la viralité des réseaux sociaux, cette désirabilité répond au besoin d'une jeune génération de « vivre intensément ses retrouvailles avec le continent » et de « partager une appartenance commune, loin des clichés »."
+                ]
+              },
+              {
+                heading: "Une économie de la fête soutenue par les États",
+                paragraphs: [
+                  "Derrière les scènes, tout un écosystème touristique s'est professionnalisé. À Abidjan, l'agence Afro French Touch évoque trois fois plus de voyageurs entre 2023 et 2026. Chez Come2Babi, Nathan observe un public majoritairement âgé de 20 à 30 ans, réunissant diasporas africaines et voyageurs francophones ou européens.",
+                  "Les États accompagnent ouvertement ce virage. En Côte d'Ivoire, le pic festif de décembre s'appuie sur un essor hôtelier bâti sur la durée : sur l'ensemble du secteur national (et non sur le seul mois de décembre), le bilan gouvernemental recense 1 067 hôtels construits entre 2011 et 2025, plus de 625 000 emplois créés entre 2018 et 2024 et 6,3 millions de visiteurs accueillis en 2024.",
+                  "Le Bénin accélère également avec un plan touristique horizon 2029. Après une hausse de 22 % de ses visiteurs en 2025 par rapport à 2024, Cotonou finance des réductions sur des billets d'avion Paris–Cotonou à dates fixes, de décembre à janvier, pour capter une part croissante de cette clientèle saisonnière."
+                ]
+              },
+              {
+                heading: "Bouchons et vols hors de prix : l'épreuve de la maturité",
+                paragraphs: [
+                  "Ce succès éclair a toutefois son revers. Sur place, les axes routiers saturent vite face à cet afflux concentré sur quelques jours, comme l'ont montré les importants embouteillages enregistrés à Abidjan le 20 décembre, soir du concert de Tiakola.",
+                  "Dans les airs, la facture s'envole aussi. En décembre 2026, la flambée des billets d'avion résulte à la fois de la forte demande et du renchérissement du carburant, un surcoût que TV5MONDE lie aux tensions et au conflit en Iran.",
+                  "Cette hausse crée une friction sociale concrète : elle renchérit le séjour des jeunes festivaliers, mais pèse aussi directement sur les familles habituées à rentrer au pays pour les fêtes.",
+                  "À l'aube de 2027, et alors que le Bénin déroule sa stratégie jusqu'en 2029, le défi change de nature. Après avoir gagné la bataille de la désirabilité culturelle, Lagos, Abidjan, Accra et Cotonou devront prouver qu'elles peuvent rendre cette économie de la fête plus fluide, plus accessible et durable bien au-delà de décembre."
+                ]
+              }
+            ],
+            sources: [
+              { label: "TV5MONDE (Maëlys Boucher) — « Lagos, Abidjan, Cotonou... » (22 déc. 2026)", url: "https://information.tv5monde.com/afrique/lagos-abidjan-cotonou-ces-villes-dafrique-devenues-des-destinations-phares-des-diasporas-pour-faire-la-fete-en-decembre-2849496" }
+            ],
+            journal: {
+              journaliste: "Distinction explicite entre bilan touristique national ivoirien et saison de décembre ; intégration des frictions sociales et routières.",
+              redacteur: "Harmonisation typographique et resserrement de fluidité. Confirmé en Co-Une Magazine.",
+              directeur: "BAT accordé (publie). Neutralité commerciale vérifiée et attribution prudente à TV5MONDE sur le lien carburant/conflit en Iran."
+            }
+          },
+          {
+            id: "sports",
+            placement: "RUBRIQUE SPORTS",
+            placementShort: "Sports",
+            rubrique: "sports",
+            rubriqueLabel: "Sports",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "24 décembre 2026",
+            auteur: "Journaliste Sports",
+            titre: "CAF : finances au vert, jeunes en or et retour de la CAN biennale",
+            chapo: "Fin décembre 2026, la Confédération africaine de football (CAF) boucle une année charnière : comptes bénéficiaires, dotations accrues pour ses 54 fédérations et retour à une CAN tous les deux ans. Sur le terrain, les sélections de jeunes ont signé une moisson historique, mais le vrai test démarre dès 2027.",
+            keyMetric: "31,2 M$",
+            keyMetricLabel: "Bénéfice net CAF (284 M$ de revenus)",
+            motsCles: ["CAF", "CAN 2027", "football africain", "Nigeria U17", "Sénégal U17", "gouvernance sportive"],
+            essentiel: [
+              { label: "Comptes au vert", text: "284 millions de dollars de revenus et 31,2 millions de bénéfice net (exercice clos en juin 2026), avec un soutien porté à 700 000 dollars par an et par fédération." },
+              { label: "Jeunes en or", text: "le Nigeria féminin U17 offre à l'Afrique sa première Coupe du monde féminine FIFA ; le Sénégal masculin U17 décroche le bronze mondial au Qatar." },
+              { label: "Virage 2027", text: "retour à la CAN biennale, kiswahili reconnu langue officielle et cap sur la co-organisation Kenya–Tanzanie–Ouganda." }
+            ],
+            sections: [
+              {
+                heading: "Une confédération aux comptes assainis et plus offensive",
+                paragraphs: [
+                  "Le bilan institutionnel publié fin décembre confirme le changement d'échelle de la CAF. Sur l'exercice clôturé en juin 2026 — présenté le 21 novembre à Abuja lors de la 48e Assemblée générale ordinaire —, l'instance affiche 284 millions de dollars de revenus pour 31,2 millions de bénéfice net.",
+                  "Cette assise nourrit une redistribution élargie. Depuis juillet 2026, le soutien annuel versé à chacune des 54 associations membres atteint 700 000 dollars, tandis que les allocations aux unions zonales passent de 500 000 dollars (2021) à 900 000 dollars (2026).",
+                  "La CAF diversifie aussi ses recettes et structure sa gouvernance : partenariat en novembre avec FeedConstruct sur les droits exclusifs des données de matchs, 35 cadres diplômés avec l'Université du Cap en janvier, première édition francophone du Programme exécutif de gestion du football avec l'UCAD de Dakar en juillet (14 associations), atelier sécurité des stades à Johannesburg (40 participants en mars), programme pilote « Protect The Dream » / CAF IMPACT au Liberia en février et formation de plus de 200 candidats commissaires de match (2026–2028).",
+                  "Mais le geste le plus politique s'est joué le 29 octobre 2026 : le Comité exécutif a voté à l'unanimité le retour à une CAN biennale, refermant la parenthèse d'une édition tous les quatre ans."
+                ]
+              },
+              {
+                heading: "Des terrains scolaires au sommet mondial : la vague U17",
+                paragraphs: [
+                  "Ce bilan administratif trouve son meilleur écho sur le terrain. Le 7 novembre 2026 au Maroc, le Nigeria féminin U17 a dominé le Japon (2-1) en finale du Mondial de la catégorie.",
+                  "L'exploit est historique : jamais une sélection africaine n'avait remporté une Coupe du monde féminine de la FIFA, toutes catégories d'âge confondues. Une percée collective, puisque quatre des cinq équipes africaines engagées ont rallié les huitièmes de finale.",
+                  "Chez les garçons, le Sénégal U17 a enchaîné. Champion d'Afrique à Rabat le 2 juin 2026 face à la Tanzanie (1-1, 4-2 aux tirs au but ; deuxième titre après 2023), il a ensuite pris le bronze au Mondial U17 au Qatar, porté par son attaquant Sega Mbodji, meilleur buteur avec huit réalisations.",
+                  "L'élan gagne aussi les U20 féminines en Pologne, avec la première participation du Bénin et le quart de finale du Nigeria (3-0 contre l'Angleterre en huitièmes, 0-1 contre la Colombie).",
+                  "À la base de cette pyramide, le Championnat d'Afrique scolaire 2025–2026 a mobilisé près de 1,2 million de garçons et de filles issus de 59 000 établissements dans 49 pays. Lors des finales d'Harare (6–10 avril), le Sénégal a remporté le tournoi masculin (0-0, 5-4 tab face à l'Ouganda) et le Ghana a conservé son titre chez les filles (9-8 tab contre le Burkina Faso)."
+                ]
+              },
+              {
+                heading: "Cap sur 2027 : calendrier, logistique et passage chez les seniors",
+                paragraphs: [
+                  "L'embellie de 2026 ne masque pas les défis à venir. Rétablir la CAN tous les deux ans conforte la compétition phare du continent, mais ravive la tension sur un calendrier international déjà saturé — un enjeu en toile de fond de la conférence stratégique des 54 associations au Cabo Verde (7–9 octobre) sur le bilan du Mondial 2026 et la préparation du Mondial 2030.",
+                  "Premier test majeur : la CAN 2027, co-organisée par le Kenya, la Tanzanie et l'Ouganda. L'inauguration du siège de coordination à Dar es Salaam et la reconnaissance, le 21 novembre à Abuja, du kiswahili comme langue officielle de la CAF — aux côtés de l'anglais, du français, de l'arabe et du portugais — ancrent le tournoi en Afrique de l'Est. Orchestrer trois pays hôtes exigera toutefois une logistique irréprochable.",
+                  "Deux chantiers restent enfin ouverts : vérifier sur le terrain l'impact concret des 700 000 dollars annuels versés à chaque fédération et réussir la transition délicate des talents U17 vers l'élite senior. La CAN U20 2027 au Ghana (douze équipes, dont le pays hôte) livrera dès l'an prochain un premier baromètre."
+                ]
+              }
+            ],
+            sources: [
+              { label: "APAnews — « Football : la CAF présente son bilan institutionnel de 2026 » (24 déc. 2026)", url: "https://fr.apanews.net/news/football-la-caf-presente-son-bilan-institutionnel-de-2026/" },
+              { label: "APAnews — « Football : les sélections africaines de jeunes à l'honneur en 2026 » (23 déc. 2026)", url: "https://fr.apanews.net/news/football-les-selections-africaines-de-jeunes-a-lhonneur-en-2026/" }
+            ],
+            journal: {
+              journaliste: "Arbitrage « finances au vert » au lieu de « finances record » faute d'historique comptable ; mise en perspective critique des 3 défis 2027.",
+              redacteur: "Arbitrage titraille confirmé ; mise en paragraphe distinct du vote du 29 octobre et mention du titre féminin du Ghana à Harare.",
+              directeur: "BAT accordé (publie). Exactitude vérifiée contre les deux dépêches APAnews et absence de complaisance institutionnelle."
+            }
+          },
+          {
+            id: "technologie",
+            placement: "RUBRIQUE TECHNOLOGIE",
+            placementShort: "Technologie",
+            rubrique: "technologie",
+            rubriqueLabel: "Technologie",
+            format: "Décryptage",
+            readingTime: "4 min",
+            date: "24 décembre 2026",
+            auteur: "Journaliste Technologie",
+            titre: "Startups africaines : sursaut en novembre, bilan contrasté en 2026",
+            chapo: "En cette fin 2026, la tech africaine montre un double visage. Malgré un sursaut en novembre — 281 millions de dollars levés en un mois —, le cumul annuel recule de 7 %. Entre domination de la fintech, sélectivité accrue et percée de l'IA, décryptage d'un écosystème en transition.",
+            keyMetric: "281 M$",
+            keyMetricLabel: "Levés en nov. 2026 (+53 % vs oct.)",
+            motsCles: ["startups africaines", "fintech", "financement tech", "levées de fonds 2026", "IA", "souveraineté numérique"],
+            essentiel: [
+              { label: "Rebond en novembre", text: "46 startups ont levé 281 M$ (+53 % sur un mois), portées à 71 % par la fintech." },
+              { label: "Année 2026 plus sélective", text: "2,6 milliards de dollars levés depuis janvier (-7 %), avec moins de startups financées (-19 %) et moins d'investisseurs actifs (-15 %)." },
+              { label: "Cap sur 2027", text: "les « Big Four » captent 91 % des fonds en novembre, mais l'IA appliquée et la souveraineté numérique gagnent du terrain." }
+            ],
+            sections: [
+              {
+                heading: "Novembre 2026 : le retour des gros chèques et de la fintech",
+                paragraphs: [
+                  "Novembre a redonné de l'élan à la tech continentale. Selon les données Africa : The Big Deal relayées par Sika Finance, 46 startups africaines du numérique ont levé 281 millions de dollars le mois dernier : +53 % par rapport à octobre (183 M$), +71 % sur un an (165 M$ en novembre 2025) et 18 % au-dessus de la moyenne des douze derniers mois (239 M$).",
+                  "Le volume d'opérations suit la cadence. Les 46 levées dépassent la moyenne mensuelle sur un an (42), dont 27 jeunes pousses financées entre 100 000 $ et 1 M$ (contre 25 en moyenne) — signe que les premiers tickets restent actifs.",
+                  "Sur ce seul mois, dette et capital arrivent quasi à égalité. La dette — des prêts ou lignes de crédit à rembourser sans céder de parts de l'entreprise — atteint 139 M$ (49 %). Les capitaux propres, ou equity — des fonds injectés en échange d'une entrée au capital —, totalisent 134 M$ (48 %).",
+                  "Cette poussée est tirée par la fintech, qui capte 71 % des montants de novembre, sa plus haute part mensuelle depuis décembre 2024. Trois deals pèsent lourd : la ligne de crédit de 100 M$ obtenue par Yoco en Afrique du Sud, une opération de 68 M$ au Nigeria, et les 22 M$ levés par Trella en Égypte."
+                ]
+              },
+              {
+                heading: "Hyper-concentration et tri sévère : l'autre réalité de 2026",
+                paragraphs: [
+                  "Ce rebond mensuel masque toutefois un déséquilibre persistant. En novembre, les « Big Four » — les quatre marchés qui dominent la tech africaine : Afrique du Sud, Nigeria, Égypte et Kenya — absorbent 91 % des financements. L'Afrique du Sud arrive en tête (118 M$), devant le Nigeria (95 M$, 13 startups financées contre 9 en moyenne). Hors de ce quatuor, seul le Maroc dépasse les 10 M$, grâce aux 12 M$ de Journify.",
+                  "Surtout, novembre tranche avec le bilan cumulé de 2026. Malgré un troisième trimestre solide (582,8 M$ pour 58 startups, selon Africa News Agency), le total de janvier à fin novembre plafonne à 2,6 milliards de dollars, soit -7 % par rapport à 2025. Pour égaler les 3,2 milliards de l'an dernier, il faudrait lever 533 M$ en décembre — un seuil pratiquement jamais atteint depuis la mi-2022.",
+                  "Sur l'année, la tendance dette/capital s'inverse aussi par rapport à novembre. Alors que la dette représente près de la moitié des montants du mois écoulé, elle recule de 23 % sur l'ensemble de 2026. À l'inverse, les capitaux propres (equity) progressent de 5 %, à 1,7 milliard de dollars : les investisseurs restent au capital, mais concentrent leurs paris.",
+                  "Le tri s'accentue : 383 startups ont été financées depuis janvier (-19 %) et le nombre d'investisseurs actifs baisse de 15 %. Côté liquidité, seules deux sorties (exits — rachats d'entreprises ou entrées en Bourse permettant aux investisseurs de récupérer leur mise) ont eu lieu en novembre, soit 40 en 2026 contre 45 un an plus tôt."
+                ]
+              },
+              {
+                heading: "Cap sur 2027 : l'IA appliquée et la souveraineté numérique en éclaireurs",
+                paragraphs: [
+                  "Au-delà de la fintech, deux tendances esquissent déjà 2027. En Afrique du Sud, 15 startups misent sur l'intelligence artificielle (IA) pour répondre aux défis quotidiens des entreprises et des populations, rapporte APAnews. L'enjeu : transformer l'IA en usages concrets, rentables et durables.",
+                  "Hors des grands hubs historiques, la maîtrise locale des outils numériques s'affirme également. Au Burkina Faso, des experts se mobilisent pour bâtir une IA souveraine, selon Africa Trade News.",
+                  "Pour la tech africaine, le défi de 2027 est posé : convertir la résilience des capitaux propres en un écosystème moins concentré, capable d'ouvrir de nouveaux relais de croissance au-delà de la fintech et des quatre marchés phares."
+                ]
+              }
+            ],
+            sources: [
+              { label: "Sika Finance / Africa : The Big Deal — « Tech : Les startups africaines ont levé 281 M$ en nov. 2026 » (8 déc. 2026)", url: "https://www.sikafinance.com/marches/tech-les-startups-africaines-ont-leve-281-millions-usd-en-novembre-2026_66232" },
+              { label: "Africa News Agency — Bilan T3 2026 : 582,8 M$ levés par 58 startups (7 oct. 2026)", url: "https://africa-news-agency.com/start-ups-la-tech-africaine-leve-583-millions-de-dollars-au-troisieme-trimestre-2026-son-meilleur-trimestre-de-lannee/" },
+              { label: "APAnews (15 déc. 2026) & Africa Trade News (23 déc. 2026) — Signaux IA 2027 issus du dossier de veille.", url: null }
+            ],
+            journal: {
+              journaliste: "Séparation nette novembre vs cumul 2026 ; vulgarisation financière ; opération nigériane de 68 M$ laissée anonyme conformément à la veille.",
+              redacteur: "Allègement du gras pour homogénéiser la lisibilité mobile ; précision « arrivent quasi à égalité » pour 49 % / 48 %.",
+              directeur: "BAT accordé (publie). Rigueur statistique, zéro extrapolation et transparence totale sur les sources."
+            }
+          }
+        ]
+      }
+    };
+
+    // Editorial 16:9 photos for all 12 articles (Ed. 03, Ed. 02 & Ed. 01)
+    const ARTICLE_PHOTOS = {"tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
+
+    function renderEditorialArt(articleId, mode = "card") {
+      const photo = ARTICLE_PHOTOS[articleId];
+      if (!photo) return "";
+      if (mode === "reader") {
+        return `
+          <div class="bg-[var(--card)]">
+            <div class="aspect-[16/9] w-full overflow-hidden bg-[var(--sidebar)]">
+              <img src="${photo.src}" alt="${photo.alt}" class="w-full h-full object-cover block" />
+            </div>
+            <figcaption class="px-4 py-2.5 border-t border-[var(--card-border)] flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-xs text-[var(--muted-foreground)]">
+              <span>${photo.caption}</span>
+              <span class="font-mono shrink-0">${photo.credit}</span>
+            </figcaption>
+          </div>
+        `;
+      }
+      if (mode === "lead") {
+        return `
+          <div class="aspect-[16/9] w-full overflow-hidden bg-[var(--sidebar)]">
+            <img src="${photo.src}" alt="${photo.alt}" class="photo-zoom w-full h-full object-cover block" />
+          </div>
+        `;
+      }
+      return `
+        <div class="aspect-[16/9] w-full overflow-hidden bg-[var(--sidebar)]">
+          <img src="${photo.src}" alt="${photo.alt}" class="photo-zoom w-full h-full object-cover block" />
+        </div>
+      `;
+    }
+
+    const DATA_SPOTLIGHTS = {
+      // Edition 03 spotlights
+      foncier: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 480 205" class="w-full min-w-[320px] h-auto" role="img" aria-label="Poids des litiges fonciers dans les tribunaux maliens">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">MALI · PART DU FONCIER DANS LES CONTENTIEUX (CNDH 2025 / JUSTICE)</text>
+
+              <text x="0" y="64" fill="var(--muted-foreground)" font-size="12">Juridictions judiciaires</text>
+              <rect x="165" y="46" width="112" height="26" rx="4" fill="var(--chart-2)" />
+              <text x="287" y="64" fill="var(--foreground)" font-size="12" font-weight="700">~40 % des affaires</text>
+
+              <text x="0" y="118" fill="var(--foreground)" font-size="12" font-weight="700">Juridictions admin.</text>
+              <rect x="165" y="100" width="252" height="26" rx="4" fill="var(--primary)" />
+              <text x="425" y="118" fill="var(--foreground)" font-size="12" font-weight="700">90 %</text>
+
+              <text x="0" y="168" fill="var(--muted-foreground)" font-size="12">Déploiement actuel</text>
+              <rect x="165" y="150" width="140" height="26" rx="4" fill="var(--chart-3)" opacity="0.85" />
+              <text x="315" y="168" fill="var(--foreground)" font-size="12" font-weight="600">Bamako + 9 cercles</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Portail public</div>
+              <div class="font-editorial text-lg font-bold mt-1 break-all">foncier.finances.ml</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Présenté le 24 déc. 2026</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Périmètre initial</div>
+              <div class="font-editorial text-2xl font-bold mt-1">1 + 9</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Bamako + 9 cercles couverts</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Volet justice (CNT)</div>
+              <div class="font-editorial text-xl font-bold mt-1">22 oct. 2026</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Pôle judiciaire spécialisé</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Angles morts</div>
+              <div class="font-editorial text-2xl font-bold mt-1">2 inconnues</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Délais &amp; calendrier national</div>
+            </div>
+          </div>
+        </div>
+      `,
+      tchad: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 480 225" class="w-full min-w-[320px] h-auto" role="img" aria-label="Pertes officielles de l'armée tchadienne dans le bassin du lac Tchad">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">LAC TCHAD · SOLDATS TUÉS (BILANS OFFICIELS CITÉS PAR APANEWS)</text>
+
+              <text x="0" y="54" fill="var(--muted-foreground)" font-size="12">Bohoma (2020)</text>
+              <rect x="148" y="38" width="230" height="20" rx="4" fill="var(--border)" />
+              <text x="386" y="53" fill="var(--foreground)" font-size="12" font-weight="600">~100</text>
+
+              <text x="0" y="92" fill="var(--muted-foreground)" font-size="12">Barkaram (2024)</text>
+              <rect x="148" y="76" width="92" height="20" rx="4" fill="var(--chart-2)" opacity="0.7" />
+              <text x="248" y="91" fill="var(--foreground)" font-size="12" font-weight="600">~40</text>
+
+              <text x="0" y="130" fill="var(--muted-foreground)" font-size="12">Haskanite (2025)</text>
+              <rect x="148" y="114" width="55" height="20" rx="4" fill="var(--chart-3)" opacity="0.75" />
+              <text x="211" y="129" fill="var(--foreground)" font-size="12" font-weight="600">24 (+3 civils)</text>
+
+              <text x="0" y="168" fill="var(--muted-foreground)" font-size="12">Tolorom (mai 26)</text>
+              <rect x="148" y="152" width="53" height="20" rx="4" fill="var(--chart-3)" opacity="0.75" />
+              <text x="209" y="167" fill="var(--foreground)" font-size="12" font-weight="600">23 (26 blessés)</text>
+
+              <text x="0" y="206" fill="var(--foreground)" font-size="12" font-weight="700">Ligui 3 (déc. 26)</text>
+              <rect x="148" y="190" width="129" height="20" rx="4" fill="var(--primary)" />
+              <text x="285" y="205" fill="var(--foreground)" font-size="12" font-weight="700">56 (145 blessés)</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Combats Ligui 3</div>
+              <div class="font-editorial text-2xl font-bold mt-1">~5 heures</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Près de la frontière nigérienne</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Bilan armée (off.)</div>
+              <div class="font-editorial text-2xl font-bold mt-1">56 / 145</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Tués / blessés (dont 3 graves)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Revendiqué armée</div>
+              <div class="font-editorial text-2xl font-bold mt-1">&gt; 200</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Combattants (non vérifié ind.)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Factions actives</div>
+              <div class="font-editorial text-xl font-bold mt-1">JAS &amp; ISWAP</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Présence durable au lac Tchad</div>
+            </div>
+          </div>
+        </div>
+      `,
+      afrobasket: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">28E ÉDITION · YAOUNDÉ</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">23 juil.–1er août</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>3e accueil camerounais</strong> en 12 ans (après 2015 et 2021) au Palais polyvalent des sports.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">PALMARÈS HISTORIQUE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">11 vs 7 titres</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Le <strong>Sénégal</strong> (11 sacres) reste leader devant le <strong>Nigeria</strong> (7 trophées, tenant du titre).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">ABIDJAN 2025 · PODIUM</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">78–64 · 66–65</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Finale <strong>Nigeria–Mali</strong> (78–64) et sensation du <strong>Soudan du Sud</strong> face au Sénégal (66–65).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">QUALIFIÉS &amp; CALENDRIER</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">5 équipes</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Nigeria, Mali, Soudan du Sud, Sénégal, Cameroun ; éliminatoires en <strong>mai–juin 2027</strong>.</p>
+          </div>
+        </div>
+      `,
+      // Edition 02 spotlights
+      truecaller: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 480 215" class="w-full min-w-[320px] h-auto" role="img" aria-label="Indicateurs Truecaller Nigeria 2026">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">NIGERIA · ÉVOLUTION JANVIER → NOVEMBRE 2026 (DONNÉES TRUECALLER / APANEWS)</text>
+
+              <text x="0" y="54" fill="var(--muted-foreground)" font-size="12">Blocage janv.</text>
+              <rect x="118" y="38" width="214" height="22" rx="4" fill="var(--chart-2)" opacity="0.65" />
+              <text x="342" y="54" fill="var(--foreground)" font-size="12" font-weight="600">65 %</text>
+
+              <text x="0" y="94" fill="var(--foreground)" font-size="12" font-weight="700">Blocage nov.</text>
+              <rect x="118" y="78" width="244" height="22" rx="4" fill="var(--primary)" />
+              <text x="372" y="94" fill="var(--foreground)" font-size="12" font-weight="700">74 % (~3 sur 4)</text>
+
+              <text x="0" y="142" fill="var(--muted-foreground)" font-size="12">Alertes janv.</text>
+              <rect x="118" y="126" width="130" height="22" rx="4" fill="var(--border)" />
+              <text x="258" y="142" fill="var(--foreground)" font-size="12" font-weight="600">39,4 M / mois</text>
+
+              <text x="0" y="182" fill="var(--foreground)" font-size="12" font-weight="700">Alertes nov.</text>
+              <rect x="118" y="166" width="245" height="22" rx="4" fill="var(--chart-3)" />
+              <text x="372" y="182" fill="var(--foreground)" font-size="12" font-weight="700">74,3 M (x1,9)</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Appels bloqués</div>
+              <div class="font-editorial text-2xl font-bold mt-1">48,9 Md</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Sur 69,2 Md identifiés</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Taux de réponse</div>
+              <div class="font-editorial text-2xl font-bold mt-1">2,3 %</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Divisé par 2 (vs 4,6 % janv.)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Signalements</div>
+              <div class="font-editorial text-2xl font-bold mt-1">+70 %</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Au-dessus de la moy. mondiale</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Bénin (SBIN)</div>
+              <div class="font-editorial text-2xl font-bold mt-1">+11 M</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Abonnés mobiles · 61 % Maroc Telecom</div>
+            </div>
+          </div>
+        </div>
+      `,
+      athletisme: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">3 000 M STEEPLE (H)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">7 min 57 s 25</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Soufiane El Bakkali</strong> (Maroc) : n° 1 mondial &amp; MPM à Rabat (31 mai).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">3 000 M STEEPLE (F)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">8 min 51 s 06</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">MPM de <strong>Peruth Chemutai</strong> (Ouganda) ; <strong>Faith Cherotich</strong> (Kenya) n° 1 mondiale.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">100 M HAIES (F)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">12 s 23</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Tobi Amusan</strong> (Nigeria), 2e mondiale derrière Masai Russell, championne d'Afrique.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">DIVERSITÉ CONTINENTALE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">9 nations</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Maroc, Éthiopie, Kenya, Ouganda, Tunisie, Nigeria, Botswana, Afrique du Sud, Niger.</p>
+          </div>
+        </div>
+      `,
+      patrimoine: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">23E FIFM MARRAKECH</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">~50 000</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Spectateurs gratuits, 74 films (38 pays), Étoile d'Or au Camerounais Kouemo Yanghu.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">ATELIERS DE L'ATLAS</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">125 000 €</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">10 projets primés sur 410 candidatures pour soutenir le cinéma de demain.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">DAK'ART &amp; BAMAKO</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">49 artistes</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Dont 25 femmes aux 15e Rencontres de Bamako (26 pays) ; 20 M FCFA au Grand Prix Dak'Art.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">UNESCO XIAMEN (2–3 DÉC.)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">3 pays AES</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Parenté à plaisanterie inscrite ; dossier zellige en débat ; appel aux restitutions.</p>
+          </div>
+        </div>
+      `,
+      // Edition 01 spotlights
+      tech: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 480 210" class="w-full min-w-[320px] h-auto" role="img" aria-label="Levées mensuelles startups africaines">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">LEVÉES MENSUELLES (MILLIONS USD · AFRICA THE BIG DEAL / SIKA FINANCE)</text>
+              <text x="0" y="54" fill="var(--muted-foreground)" font-size="12">Nov. 2025</text>
+              <rect x="92" y="38" width="165" height="22" rx="4" fill="var(--border)" />
+              <text x="266" y="54" fill="var(--foreground)" font-size="12" font-weight="600">165 M$</text>
+              <text x="0" y="96" fill="var(--muted-foreground)" font-size="12">Oct. 2026</text>
+              <rect x="92" y="80" width="183" height="22" rx="4" fill="var(--chart-2)" opacity="0.7" />
+              <text x="284" y="96" fill="var(--foreground)" font-size="12" font-weight="600">183 M$</text>
+              <text x="0" y="138" fill="var(--muted-foreground)" font-size="12">Moy. 12 mois</text>
+              <rect x="92" y="122" width="239" height="22" rx="4" fill="var(--chart-3)" opacity="0.75" />
+              <text x="340" y="138" fill="var(--foreground)" font-size="12" font-weight="600">239 M$</text>
+              <text x="0" y="180" fill="var(--foreground)" font-size="12" font-weight="700">Nov. 2026</text>
+              <rect x="92" y="164" width="281" height="22" rx="4" fill="var(--primary)" />
+              <text x="382" y="180" fill="var(--foreground)" font-size="12" font-weight="700">281 M$ (+53 %)</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Part Fintech (nov.)</div>
+              <div class="font-editorial text-2xl font-bold mt-1">71 %</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Yoco 100 M$ · Nigeria 68 M$</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Big Four (nov.)</div>
+              <div class="font-editorial text-2xl font-bold mt-1">91 %</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Maroc : 12 M$ (Journify)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Cumul 2026</div>
+              <div class="font-editorial text-2xl font-bold mt-1">2,6 Md$</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">-7 % vs 2025 (383 startups)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Equity 2026</div>
+              <div class="font-editorial text-2xl font-bold mt-1">+5 %</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">1,7 Md$ · Dette : -23 %</div>
+            </div>
+          </div>
+        </div>
+      `,
+      caf: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">EXERCICE CLOS JUIN 2026</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">284 M$</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Revenus totaux de la CAF pour <strong>31,2 M$</strong> de bénéfice net.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">54 FÉDÉRATIONS</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">700 000 $</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Soutien annuel par association membre depuis juillet 2026.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MONDIAL FÉMININ U17</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1er titre</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Nigeria (2-1 vs Japon, 7 nov.) : première Coupe du monde féminine FIFA africaine.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">FOOTBALL SCOLAIRE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1,2 M</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Près de 1,2 million d'élèves issus de 59 000 établissements (49 pays).</p>
+          </div>
+        </div>
+      `,
+      culture: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">LAGOS · 18–30 DÉC.</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">+300 artistes</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Au <em>Detty December Fest</em> (Wizkid, Lauryn Hill, Davido).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">FESTIVALS FRANCOPHONES</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">5e édition</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><em>WeLovEya</em> (+50 000 en 2025) et <em>Mother Africa</em> (+40 000).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">DYNAMIQUE BÉNIN</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">+22 %</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Hausse des visiteurs en 2025 et réductions sur vols Paris–Cotonou.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">BILAN NATIONAL IVOIRIEN</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1 067 hôtels</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Construits de 2011 à 2025 (6,3 M visiteurs en 2024).</p>
+          </div>
+        </div>
+      `
+    };
+
+    // App State (defaults to today's Edition 02!)
+    let state = {
+      activeEditionId: "ed03",
+      activeSection: "all",
+      activeArticleId: null,
+      activeChart: "foncier",
+      searchQuery: "",
+      readerFontScale: 1.0
+    };
+
+    // DOM refs
+    const viewFrontpage = document.getElementById("view-frontpage");
+    const viewReader = document.getElementById("view-reader");
+    const viewRedaction = document.getElementById("view-redaction");
+    const leadSlot = document.getElementById("lead-story-slot");
+    const secondarySection = document.getElementById("secondary-grid-section");
+    const secondaryGridTitle = document.getElementById("secondary-grid-title");
+    const secondarySlot = document.getElementById("secondary-grid-slot");
+    const dataSpotlightSection = document.getElementById("data-spotlight-section");
+    const dataSpotlightHeading = document.getElementById("data-spotlight-heading");
+    const dataSpotlightTabs = document.getElementById("data-spotlight-tabs");
+    const dataSpotlightBody = document.getElementById("data-spotlight-body");
+    const filterStatusText = document.getElementById("filter-status-text");
+    const readerContent = document.getElementById("reader-content");
+    const readerPagination = document.getElementById("reader-pagination");
+    const readingProgressWrap = document.getElementById("reading-progress-wrap");
+    const readingProgressBar = document.getElementById("reading-progress-bar");
+    const searchDrawer = document.getElementById("search-drawer");
+    const searchInput = document.getElementById("search-input");
+    const btnToggleSearch = document.getElementById("btn-toggle-search");
+    const batAuditTbody = document.getElementById("bat-audit-tbody");
+
+    function getEdition() {
+      return EDITIONS[state.activeEditionId];
+    }
+
+    function updateChrome() {
+      const ed = getEdition();
+      document.title = `ÇabukÇabuk — ${ed.number} · ${ed.dateLong}`;
+      document.getElementById("header-date-label").textContent = ed.dateLong;
+      document.getElementById("masthead-badge").textContent = ed.badge;
+      document.getElementById("thread-edition-pill").textContent = ed.number;
+      document.getElementById("thread-theme-text").textContent = ed.filConducteur;
+      document.getElementById("footer-edition-label").textContent = `${ed.number} — ${ed.dateLong}`;
+
+      document.getElementById("edito-teaser-kicker").textContent = `Édito du Directeur de publication · ${ed.number}`;
+      document.getElementById("edito-teaser-title").textContent = `« ${ed.edito.titre} »`;
+      document.getElementById("edito-teaser-excerpt").textContent = ed.edito.excerpt;
+
+      document.querySelectorAll(".edition-btn").forEach((btn) => {
+        const active = btn.dataset.edition === state.activeEditionId;
+        if (active) {
+          btn.classList.add("bg-[var(--primary)]", "text-[var(--primary-foreground)]", "font-semibold");
+          btn.classList.remove("text-[var(--muted-foreground)]");
+        } else {
+          btn.classList.remove("bg-[var(--primary)]", "text-[var(--primary-foreground)]", "font-semibold");
+          btn.classList.add("text-[var(--muted-foreground)]");
+        }
+      });
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        const sec = btn.dataset.section;
+        const selected = !state.activeArticleId && state.activeSection === sec;
+        btn.setAttribute("aria-selected", selected ? "true" : "false");
+      });
+    }
+
+    function getFilteredArticles() {
+      const ed = getEdition();
+      const q = state.searchQuery.trim().toLowerCase();
+      return ed.articles.filter((a) => {
+        const matchSection = state.activeSection === "all" || a.rubrique === state.activeSection;
+        if (!matchSection) return false;
+        if (!q) return true;
+        const haystack = [
+          a.titre,
+          a.chapo,
+          a.rubriqueLabel,
+          ...a.motsCles,
+          ...a.essentiel.map((e) => e.label + " " + e.text),
+          ...a.sections.flatMap((s) => [s.heading, ...s.paragraphs])
+        ].join(" ").toLowerCase();
+        return haystack.includes(q);
+      });
+    }
+
+    function renderFrontpage() {
+      const ed = getEdition();
+      viewFrontpage.classList.remove("hidden");
+      viewReader.classList.add("hidden");
+      viewRedaction.classList.add("hidden");
+      readingProgressWrap.classList.add("hidden");
+
+      const filtered = getFilteredArticles();
+
+      if (state.searchQuery.trim()) {
+        filterStatusText.textContent = `${filtered.length} article${filtered.length > 1 ? "s" : ""} correspondant à « ${state.searchQuery.trim()} »`;
+      } else if (state.activeSection === "all") {
+        filterStatusText.textContent = "4 décryptages publiés · Tous validés BAT";
+      } else {
+        const label = filtered[0] ? filtered[0].rubriqueLabel : state.activeSection;
+        filterStatusText.textContent = `Rubrique : ${label} · 1 décryptage publié`;
+      }
+
+      if (filtered.length === 0) {
+        leadSlot.innerHTML = `
+          <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-8 text-center space-y-2">
+            <div class="font-editorial text-lg font-bold">Aucun article trouvé dans ${ed.number}</div>
+            <p class="text-sm text-[var(--muted-foreground)]">Essayez un autre mot-clé ou basculez vers l'autre édition.</p>
+            <button type="button" id="btn-reset-empty" class="mt-2 px-4 py-2 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold cursor-pointer">
+              Afficher toute l'édition
+            </button>
+          </div>
+        `;
+        secondarySection.classList.add("hidden");
+        dataSpotlightSection.classList.add("hidden");
+        const resetBtn = document.getElementById("btn-reset-empty");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => {
+            state.searchQuery = "";
+            searchInput.value = "";
+            state.activeSection = "all";
+            render();
+          });
+        }
+        return;
+      }
+
+      const lead = filtered[0];
+      const rest = filtered.slice(1);
+
+      leadSlot.innerHTML = `
+        <article
+          class="card-interactive bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 sm:p-7 cursor-pointer"
+          data-open-article="${lead.id}"
+          tabindex="0"
+          role="button"
+          aria-label="Lire ${lead.titre}"
+        >
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-7 space-y-3.5">
+              <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+                <span class="font-semibold text-[var(--primary)]">${lead.placement}</span>
+                <span class="text-[var(--muted-foreground)]">·</span>
+                <span class="text-[var(--muted-foreground)]">${lead.format} · ${lead.readingTime}</span>
+                <span class="text-[var(--muted-foreground)]">·</span>
+                <span class="text-[var(--success)] font-semibold">BAT ✓</span>
+              </div>
+              <h1 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight text-[var(--foreground)]">
+                ${lead.titre}
+              </h1>
+              <p class="text-sm sm:text-base text-[var(--muted-foreground)] leading-relaxed">
+                ${lead.chapo}
+              </p>
+              <div class="pt-2 space-y-1.5 border-t border-[var(--card-border)]">
+                <div class="text-xs font-mono uppercase tracking-wider text-[var(--muted-foreground)]">L'essentiel en 3 points</div>
+                <ul class="space-y-1.5 text-xs sm:text-sm text-[var(--foreground)]">
+                  ${lead.essentiel.map((item) => `
+                    <li class="flex items-start gap-2">
+                      <span class="text-[var(--primary)] font-bold shrink-0">—</span>
+                      <span><strong>${item.label}</strong> : ${item.text}</span>
+                    </li>
+                  `).join("")}
+                </ul>
+              </div>
+              <div class="pt-3 flex flex-wrap items-center justify-between gap-3">
+                <span class="text-xs text-[var(--muted-foreground)]">Par ${lead.auteur} · ${lead.date}</span>
+                <span class="inline-flex items-center gap-1 text-xs font-semibold text-[var(--primary)]">
+                  Lire le décryptage complet →
+                </span>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-3">
+              <div class="rounded-lg overflow-hidden border border-[var(--card-border)]">
+                ${renderEditorialArt(lead.id, "lead")}
+              </div>
+              <div class="flex items-center justify-between px-3.5 py-2.5 rounded-lg bg-[var(--background)] border border-[var(--card-border)] text-xs gap-2">
+                <span class="text-[var(--muted-foreground)]">${lead.keyMetricLabel}</span>
+                <span class="font-editorial text-lg font-bold text-[var(--foreground)] shrink-0">${lead.keyMetric}</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      `;
+
+      if (rest.length > 0) {
+        secondarySection.classList.remove("hidden");
+        secondaryGridTitle.textContent =
+          state.activeSection === "all" && !state.searchQuery.trim()
+            ? `Dans ${ed.number} — Co-Une Magazine & Rubriques`
+            : "Autres résultats dans l'édition";
+        secondarySlot.innerHTML = rest.map((a) => `
+          <article
+            class="card-interactive bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 flex flex-col justify-between gap-4 cursor-pointer"
+            data-open-article="${a.id}"
+            tabindex="0"
+            role="button"
+            aria-label="Lire ${a.titre}"
+          >
+            <div class="space-y-3">
+              <div class="rounded-lg overflow-hidden border border-[var(--card-border)]">
+                ${renderEditorialArt(a.id)}
+              </div>
+              <div class="flex items-center justify-between gap-2 text-xs font-mono">
+                <span class="font-semibold text-[var(--primary)]">${a.placementShort}</span>
+                <span class="text-[var(--muted-foreground)]">${a.readingTime} · BAT ✓</span>
+              </div>
+              <h3 class="font-editorial text-xl font-bold leading-snug text-[var(--foreground)]">
+                ${a.titre}
+              </h3>
+              <p class="text-sm text-[var(--muted-foreground)] leading-relaxed">
+                ${a.chapo}
+              </p>
+            </div>
+            <div class="pt-3 border-t border-[var(--card-border)] flex items-center justify-between gap-2 text-xs">
+              <span class="text-[var(--muted-foreground)] truncate">${a.auteur}</span>
+              <span class="font-semibold text-[var(--primary)] shrink-0">Lire →</span>
+            </div>
+          </article>
+        `).join("");
+      } else {
+        secondarySection.classList.add("hidden");
+      }
+
+      if (state.activeSection === "all" && !state.searchQuery.trim()) {
+        dataSpotlightSection.classList.remove("hidden");
+        renderDataSpotlight();
+      } else {
+        dataSpotlightSection.classList.add("hidden");
+      }
+
+      document.querySelectorAll("[data-open-article]").forEach((el) => {
+        const open = () => openArticle(el.dataset.openArticle);
+        el.addEventListener("click", open);
+        el.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            open();
+          }
+        });
+      });
+    }
+
+    function renderDataSpotlight() {
+      const ed = getEdition();
+      if (!ed.charts.some((c) => c.id === state.activeChart)) {
+        state.activeChart = ed.defaultChart;
+      }
+      dataSpotlightHeading.textContent = `Repères visuels — ${ed.number}`;
+      dataSpotlightTabs.innerHTML = ed.charts.map((c) => {
+        const active = c.id === state.activeChart;
+        const cls = active
+          ? "bg-[var(--primary)] text-[var(--primary-foreground)] border-[var(--primary)] font-semibold"
+          : "bg-[var(--background)] text-[var(--muted-foreground)] border-[var(--border)]";
+        return `<button type="button" data-chart="${c.id}" class="chart-tab-btn px-3 py-1.5 text-xs rounded-md border cursor-pointer transition-colors ${cls}">${c.label}</button>`;
+      }).join("");
+
+      dataSpotlightTabs.querySelectorAll(".chart-tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeChart = btn.dataset.chart;
+          renderDataSpotlight();
+        });
+      });
+
+      dataSpotlightBody.innerHTML = DATA_SPOTLIGHTS[state.activeChart]();
+    }
+
+    function openArticle(articleId) {
+      state.activeArticleId = articleId;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function renderReader() {
+      const ed = getEdition();
+      const idx = ed.articles.findIndex((a) => a.id === state.activeArticleId);
+      if (idx === -1) {
+        state.activeArticleId = null;
+        renderFrontpage();
+        return;
+      }
+      const a = ed.articles[idx];
+      viewFrontpage.classList.add("hidden");
+      viewRedaction.classList.add("hidden");
+      viewReader.classList.remove("hidden");
+      readingProgressWrap.classList.remove("hidden");
+
+      readerContent.innerHTML = `
+        <header class="space-y-4 pb-6 border-b border-[var(--border)]">
+          <div class="flex flex-wrap items-center gap-2 text-xs font-mono">
+            <span class="px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-semibold">${a.rubriqueLabel}</span>
+            <span class="text-[var(--muted-foreground)]">${ed.number} · ${a.placement}</span>
+            <span class="text-[var(--muted-foreground)]">·</span>
+            <span class="text-[var(--muted-foreground)]">${a.format} · ${a.readingTime}</span>
+            <span class="text-[var(--muted-foreground)]">·</span>
+            <span class="text-[var(--success)] font-semibold">BAT Approuvé</span>
+          </div>
+          <h1 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight text-[var(--foreground)]">
+            ${a.titre}
+          </h1>
+          <p class="text-base sm:text-lg text-[var(--muted-foreground)] leading-relaxed font-medium">
+            ${a.chapo}
+          </p>
+          <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] pt-1">
+            <span>Par <strong class="text-[var(--foreground)]">${a.auteur}</strong> · Publié le ${a.date}</span>
+            <span>Relecture : Rédacteur en chef · BAT : Directeur de publication</span>
+          </div>
+        </header>
+
+        <section class="my-6 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-2.5">
+          <div class="text-xs font-mono uppercase tracking-widest text-[var(--primary)] font-semibold">
+            L'essentiel en 3 points
+          </div>
+          <ul class="space-y-2 text-sm text-[var(--foreground)]">
+            ${a.essentiel.map((e) => `
+              <li class="flex items-start gap-2.5">
+                <span class="text-[var(--primary)] font-bold shrink-0">—</span>
+                <span><strong>${e.label}</strong> : ${e.text}</span>
+              </li>
+            `).join("")}
+          </ul>
+        </section>
+
+        <figure class="my-6 rounded-xl overflow-hidden border border-[var(--border)]">
+          ${renderEditorialArt(a.id, "reader")}
+        </figure>
+
+        <div id="reader-prose-body" class="article-prose text-[var(--foreground)]" style="font-size: ${state.readerFontScale}rem">
+          ${a.sections.map((sec) => `
+            <section>
+              <h2>${sec.heading}</h2>
+              ${sec.paragraphs.map((p) => `<p>${p}</p>`).join("")}
+            </section>
+          `).join("")}
+        </div>
+
+        <div class="mt-8 pt-5 border-t border-[var(--card-border)] flex flex-wrap gap-2">
+          ${a.motsCles.map((kw) => `
+            <button
+              type="button"
+              data-keyword="${kw}"
+              class="kw-pill px-2.5 py-1 rounded-md text-xs border border-[var(--border)] bg-[var(--card)] text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer"
+            >
+              #${kw}
+            </button>
+          `).join("")}
+        </div>
+
+        <section class="mt-8 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)] space-y-2.5">
+          <h3 class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)] font-semibold">
+            Sources &amp; vérifications
+          </h3>
+          <ul class="space-y-2 text-xs sm:text-sm">
+            ${a.sources.map((s) => `
+              <li class="flex items-start gap-2">
+                <span class="text-[var(--primary)] shrink-0">↗</span>
+                ${s.url
+                  ? `<a href="${s.url}" target="_blank" rel="noopener noreferrer" class="text-[var(--link)] hover:underline break-words">${s.label}</a>`
+                  : `<span class="text-[var(--muted-foreground)]">${s.label}</span>`
+                }
+              </li>
+            `).join("")}
+          </ul>
+        </section>
+
+        <details class="mt-5 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
+          <summary class="text-xs font-mono uppercase tracking-widest text-[var(--foreground)] font-semibold cursor-pointer select-none">
+            Transparence rédactionnelle — Journal de relecture &amp; BAT (3 étapes)
+          </summary>
+          <div class="mt-4 space-y-3 text-xs leading-relaxed text-[var(--muted-foreground)]">
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+              <div class="font-semibold text-[var(--foreground)] mb-1">1. ${a.auteur}</div>
+              <p>${a.journal.journaliste}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+              <div class="font-semibold text-[var(--foreground)] mb-1">2. Rédacteur en chef (Relecture &amp; Fact-checking)</div>
+              <p>${a.journal.redacteur}</p>
+            </div>
+            <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
+              <div class="font-semibold text-[var(--success)] mb-1">3. Directeur de publication (Bon à Tirer)</div>
+              <p>${a.journal.directeur}</p>
+            </div>
+          </div>
+        </details>
+      `;
+
+      readerContent.querySelectorAll(".kw-pill").forEach((pill) => {
+        pill.addEventListener("click", () => {
+          state.activeArticleId = null;
+          state.activeSection = "all";
+          state.searchQuery = pill.dataset.keyword;
+          searchInput.value = pill.dataset.keyword;
+          searchDrawer.classList.remove("hidden");
+          btnToggleSearch.setAttribute("aria-expanded", "true");
+          render();
+        });
+      });
+
+      const prev = ed.articles[(idx - 1 + ed.articles.length) % ed.articles.length];
+      const next = ed.articles[(idx + 1) % ed.articles.length];
+      readerPagination.innerHTML = `
+        <button type="button" data-jump="${prev.id}" class="text-left p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">← Article précédent · ${prev.rubriqueLabel}</div>
+          <div class="font-editorial text-sm font-bold mt-1 text-[var(--foreground)]">${prev.titre}</div>
+        </button>
+        <button type="button" data-jump="${next.id}" class="text-left sm:text-right p-4 rounded-xl bg-[var(--card)] border border-[var(--border)] hover:border-[var(--primary)] transition-colors cursor-pointer">
+          <div class="text-xs font-mono text-[var(--muted-foreground)]">${next.rubriqueLabel} · Article suivant →</div>
+          <div class="font-editorial text-sm font-bold mt-1 text-[var(--foreground)]">${next.titre}</div>
+        </button>
+      `;
+      readerPagination.querySelectorAll("[data-jump]").forEach((btn) => {
+        btn.addEventListener("click", () => openArticle(btn.dataset.jump));
+      });
+
+      updateReadingProgress();
+    }
+
+    function renderRedaction() {
+      const ed = getEdition();
+      viewFrontpage.classList.add("hidden");
+      viewReader.classList.add("hidden");
+      viewRedaction.classList.remove("hidden");
+      readingProgressWrap.classList.add("hidden");
+
+      document.getElementById("redaction-bat-date").textContent = `BAT global délivré le ${ed.dateShort}`;
+      document.getElementById("bat-audit-heading").textContent = `Registre des Bons à Tirer (BAT) — ${ed.number}`;
+
+      document.getElementById("full-edito-slot").innerHTML = `
+        <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)] mb-2">
+          Édito · ${ed.number} — ${ed.dateLong}
+        </div>
+        <h1 class="font-editorial text-2xl sm:text-3xl font-bold text-[var(--foreground)] leading-tight mb-5">
+          ${ed.edito.titre}
+        </h1>
+        <div class="article-prose text-base text-[var(--foreground)]">
+          ${ed.edito.paragraphs.map((p) => `<p>${p}</p>`).join("")}
+        </div>
+        <div class="mt-4 pt-4 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted-foreground)]">
+          <span class="italic font-medium text-[var(--foreground)]">— Le Directeur de publication</span>
+          <span class="font-mono">Statut : Publié · BAT Approuvé</span>
+        </div>
+      `;
+
+      batAuditTbody.innerHTML = ed.articles.map((a) => `
+        <tr class="hover:bg-[var(--background)] transition-colors">
+          <td class="p-3.5 font-mono font-semibold text-[var(--foreground)] whitespace-nowrap">${a.placementShort}</td>
+          <td class="p-3.5">
+            <div class="text-[var(--muted-foreground)] mb-0.5">${a.rubriqueLabel}</div>
+            <button type="button" data-audit-open="${a.id}" class="font-editorial text-sm font-bold text-[var(--foreground)] hover:text-[var(--primary)] text-left cursor-pointer">
+              ${a.titre}
+            </button>
+          </td>
+          <td class="p-3.5 whitespace-nowrap">
+            <span class="px-2 py-0.5 rounded bg-[var(--background)] border border-[var(--card-border)] text-[var(--success)] font-mono font-semibold">
+              Approuvé · Publié
+            </span>
+          </td>
+          <td class="p-3.5 text-[var(--muted-foreground)] leading-relaxed min-w-[260px]">
+            ${a.journal.directeur}
+          </td>
+        </tr>
+      `).join("");
+
+      batAuditTbody.querySelectorAll("[data-audit-open]").forEach((btn) => {
+        btn.addEventListener("click", () => openArticle(btn.dataset.auditOpen));
+      });
+    }
+
+    function render() {
+      updateChrome();
+      syncPodcastPlayer();
+      if (state.activeArticleId) {
+        renderReader();
+      } else if (state.activeSection === "redaction") {
+        renderRedaction();
+      } else {
+        renderFrontpage();
+      }
+    }
+
+    function updateReadingProgress() {
+      if (viewReader.classList.contains("hidden")) return;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? Math.min(100, Math.max(0, (window.scrollY / docHeight) * 100)) : 0;
+      readingProgressBar.style.width = `${pct}%`;
+    }
+
+    // Event bindings
+    document.querySelectorAll(".edition-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeEditionId = btn.dataset.edition;
+        state.activeArticleId = null;
+        state.activeSection = "all";
+        state.activeChart = EDITIONS[state.activeEditionId].defaultChart;
+        state.searchQuery = "";
+        searchInput.value = "";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        state.activeArticleId = null;
+        state.activeSection = btn.dataset.section;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    });
+
+    document.getElementById("brand-home-btn").addEventListener("click", () => {
+      state.activeArticleId = null;
+      state.activeSection = "all";
+      state.searchQuery = "";
+      searchInput.value = "";
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("btn-open-edito").addEventListener("click", () => {
+      state.activeArticleId = null;
+      state.activeSection = "redaction";
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("btn-read-full-edito").addEventListener("click", () => {
+      state.activeArticleId = null;
+      state.activeSection = "redaction";
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("btn-back-frontpage").addEventListener("click", () => {
+      state.activeArticleId = null;
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    document.getElementById("btn-redaction-back").addEventListener("click", () => {
+      state.activeSection = "all";
+      render();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    btnToggleSearch.addEventListener("click", () => {
+      const hidden = searchDrawer.classList.toggle("hidden");
+      btnToggleSearch.setAttribute("aria-expanded", hidden ? "false" : "true");
+      if (!hidden) searchInput.focus();
+    });
+
+    searchInput.addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      if (state.activeArticleId || state.activeSection === "redaction") {
+        state.activeArticleId = null;
+        state.activeSection = "all";
+      }
+      render();
+    });
+
+    document.getElementById("btn-clear-search").addEventListener("click", () => {
+      state.searchQuery = "";
+      searchInput.value = "";
+      render();
+    });
+
+    document.getElementById("btn-font-inc").addEventListener("click", () => {
+      state.readerFontScale = Math.min(1.3, +(state.readerFontScale + 0.08).toFixed(2));
+      const prose = document.getElementById("reader-prose-body");
+      if (prose) prose.style.fontSize = `${state.readerFontScale}rem`;
+    });
+
+    document.getElementById("btn-font-dec").addEventListener("click", () => {
+      state.readerFontScale = Math.max(0.88, +(state.readerFontScale - 0.08).toFixed(2));
+      const prose = document.getElementById("reader-prose-body");
+      if (prose) prose.style.fontSize = `${state.readerFontScale}rem`;
+    });
+
+    document.getElementById("btn-copy-summary").addEventListener("click", (e) => {
+      const ed = getEdition();
+      const a = ed.articles.find((item) => item.id === state.activeArticleId);
+      if (!a) return;
+      const text = [
+        `ÇabukÇabuk (${ed.number}) — ${a.rubriqueLabel} (${a.date})`,
+        a.titre,
+        "",
+        a.chapo,
+        "",
+        "L'essentiel en 3 points :",
+        ...a.essentiel.map((pt) => `- ${pt.label} : ${pt.text}`)
+      ].join("\n");
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {});
+      }
+      const btn = e.currentTarget;
+      const orig = btn.textContent;
+      btn.textContent = "Copié ✓";
+      setTimeout(() => { btn.textContent = orig; }, 1800);
+    });
+
+
+    const PODCASTS = {"ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
+
+    const podAudio = document.getElementById("pod-audio");
+    const podPlayBtn = document.getElementById("pod-play-btn");
+    const podTitle = document.getElementById("pod-title");
+    const podSubtitle = document.getElementById("pod-subtitle");
+    const podDurationBadge = document.getElementById("pod-duration-badge");
+    const podTimeCur = document.getElementById("pod-time-cur");
+    const podTimeTot = document.getElementById("pod-time-tot");
+    const podScrubber = document.getElementById("pod-scrubber");
+    const podChapters = document.getElementById("pod-chapters");
+    const podSpeedBtn = document.getElementById("pod-speed-btn");
+    const podDownloadLink = document.getElementById("pod-download-link");
+
+    let podLoadedEdition = null;
+    let podSpeed = 1.0;
+
+    function fmtSec(sec) {
+      const s = Math.max(0, Math.floor(sec || 0));
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, "0")}:${String(r).padStart(2, "0")}`;
+    }
+
+    function updatePodcastChaptersUI(curTime) {
+      const pod = PODCASTS[state.activeEditionId];
+      if (!pod) return;
+      let activeId = pod.chapters[0].id;
+      for (const ch of pod.chapters) {
+        if (curTime >= ch.time - 0.15) activeId = ch.id;
+      }
+      podChapters.querySelectorAll(".pod-ch-btn").forEach((btn) => {
+        const isCur = btn.dataset.chId === activeId && (!podAudio.paused || curTime > 0.2);
+        if (isCur) {
+          btn.classList.add("bg-[var(--primary)]", "text-[var(--primary-foreground)]", "border-[var(--primary)]", "font-semibold");
+          btn.classList.remove("bg-[var(--background)]", "text-[var(--muted-foreground)]", "border-[var(--border)]");
+        } else {
+          btn.classList.remove("bg-[var(--primary)]", "text-[var(--primary-foreground)]", "border-[var(--primary)]", "font-semibold");
+          btn.classList.add("bg-[var(--background)]", "text-[var(--muted-foreground)]", "border-[var(--border)]");
+        }
+      });
+    }
+
+    function syncPodcastPlayer() {
+      const pod = PODCASTS[state.activeEditionId];
+      if (!pod) return;
+      if (podLoadedEdition !== state.activeEditionId) {
+        podAudio.pause();
+        podAudio.src = pod.src;
+        podAudio.playbackRate = podSpeed;
+        podLoadedEdition = state.activeEditionId;
+        podPlayBtn.textContent = "▶";
+        podScrubber.max = pod.duration;
+        podScrubber.value = 0;
+        podTimeCur.textContent = "00:00";
+        podTimeTot.textContent = fmtSec(pod.duration);
+        podDurationBadge.textContent = fmtSec(pod.duration);
+        podTitle.textContent = pod.title;
+        podSubtitle.textContent = pod.subtitle;
+        podDownloadLink.href = pod.src;
+        podDownloadLink.download = pod.filename;
+
+        podChapters.innerHTML = pod.chapters.map((ch) => `
+          <button
+            type="button"
+            data-ch-id="${ch.id}"
+            data-ch-time="${ch.time}"
+            class="pod-ch-btn px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--background)] text-xs text-[var(--muted-foreground)] hover:text-[var(--foreground)] hover:border-[var(--primary)] cursor-pointer transition-colors"
+          >
+            ${ch.label} <span class="font-mono opacity-75">${fmtSec(ch.time)}</span>
+          </button>
+        `).join("");
+
+        podChapters.querySelectorAll(".pod-ch-btn").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const t = parseFloat(btn.dataset.chTime || "0");
+            podAudio.currentTime = t;
+            podAudio.play().catch(() => {});
+          });
+        });
+        updatePodcastChaptersUI(0);
+      }
+    }
+
+    podPlayBtn.addEventListener("click", () => {
+      syncPodcastPlayer();
+      if (podAudio.paused) {
+        podAudio.play().catch(() => {});
+      } else {
+        podAudio.pause();
+      }
+    });
+
+    podAudio.addEventListener("play", () => {
+      podPlayBtn.textContent = "❚❚";
+      updatePodcastChaptersUI(podAudio.currentTime);
+    });
+
+    podAudio.addEventListener("pause", () => {
+      podPlayBtn.textContent = "▶";
+    });
+
+    podAudio.addEventListener("ended", () => {
+      podPlayBtn.textContent = "▶";
+      podScrubber.value = 0;
+      podTimeCur.textContent = "00:00";
+      updatePodcastChaptersUI(0);
+    });
+
+    podAudio.addEventListener("timeupdate", () => {
+      podScrubber.value = podAudio.currentTime;
+      podTimeCur.textContent = fmtSec(podAudio.currentTime);
+      updatePodcastChaptersUI(podAudio.currentTime);
+    });
+
+    podScrubber.addEventListener("input", (e) => {
+      podAudio.currentTime = parseFloat(e.target.value || "0");
+      podTimeCur.textContent = fmtSec(podAudio.currentTime);
+      updatePodcastChaptersUI(podAudio.currentTime);
+    });
+
+    podSpeedBtn.addEventListener("click", () => {
+      podSpeed = podSpeed === 1.0 ? 1.25 : 1.0;
+      podAudio.playbackRate = podSpeed;
+      podSpeedBtn.textContent = podSpeed === 1.0 ? "1×" : "1.25×";
+    });
+
+    window.addEventListener("scroll", updateReadingProgress, { passive: true });
+    render();
+  </script>
+</body>
+</html>
