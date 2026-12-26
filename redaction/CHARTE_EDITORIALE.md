@@ -51,10 +51,10 @@ Chaque article suit un cycle strict matérialisé par les dossiers de `/home/ant
 
 1. **Conférence de rédaction (`conferences/`)**
    - Le **Directeur de publication** fixe les priorités stratégiques ou thématiques si besoin.
-   - Chaque **journaliste** (Sports, Politique africaine, Culture & Divertissement, Technologie) propose désormais **3 sujets/articles vérifiés par édition** (soit **12 propositions/articles par édition** au total sur les 4 rubriques).
-   - Le **Rédacteur en chef** valide les sujets, définit l'angle, le format et la longueur cible, puis brieffe les journalistes concernés.
+   - Chaque **journaliste** (Sports, Politique africaine, Culture & Divertissement, Technologie) propose désormais **3 sujets/articles vérifiés par édition** (soit **12 articles par édition** au total sur les 4 rubriques), dont **obligatoirement 1 Grand format, 1 Portrait ou 1 Dossier** (et 2 Décryptages ou Brèves enrichies).
+   - Le **Rédacteur en chef** valide les sujets, vérifie cet équilibre des formats (au moins 1 Grand format / Portrait / Dossier par rubrique), définit les angles et longueurs cibles, puis brieffe les journalistes concernés.
 2. **Rédaction (`brouillons/<rubrique>/`)**
-   - Chaque **journaliste** recherche, vérifie les faits et rédige ses **3 articles** à partir du gabarit `templates/article.md` (`statut: brouillon`).
+   - Chaque **journaliste** recherche, vérifie les faits et rédige ses **3 articles** (incluant son **Grand format, Portrait ou Dossier**) à partir du gabarit `templates/article.md` (`statut: brouillon`).
 3. **Relecture & Édition (`relecture/`)**
    - Le **Rédacteur en chef** relit chaque article : solidité de l'angle, exactitude factuelle, rythme digital, titraille, chapô, équilibre et conformité à la charte.
    - Deux issues : renvoi au journaliste avec demandes précises de révision, ou passage en `validation/` (`statut: pret_pour_pad`).
@@ -70,6 +70,6 @@ Chaque article suit un cycle strict matérialisé par les dossiers de `/home/ant
 |---|---|---|
 | **Flash / Brève enrichie** | 250 – 400 mots | Info chaude, annonce, résultat sportif, sortie |
 | **Article standard / Décryptage** | 500 – 850 mots | Format cœur du média : contexte + enjeux + 3 points clés |
-| **Grand format / Portrait / Dossier** | 1 000 – 1 500 mots | Enquête légère, dossier spécial, portrait fouillé |
-| **Édition complète (4 rubriques)** | **3 articles par journaliste (12 articles)** | Édition quotidienne assemblée par le Rédacteur en chef jusqu'au PAD |
+| **Grand format / Portrait / Dossier** | 1 000 – 1 500 mots | **Obligatoire : 1 par journaliste et par édition** (enquête légère, dossier spécial ou portrait fouillé) |
+| **Édition complète (4 rubriques)** | **3 articles par journaliste (12 articles)** | **4 Grands formats / Portraits / Dossiers + 8 Décryptages ou Brèves enrichies**, assemblés jusqu'au PAD |
 | **Podcast Flash quotidien** | **1 min 30 s maximum (`≤ 90 s`)** | Synthèse audio HD (voix naturelles Vivienne & Rémy), musique de fond avec *ducking*, jingles inter-rubriques et prononciation des noms propres vérifiée à l'écoute |

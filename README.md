@@ -5,7 +5,7 @@
 **Site en ligne (GitHub Pages)** : https://diopweb.github.io/cabukcabuk/
 
 ## La rédaction (6 rôles, circuit jusqu'au PAD)
-- **4 journalistes spécialisés** (3 articles proposés par journaliste et par édition) : Politique africaine · Culture & Divertissement · Sports · Technologie
+- **4 journalistes spécialisés** (3 articles proposés par journaliste et par édition, dont **1 Grand format, Portrait ou Dossier obligatoire**) : Politique africaine · Culture & Divertissement · Sports · Technologie
 - **Rédacteur en chef** : conférence de rédaction, relecture éditoriale et fact-checking ligne par ligne
 - **Directeur de publication** : contrôle final juridique/déontologique, Édito et délivrance du Prêt à diffuser (PAD)
 
