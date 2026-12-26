@@ -6,7 +6,7 @@ statut: "publie"
 auteur: "journaliste-sports"
 redacteur_en_chef: "redacteur-en-chef"
 directeur_publication: "directeur-publication"
-bat_directeur: "approuve"
+pad_directeur: "approuve"
 date_creation: "2026-12-26"
 mots_cles: ["AfroBasket féminin 2027", "Cameroun", "Yaoundé", "basketball africain", "Nigeria", "Sénégal", "Soudan du Sud", "Mali"]
 ---
@@ -57,5 +57,5 @@ Quant au Cameroun, poussé par la ferveur du Palais polyvalent des sports, il de
 
 ### Journal éditorial (suivi interne)
 - **Journaliste** : Brouillon rédigé le 26 décembre 2026 (Édition n° 03 de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 26 décembre 2026 (09:17). Vérifications effectuées : (1) Exactitude des dates (annonce FECABASKET le 24 décembre 2026, éliminatoires en mai et juin 2027, tournoi du 23 juillet au 1er août 2027 au Palais polyvalent des sports de Yaoundé, rappel Abidjan 26 juillet–3 août 2025). (2) Exactitude des scores 2025 (Nigeria–Mali 78–64, Soudan du Sud–Sénégal 66–65) et des palmarès (Sénégal 11 titres, Nigeria 7 titres, 3e accueil camerounais après 2015 et 2021). (3) Zéro extrapolation : aucun nom de joueuse, d'entraîneur ou de dirigeant, aucun score de 2015/2021, aucun nombre total d'équipes non sourcé ni enjeu mondial/olympique absent de la veille n'a été ajouté.
-- **Rédacteur en chef** : Relecture et fact-checking complets effectués le 26 décembre 2026. Exactitude intégrale vérifiée sur les dates, scores (78–64, 66–65), palmarès (11 et 7 titres) et absence totale de noms ou scores extrapolés ; superbe ouverture sur le basketball féminin pour l'Édition n° 03. Micro-retouche mobile-first : scission du dernier paragraphe pour isoler et mettre en valeur la chute sur les ambitions camerounaises à domicile. Statut passé à `pret_pour_bat`.
-- **Directeur de publication** : **BAT accordé le 26 décembre 2026 (`bat_directeur: "approuve"`, `statut: "publie"`) — Rubrique Sports de l'Édition n° 03 de ÇabukÇabuk.** Contrôle final validé en l'état : exactitude complète sur les dates, les scores de l'édition 2025 (78–64 et 66–65) et les palmarès (Sénégal 11 sacres, Nigeria 7 trophées), zéro extrapolation sportive et excellent renouvellement de la rubrique vers le basketball féminin en Afrique centrale après le football (Éd. 01) et l'athlétisme (Éd. 02).
+- **Rédacteur en chef** : Relecture et fact-checking complets effectués le 26 décembre 2026. Exactitude intégrale vérifiée sur les dates, scores (78–64, 66–65), palmarès (11 et 7 titres) et absence totale de noms ou scores extrapolés ; superbe ouverture sur le basketball féminin pour l'Édition n° 03. Micro-retouche mobile-first : scission du dernier paragraphe pour isoler et mettre en valeur la chute sur les ambitions camerounaises à domicile. Statut passé à `pret_pour_pad`.
+- **Directeur de publication** : **PAD accordé le 26 décembre 2026 (`pad_directeur: "approuve"`, `statut: "publie"`) — Rubrique Sports de l'Édition n° 03 de ÇabukÇabuk.** Contrôle final validé en l'état : exactitude complète sur les dates, les scores de l'édition 2025 (78–64 et 66–65) et les palmarès (Sénégal 11 sacres, Nigeria 7 trophées), zéro extrapolation sportive et excellent renouvellement de la rubrique vers le basketball féminin en Afrique centrale après le football (Éd. 01) et l'athlétisme (Éd. 02).

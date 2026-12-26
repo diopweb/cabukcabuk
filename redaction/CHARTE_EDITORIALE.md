@@ -24,7 +24,7 @@ Notre rédaction fonctionne comme un **média digital moderne et dynamique**, co
 ```
         ┌──────────────────────────────┐
         │   Directeur de publication   │  Stratégie, ligne éditoriale, déontologie,
-        │   (directeur-publication)    │  arbitrage sensible & Bon à Tirer (BAT)
+        │   (directeur-publication)    │  arbitrage sensible & Prêt à diffuser (PAD)
         └──────────────┬───────────────┘
                        │
         ┌──────────────▼───────────────┐
@@ -56,10 +56,10 @@ Chaque article suit un cycle strict matérialisé par les dossiers de `/home/ant
    - Le **journaliste** recherche, vérifie les faits et rédige le brouillon à partir du gabarit `templates/article.md` (`statut: brouillon`).
 3. **Relecture & Édition (`relecture/`)**
    - Le **Rédacteur en chef** relit l'article : solidité de l'angle, exactitude factuelle, rythme digital, titraille, chapô, équilibre et conformité à la charte.
-   - Deux issues : renvoi au journaliste avec demandes précises de révision, ou passage en `validation/` (`statut: pret_pour_bat`).
-4. **Validation finale / Bon à Tirer (`validation/` → `publies/`)**
+   - Deux issues : renvoi au journaliste avec demandes précises de révision, ou passage en `validation/` (`statut: pret_pour_pad`).
+4. **Validation finale / Prêt à diffuser (`validation/` → `publies/`)**
    - Le **Directeur de publication** effectue le contrôle final : cohérence globale de l'édition, risques juridiques/diffamation, sensibilité politique/déontologique, qualité de la Une.
-   - Si validé, il appose son **BAT** (`statut: publie`, `bat_directeur: approuve`) et déplace l'article dans `publies/`.
+   - Si validé, il appose son **PAD** (`statut: publie`, `pad_directeur: approuve`) et déplace l'article dans `publies/`.
 
 ---
 

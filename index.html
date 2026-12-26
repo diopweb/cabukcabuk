@@ -157,7 +157,7 @@
             type="button"
             class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-xs text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer"
           >
-            Édito &amp; BAT (4/4)
+            Édito &amp; PAD (4/4)
           </button>
           <button
             id="btn-toggle-search"
@@ -179,7 +179,7 @@
               Çabuk<span class="text-[var(--primary)]">Çabuk</span>
             </span>
             <span id="masthead-badge" class="text-xs font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-              Éd. 03 · BAT
+              Éd. 03 · PAD
             </span>
           </div>
           <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
@@ -221,7 +221,7 @@
         <button id="nav-culture" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="culture-divertissement" aria-selected="false">Culture &amp; Divertissement</button>
         <button id="nav-sports" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="sports" aria-selected="false">Sports</button>
         <button id="nav-tech" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="technologie" aria-selected="false">Technologie</button>
-        <button id="nav-redaction" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="redaction" aria-selected="false">Édito &amp; Coulisses BAT</button>
+        <button id="nav-redaction" type="button" class="tab-btn py-2.5 cursor-pointer" data-section="redaction" aria-selected="false">Édito &amp; Coulisses PAD</button>
       </nav>
     </div>
   </header>
@@ -348,7 +348,7 @@
             type="button"
             class="px-4 py-2.5 rounded-md bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold shrink-0 hover:opacity-90 transition-opacity cursor-pointer"
           >
-            Lire l'édito &amp; voir les BAT →
+            Lire l'édito &amp; voir les PAD →
           </button>
         </div>
       </section>
@@ -378,7 +378,7 @@
       <div id="reader-pagination" class="mt-10 pt-6 border-t border-[var(--border)] grid grid-cols-1 sm:grid-cols-2 gap-4"></div>
     </article>
 
-    <!-- EDITO & BAT AUDIT VIEW -->
+    <!-- EDITO & PAD AUDIT VIEW -->
     <section id="view-redaction" class="hidden space-y-8">
       <div class="flex items-center justify-between pb-4 border-b border-[var(--border)]">
         <button
@@ -388,7 +388,7 @@
         >
           ← Retour à la Une ÇabukÇabuk
         </button>
-        <span id="redaction-bat-date" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
+        <span id="redaction-pad-date" class="text-xs font-mono text-[var(--muted-foreground)]"></span>
       </div>
 
       <!-- Full Edito Card -->
@@ -408,7 +408,7 @@
             <div class="text-xs font-mono uppercase text-[var(--primary)] font-semibold">Direction</div>
             <div class="font-editorial text-lg font-bold mt-0.5">Directeur de publication</div>
             <p class="text-xs text-[var(--muted-foreground)] mt-1.5 leading-relaxed">
-              Garant de la ligne éditoriale, de la déontologie et de la sécurisation juridique. Contrôle final des 4 papiers et délivrance du Bon à Tirer (BAT).
+              Garant de la ligne éditoriale, de la déontologie et de la sécurisation juridique. Contrôle final des 4 papiers et délivrance du Prêt à diffuser (PAD).
             </p>
           </div>
           <div class="bg-[var(--card)] border border-[var(--border)] rounded-lg p-4">
@@ -444,21 +444,21 @@
         </div>
       </div>
 
-      <!-- BAT Audit Table -->
+      <!-- PAD Audit Table -->
       <div class="space-y-3">
         <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)]">Traçabilité éditoriale</div>
-        <h2 id="bat-audit-heading" class="font-editorial text-xl font-bold text-[var(--foreground)]"></h2>
+        <h2 id="pad-audit-heading" class="font-editorial text-xl font-bold text-[var(--foreground)]"></h2>
         <div class="overflow-x-auto bg-[var(--card)] border border-[var(--border)] rounded-xl">
           <table class="w-full text-left border-collapse text-xs">
             <thead>
               <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)] font-mono uppercase">
                 <th class="p-3.5">Placement</th>
                 <th class="p-3.5">Rubrique &amp; Titre</th>
-                <th class="p-3.5">Statut BAT</th>
+                <th class="p-3.5">Statut PAD</th>
                 <th class="p-3.5">Arbitrages clés (Direction &amp; Rédac' chef)</th>
               </tr>
             </thead>
-            <tbody id="bat-audit-tbody" class="divide-y divide-[var(--card-border)]"></tbody>
+            <tbody id="pad-audit-tbody" class="divide-y divide-[var(--card-border)]"></tbody>
           </table>
         </div>
       </div>
@@ -474,7 +474,7 @@
         <span id="footer-edition-label">Édition n° 02 — Vendredi 25 décembre 2026</span>
       </div>
       <div>
-        Rédaction 4 rubriques · Fact-checking Rédacteur en chef · Bon à Tirer Directeur de publication
+        Rédaction 4 rubriques · Fact-checking Rédacteur en chef · Prêt à diffuser Directeur de publication
       </div>
     </div>
   </footer>
@@ -484,7 +484,7 @@
       ed03: {
       "id": "ed03",
       "number": "Édition n° 03",
-      "badge": "Éd. 03 · BAT",
+      "badge": "Éd. 03 · PAD",
       "dateLong": "Samedi 26 décembre 2026",
       "dateShort": "26/12/2026",
       "filConducteur": "Résilience et réinvention : du lac Tchad à Yaoundé, de la Nubie à Bamako",
@@ -599,7 +599,7 @@
                   "journal": {
                         "journaliste": "Attribution stricte des bilans militaires officiels (état-major / général Chanane Issakha Acheikh), distinction explicite des pertes ennemies revendiquées (>200 à Ligui 3, 297 Haskanite) sans vérification indépendante ; aucune date non sourcée inventée.",
                         "redacteur": "Scission du paragraphe sur les bilans pour détacher visuellement la nuance déontologique ; vérification des précédents (Bohoma, Barkaram, Barka Tolorom) et citations exactes d'Emmanuel Macron. Confirmé en Une.",
-                        "directeur": "BAT accordé (publie). Neutralité exemplaire sur les bilans de guerre (titre centré sur les 56 soldats reconnus par l'état-major). Ultime micro-précision chronologique appliquée : « Quatre ans et demi plus tard » entre mars 2020 et octobre 2024."
+                        "directeur": "PAD accordé (publie). Neutralité exemplaire sur les bilans de guerre (titre centré sur les 56 soldats reconnus par l'état-major). Ultime micro-précision chronologique appliquée : « Quatre ans et demi plus tard » entre mars 2020 et octobre 2024."
                   }
             },
             {
@@ -681,7 +681,7 @@
                   "journal": {
                         "journaliste": "Portrait-hommage analytique strictement cadré sur la veille vérifiée : zéro extrapolation biographique (aucune date de décès au jour près, aucune cause ni autre œuvre ajoutée de mémoire).",
                         "redacteur": "Micro-retouches de fluidité (« du film Le Destin » dans le chapô, scission du 3e paragraphe mobile-first) ; discipline anti-extrapolation irréprochable. Confirmé en Co-Une Magazine.",
-                        "directeur": "BAT accordé (publie) en l'état. Très belle tenue littéraire et diversité de format pour l'ouverture magazine du week-end."
+                        "directeur": "PAD accordé (publie) en l'état. Très belle tenue littéraire et diversité de format pour l'ouverture magazine du week-end."
                   }
             },
             {
@@ -759,7 +759,7 @@
                   "journal": {
                         "journaliste": "Exactitude complète des dates (24 déc. 2026, mai–juin 2027, 23 juil.–1er août 2027, Abidjan 2025), scores (78–64, 66–65) et palmarès (11 et 7 sacres) ; zéro nom ou statistique extrapolé.",
                         "redacteur": "Fact-checking intégralement conforme ; scission du dernier paragraphe pour isoler la chute sur les ambitions camerounaises à domicile.",
-                        "directeur": "BAT accordé (publie) en l'état. Excellent renouvellement sportif vers le basketball féminin en Afrique centrale après le football (Éd. 01) et l'athlétisme (Éd. 02)."
+                        "directeur": "PAD accordé (publie) en l'état. Excellent renouvellement sportif vers le basketball féminin en Afrique centrale après le football (Éd. 01) et l'athlétisme (Éd. 02)."
                   }
             },
             {
@@ -840,7 +840,7 @@
                   "journal": {
                         "journaliste": "Orthographe vérifiée des neuf cercles maliens, vulgarisation des statistiques CNDH 2025 / Justice (40 % / 90 %) et distance analytique sur les deux angles morts (délais et calendrier national).",
                         "redacteur": "Vérification intégrale de l'URL foncier.finances.ml, des chiffres et du calendrier CNT ; finition typographique presse homogène.",
-                        "directeur": "BAT accordé (publie) en l'état. Indépendance éditoriale rigoureuse face au communiqué gouvernemental et bel élargissement vers l'e-gouvernance."
+                        "directeur": "PAD accordé (publie) en l'état. Indépendance éditoriale rigoureuse face au communiqué gouvernemental et bel élargissement vers l'e-gouvernance."
                   }
             }
       ]
@@ -848,7 +848,7 @@
       ed02: {
         id: "ed02",
         number: "Édition n° 02",
-        badge: "Éd. 02 · BAT",
+        badge: "Éd. 02 · PAD",
         dateLong: "Vendredi 25 décembre 2026",
         dateShort: "25/12/2026",
         filConducteur: "Succession, records, récits et boucliers : l'Afrique à l'heure des bascules",
@@ -924,7 +924,7 @@
             journal: {
               journaliste: "Conditionnel strict sur le soutien attribué au Comité exécutif central du NRM (réserve d'Emmanuel Dombo + 2 sources + ratification Conférence nationale) ; attribution systématique à APAnews et aux médias de tous les faits sensibles.",
               redacteur: "Micro-retouches de fidélité exacte (« menaces et déclarations polémiques en ligne », maintien du conditionnel sur la ratification, suppression de « récemment »). Confirmé en Une.",
-              directeur: "BAT accordé (publie). Sécurisation juridique validée et ultime retouche de sobriété factuelle (« suscité la controverse » au lieu de « provoqué des remous régionaux ») pour coller strictement aux faits attestés."
+              directeur: "PAD accordé (publie). Sécurisation juridique validée et ultime retouche de sobriété factuelle (« suscité la controverse » au lieu de « provoqué des remous régionaux ») pour coller strictement aux faits attestés."
             }
           },
           {
@@ -980,7 +980,7 @@
             journal: {
               journaliste: "Fil narratif transversal sur la souveraineté culturelle évitant l'effet catalogue ; neutralité diplomatique stricte sur le zellige (Algérie/Maroc).",
               redacteur: "Scission des paragraphes les plus denses pour le rythme mobile-first et resserrement sous 800 mots tout compris. Confirmé en Co-Une Magazine.",
-              directeur: "BAT accordé (publie). Exactitude complète des palmarès, montants et dates ; neutralité diplomatique irréprochable sur la décision Unesco et la réponse marocaine."
+              directeur: "PAD accordé (publie). Exactitude complète des palmarès, montants et dates ; neutralité diplomatique irréprochable sur la décision Unesco et la réponse marocaine."
             }
           },
           {
@@ -1038,7 +1038,7 @@
             journal: {
               journaliste: "Contrôle au centième de tous les chronos ; distinction nette entre n° 1 mondiale (Faith Cherotich) et MPM (Peruth Chemutai) ; mention exacte « Bahreïnie d'origine kényane » pour Winfred Yavi.",
               redacteur: "Vérification des 9 nations africaines et reformulation prudente sur le top 5 du steeple féminin sans extrapoler le rang exact de Peruth Chemutai.",
-              directeur: "BAT accordé (publie). Précision irréprochable et excellent renouvellement thématique hors football par rapport à l'Édition n° 01."
+              directeur: "PAD accordé (publie). Précision irréprochable et excellent renouvellement thématique hors football par rapport à l'Édition n° 01."
             }
           },
           {
@@ -1095,7 +1095,7 @@
             journal: {
               journaliste: "Distance anti-publireportage tenue : chiffres attribués à Truecaller et mis en tension avec le quasi-doublement des alertes fraude (39,4 M → 74,3 M) ; réserves réglementaires explicites sur Maroc Telecom–SBIN.",
               redacteur: "Allègement du gras pour homogénéiser la lisibilité, précision chronologique (« sur l'année ») et prudence juridique renforcée dès le 3e point clé (« vise l'acquisition »).",
-              directeur: "BAT accordé (publie). Indépendance éditoriale, exactitude statistique et prudence financière pleinement confirmées."
+              directeur: "PAD accordé (publie). Indépendance éditoriale, exactitude statistique et prudence financière pleinement confirmées."
             }
           }
         ]
@@ -1109,7 +1109,7 @@
         filConducteur: "Fin 2026 : une Afrique en recomposition, entre pragmatisme et puissance d'attraction",
         edito: {
           titre: "Informer vite, vérifier mieux, éclairer juste",
-          excerpt: "Lire vite ne doit jamais signifier lire approximativement. Chaque fait publié dans nos colonnes est sourcé, daté, mis en perspective et validé jusqu'au Bon à Tirer.",
+          excerpt: "Lire vite ne doit jamais signifier lire approximativement. Chaque fait publié dans nos colonnes est sourcé, daté, mis en perspective et validé jusqu'au Prêt à diffuser.",
           paragraphs: [
             "En lançant cette <strong>Première Édition du 24 décembre 2026</strong>, notre rédaction digitale se fixe une exigence simple : conjuguer la vivacité d'un média mobile-first avec une discipline journalistique inflexible. Lire vite ne doit jamais signifier lire approximativement. Chaque fait publié dans nos colonnes est sourcé, daté, mis en perspective et dégagé de tout sensationnalisme.",
             "Pour ouvrir ce premier numéro, un fil rouge s'est imposé à l'examen de l'actualité de fin d'année : <strong>une Afrique en recomposition, partagée entre réalisme stratégique et force d'attraction culturelle, sportive et économique</strong>. En <strong>Une</strong>, nous choisissons l'analyse politique avec le nouveau pragmatisme qui redessine les relations entre la Cédéao, l'AES, l'UEMOA et leurs partenaires internationaux — un sujet sensible que nous traitons dans toute sa complexité, sans slogan ni angle mort. En <strong>Co-Une Magazine</strong>, la mécanique du <em>Detty December</em> et du <em>Babi December</em> illustre la vitalité des diasporas autant que les défis très concrets d'infrastructures et de coût de la vie.",
@@ -1181,7 +1181,7 @@
             journal: {
               journaliste: "Équilibre des 4 pôles (Cédéao/UEMOA, AES, Occidentaux, FIDH) et attribution stricte de chaque citation et critique.",
               redacteur: "Dissociation chronologique Abuja (13 déc.) vs entretien AFP de Birame Diop (18 déc.) et sécurisation juridique. Confirmé en Une.",
-              directeur: "BAT accordé (publie). Précision syntaxique finale (« tandis que » au lieu de « où » sur Ibrahim Traoré) pour écarter toute ambiguïté géographique avec Abidjan."
+              directeur: "PAD accordé (publie). Précision syntaxique finale (« tandis que » au lieu de « où » sur Ibrahim Traoré) pour écarter toute ambiguïté géographique avec Abidjan."
             }
           },
           {
@@ -1239,7 +1239,7 @@
             journal: {
               journaliste: "Distinction explicite entre bilan touristique national ivoirien et saison de décembre ; intégration des frictions sociales et routières.",
               redacteur: "Harmonisation typographique et resserrement de fluidité. Confirmé en Co-Une Magazine.",
-              directeur: "BAT accordé (publie). Neutralité commerciale vérifiée et attribution prudente à TV5MONDE sur le lien carburant/conflit en Iran."
+              directeur: "PAD accordé (publie). Neutralité commerciale vérifiée et attribution prudente à TV5MONDE sur le lien carburant/conflit en Iran."
             }
           },
           {
@@ -1298,7 +1298,7 @@
             journal: {
               journaliste: "Arbitrage « finances au vert » au lieu de « finances record » faute d'historique comptable ; mise en perspective critique des 3 défis 2027.",
               redacteur: "Arbitrage titraille confirmé ; mise en paragraphe distinct du vote du 29 octobre et mention du titre féminin du Ghana à Harare.",
-              directeur: "BAT accordé (publie). Exactitude vérifiée contre les deux dépêches APAnews et absence de complaisance institutionnelle."
+              directeur: "PAD accordé (publie). Exactitude vérifiée contre les deux dépêches APAnews et absence de complaisance institutionnelle."
             }
           },
           {
@@ -1357,7 +1357,7 @@
             journal: {
               journaliste: "Séparation nette novembre vs cumul 2026 ; vulgarisation financière ; opération nigériane de 68 M$ laissée anonyme conformément à la veille.",
               redacteur: "Allègement du gras pour homogénéiser la lisibilité mobile ; précision « arrivent quasi à égalité » pour 49 % / 48 %.",
-              directeur: "BAT accordé (publie). Rigueur statistique, zéro extrapolation et transparence totale sur les sources."
+              directeur: "PAD accordé (publie). Rigueur statistique, zéro extrapolation et transparence totale sur les sources."
             }
           }
         ]
@@ -1737,7 +1737,7 @@
     const searchDrawer = document.getElementById("search-drawer");
     const searchInput = document.getElementById("search-input");
     const btnToggleSearch = document.getElementById("btn-toggle-search");
-    const batAuditTbody = document.getElementById("bat-audit-tbody");
+    const padAuditTbody = document.getElementById("pad-audit-tbody");
 
     function getEdition() {
       return EDITIONS[state.activeEditionId];
@@ -1805,7 +1805,7 @@
       if (state.searchQuery.trim()) {
         filterStatusText.textContent = `${filtered.length} article${filtered.length > 1 ? "s" : ""} correspondant à « ${state.searchQuery.trim()} »`;
       } else if (state.activeSection === "all") {
-        filterStatusText.textContent = "4 décryptages publiés · Tous validés BAT";
+        filterStatusText.textContent = "4 décryptages publiés · Tous validés PAD";
       } else {
         const label = filtered[0] ? filtered[0].rubriqueLabel : state.activeSection;
         filterStatusText.textContent = `Rubrique : ${label} · 1 décryptage publié`;
@@ -1853,7 +1853,7 @@
                 <span class="text-[var(--muted-foreground)]">·</span>
                 <span class="text-[var(--muted-foreground)]">${lead.format} · ${lead.readingTime}</span>
                 <span class="text-[var(--muted-foreground)]">·</span>
-                <span class="text-[var(--success)] font-semibold">BAT ✓</span>
+                <span class="text-[var(--success)] font-semibold">PAD ✓</span>
               </div>
               <h1 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight text-[var(--foreground)]">
                 ${lead.titre}
@@ -1913,7 +1913,7 @@
               </div>
               <div class="flex items-center justify-between gap-2 text-xs font-mono">
                 <span class="font-semibold text-[var(--primary)]">${a.placementShort}</span>
-                <span class="text-[var(--muted-foreground)]">${a.readingTime} · BAT ✓</span>
+                <span class="text-[var(--muted-foreground)]">${a.readingTime} · PAD ✓</span>
               </div>
               <h3 class="font-editorial text-xl font-bold leading-snug text-[var(--foreground)]">
                 ${a.titre}
@@ -2003,7 +2003,7 @@
             <span class="text-[var(--muted-foreground)]">·</span>
             <span class="text-[var(--muted-foreground)]">${a.format} · ${a.readingTime}</span>
             <span class="text-[var(--muted-foreground)]">·</span>
-            <span class="text-[var(--success)] font-semibold">BAT Approuvé</span>
+            <span class="text-[var(--success)] font-semibold">PAD Approuvé</span>
           </div>
           <h1 class="font-editorial text-2xl sm:text-4xl font-bold leading-tight text-[var(--foreground)]">
             ${a.titre}
@@ -2013,7 +2013,7 @@
           </p>
           <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)] pt-1">
             <span>Par <strong class="text-[var(--foreground)]">${a.auteur}</strong> · Publié le ${a.date}</span>
-            <span>Relecture : Rédacteur en chef · BAT : Directeur de publication</span>
+            <span>Relecture : Rédacteur en chef · PAD : Directeur de publication</span>
           </div>
         </header>
 
@@ -2075,7 +2075,7 @@
 
         <details class="mt-5 p-5 rounded-xl bg-[var(--card)] border border-[var(--border)]">
           <summary class="text-xs font-mono uppercase tracking-widest text-[var(--foreground)] font-semibold cursor-pointer select-none">
-            Transparence rédactionnelle — Journal de relecture &amp; BAT (3 étapes)
+            Transparence rédactionnelle — Journal de relecture &amp; PAD (3 étapes)
           </summary>
           <div class="mt-4 space-y-3 text-xs leading-relaxed text-[var(--muted-foreground)]">
             <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
@@ -2087,7 +2087,7 @@
               <p>${a.journal.redacteur}</p>
             </div>
             <div class="p-3 rounded-lg bg-[var(--background)] border border-[var(--card-border)]">
-              <div class="font-semibold text-[var(--success)] mb-1">3. Directeur de publication (Bon à Tirer)</div>
+              <div class="font-semibold text-[var(--success)] mb-1">3. Directeur de publication (Prêt à diffuser)</div>
               <p>${a.journal.directeur}</p>
             </div>
           </div>
@@ -2132,8 +2132,8 @@
       viewRedaction.classList.remove("hidden");
       readingProgressWrap.classList.add("hidden");
 
-      document.getElementById("redaction-bat-date").textContent = `BAT global délivré le ${ed.dateShort}`;
-      document.getElementById("bat-audit-heading").textContent = `Registre des Bons à Tirer (BAT) — ${ed.number}`;
+      document.getElementById("redaction-pad-date").textContent = `PAD global délivré le ${ed.dateShort}`;
+      document.getElementById("pad-audit-heading").textContent = `Registre des Prêts à diffuser (PAD) — ${ed.number}`;
 
       document.getElementById("full-edito-slot").innerHTML = `
         <div class="text-xs font-mono uppercase tracking-widest text-[var(--muted-foreground)] mb-2">
@@ -2147,11 +2147,11 @@
         </div>
         <div class="mt-4 pt-4 border-t border-[var(--card-border)] flex items-center justify-between text-xs text-[var(--muted-foreground)]">
           <span class="italic font-medium text-[var(--foreground)]">— Le Directeur de publication</span>
-          <span class="font-mono">Statut : Publié · BAT Approuvé</span>
+          <span class="font-mono">Statut : Publié · PAD Approuvé</span>
         </div>
       `;
 
-      batAuditTbody.innerHTML = ed.articles.map((a) => `
+      padAuditTbody.innerHTML = ed.articles.map((a) => `
         <tr class="hover:bg-[var(--background)] transition-colors">
           <td class="p-3.5 font-mono font-semibold text-[var(--foreground)] whitespace-nowrap">${a.placementShort}</td>
           <td class="p-3.5">
@@ -2171,7 +2171,7 @@
         </tr>
       `).join("");
 
-      batAuditTbody.querySelectorAll("[data-audit-open]").forEach((btn) => {
+      padAuditTbody.querySelectorAll("[data-audit-open]").forEach((btn) => {
         btn.addEventListener("click", () => openArticle(btn.dataset.auditOpen));
       });
     }

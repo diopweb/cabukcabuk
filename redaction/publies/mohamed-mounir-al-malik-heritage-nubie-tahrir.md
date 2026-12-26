@@ -6,7 +6,7 @@ statut: "publie"
 auteur: "journaliste-culture-divertissement"
 redacteur_en_chef: "redacteur-en-chef"
 directeur_publication: "directeur-publication"
-bat_directeur: "approuve"
+pad_directeur: "approuve"
 date_creation: "2026-12-26"
 mots_cles: ["Mohamed Mounir", "Al-Malik", "Égypte", "Nubie", "Assouan", "Youssef Chahine", "place Tahrir", "musique égyptienne"]
 ---
@@ -61,5 +61,5 @@ Au lendemain de sa disparition, son héritage continue donc de résonner comme u
 
 ### Journal éditorial (suivi interne)
 - **Journaliste** : Portrait-hommage analytique rédigé le 26 décembre 2026 pour la Co-Une Magazine de l'Édition n° 03 de ÇabukÇabuk (Piste A exclusive — sans mélange avec la Caravane des cinémas d'Afrique). Contrôle anti-extrapolation strict appliqué sur l'ensemble du texte ; sobriété typographique et guillemets français en romain conformes à la charte.
-- **Rédacteur en chef** : Relecture et fact-checking complets effectués le 26 décembre 2026. Très belle tenue littéraire et discipline anti-extrapolation irréprochable (aucun album, film, date ou cause de décès inventé) ; confirmé en **Co-Une / Ouverture Magazine du samedi**. Micro-retouches de fluidité : (1) « du film *Le Destin* » dans le chapô pour éviter le hiatus « de *Le Destin* » ; (2) scission du 3e paragraphe pour le rythme mobile-first ; (3) formulation plus fluide sur la confirmation du décès (le fil APAnews du 21 déc. restant pleinement sourcé en bas d'article). Statut passé à `pret_pour_bat`.
-- **Directeur de publication** : **BAT accordé le 26 décembre 2026 (`bat_directeur: "approuve"`, `statut: "publie"`) — Confirmé en Co-Une / Ouverture Magazine de l'Édition n° 03 de ÇabukÇabuk.** Contrôle final validé en l'état : portrait-hommage sobre, incarné et fidèle à la ligne magazine du week-end, avec une discipline anti-extrapolation exemplaire sur un décès récent (zéro date au jour près, zéro cause de décès et aucune œuvre non sourcée ajoutée de mémoire). Très belle diversité de format après les deux panoramas culturels des Éditions 01 et 02.
+- **Rédacteur en chef** : Relecture et fact-checking complets effectués le 26 décembre 2026. Très belle tenue littéraire et discipline anti-extrapolation irréprochable (aucun album, film, date ou cause de décès inventé) ; confirmé en **Co-Une / Ouverture Magazine du samedi**. Micro-retouches de fluidité : (1) « du film *Le Destin* » dans le chapô pour éviter le hiatus « de *Le Destin* » ; (2) scission du 3e paragraphe pour le rythme mobile-first ; (3) formulation plus fluide sur la confirmation du décès (le fil APAnews du 21 déc. restant pleinement sourcé en bas d'article). Statut passé à `pret_pour_pad`.
+- **Directeur de publication** : **PAD accordé le 26 décembre 2026 (`pad_directeur: "approuve"`, `statut: "publie"`) — Confirmé en Co-Une / Ouverture Magazine de l'Édition n° 03 de ÇabukÇabuk.** Contrôle final validé en l'état : portrait-hommage sobre, incarné et fidèle à la ligne magazine du week-end, avec une discipline anti-extrapolation exemplaire sur un décès récent (zéro date au jour près, zéro cause de décès et aucune œuvre non sourcée ajoutée de mémoire). Très belle diversité de format après les deux panoramas culturels des Éditions 01 et 02.

@@ -4,12 +4,12 @@
 
 **Site en ligne (GitHub Pages)** : https://diopweb.github.io/cabukcabuk/
 
-## La rédaction (6 rôles, circuit jusqu'au BAT)
+## La rédaction (6 rôles, circuit jusqu'au PAD)
 - **4 journalistes spécialisés** : Politique africaine · Culture & Divertissement · Sports · Technologie
 - **Rédacteur en chef** : conférence de rédaction, relecture éditoriale et fact-checking ligne par ligne
-- **Directeur de publication** : contrôle final juridique/déontologique, Édito et délivrance du Bon à Tirer (BAT)
+- **Directeur de publication** : contrôle final juridique/déontologique, Édito et délivrance du Prêt à diffuser (PAD)
 
-## Éditions publiées (BAT approuvé)
+## Éditions publiées (PAD approuvé)
 | Édition | Date | Une (Ouverture Info) | Co-Une Magazine | Flash Podcast HD (< 1 min) |
 |---|---|---|---|---|
 | **Édition n° 03** | 26 décembre 2026 | Tchad : 56 soldats tués à Ligui 3, le lac Tchad sous haute tension | Mohamed Mounir : l'héritage d'« Al-Malik », de la Nubie à Tahrir | 57,50 s · Vivienne & Rémy |
@@ -17,8 +17,8 @@
 | **Édition n° 01** | 24 décembre 2026 | Cédéao–AES : le pragmatisme à l'épreuve d'une Afrique de l'Ouest recomposée | Detty December et Babi December : les fêtes de fin d'année, nouvelle vitrine des diasporas | 57,89 s · Vivienne & Rémy |
 
 ## Architecture du dépôt
-- `index.html` : Une interactive responsive (sélecteur 3 éditions, recherche, infographies SVG, lecteur podcast chapitré, Édito & tableau d'audit BAT)
+- `index.html` : Une interactive responsive (sélecteur 3 éditions, recherche, infographies SVG, lecteur podcast chapitré, Édito & tableau d'audit PAD)
 - `images/` : 12 illustrations éditoriales 16:9 optimisées
 - `podcasts/` : 3 flashs audio quotidiens MP3 (128 kbps, voix HD Vivienne & Rémy, habillage newsroom et jingles)
-- `redaction/` : Charte éditoriale, archives Markdown des articles publiés (BAT), conducteurs audio et script de production
+- `redaction/` : Charte éditoriale, archives Markdown des articles publiés (PAD), conducteurs audio et script de production
 - `vercel.json` & `.nojekyll` : déploiement statique prêt pour **GitHub Pages** et **Vercel**
