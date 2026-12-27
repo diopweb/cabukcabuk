@@ -28,6 +28,48 @@ OUT_DIR.mkdir(parents=True, exist_ok=True)
 # Verified phonetic renderings (audited by ear on VivienneMultilingualNeural & RemyMultilingualNeural)
 # Official spellings remain unchanged in written scripts & articles.
 EDITIONS_SCRIPTS = {
+    "ed04": {
+        "filename": "cabukcabuk-edition-04-2026-12-27.mp3",
+        "title": "ÇabukÇabuk — Flash Édition n° 04 (27 déc. 2026)",
+        "segments": [
+            {
+                "id": "intro",
+                "voice": "fr-FR-VivienneMultilingualNeural",
+                "text": "Bonjour ! Voici le flash Tchabouk Tchabouk de ce dimanche vingt-sept décembre : douze articles vérifiés en une minute trente.",
+                "jingle_after": False,
+            },
+            {
+                "id": "actu1",
+                "voice": "fr-FR-VivienneMultilingualNeural",
+                "text": "En politique, notre grand dossier revient sur une année deux mille vingt-six de recompositions dans quinze pays, de la rupture entre Bassirou Diomaye Faye et Ousmane Sonko à la nomination de Fatima Ezzahra El Mansouri au Maroc. La Zambie rouvre aussi le débat sur les mandats présidentiels, et la Côte d'Ivoire envoie sept cent cinquante soldats en Haïti dès mardi.",
+                "jingle_after": True,
+            },
+            {
+                "id": "actu2",
+                "voice": "fr-FR-RemyMultilingualNeural",
+                "text": "En culture, notre grand format plonge à Cotonou, où le festival We Love Eïa réunit Angélique Kidjo, Rik Rosse et Téodora tout en finançant des centres pour la jeunesse. Au Gabon, l'État monte à quatre-vingt-sept pour cent dans Africa numéro un, et à Bamako la jeunesse soninké lie culture et diaspora.",
+                "jingle_after": True,
+            },
+            {
+                "id": "actu3",
+                "voice": "fr-FR-VivienneMultilingualNeural",
+                "text": "En sport, portrait de la Marocaine Hinde Zémama, qui a bouclé en trois ans le défi des Sept Sommets jusqu'au mont Vinssone en Antarctique. En football, Al Ali claque la porte de la Supercoupe d'Égypte, et l'athlétisme sud-africain pleure le sprinteur Clarence Mounyaï, disparu à vingt-huit ans.",
+                "jingle_after": True,
+            },
+            {
+                "id": "actu4",
+                "voice": "fr-FR-RemyMultilingualNeural",
+                "text": "En technologie, notre dossier dresse la carte de l'innovation africaine : outils open source Mistral I.A. en darija au Maroc, pôle Ounipode et ambitions spatiales au Sénégal, et académie d'ingénieurs au Burkina. Ouagadougou signe aussi un transfert minier avec l'Éthiopie, tandis qu'une cyber-attaque a visé des serveurs publics en Libye.",
+                "jingle_after": False,
+            },
+            {
+                "id": "outro",
+                "voice": "fr-FR-VivienneMultilingualNeural",
+                "text": "Retrouvez nos douze articles et notre menu par rubriques sur Tchabouk Tchabouk. Bon dimanche !",
+                "jingle_after": False,
+            },
+        ],
+    },
     "ed03": {
         "filename": "cabukcabuk-edition-03-2026-12-26.mp3",
         "title": "ÇabukÇabuk — Flash Édition n° 03 (26 déc. 2026)",
@@ -516,11 +558,11 @@ async def main():
     import sys
     meta_path = OUT_DIR / "podcasts-metadata.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
-    targets = sys.argv[1:] or ["ed03", "ed02", "ed01"]
-    variants = {"ed03": 0, "ed02": 0, "ed01": 1}
+    targets = sys.argv[1:] or ["ed04", "ed03", "ed02", "ed01"]
+    variants = {"ed04": 1, "ed03": 0, "ed02": 0, "ed01": 1}
     for ed_key in targets:
         meta[ed_key] = await build_edition_podcast(ed_key, variant=variants.get(ed_key, 0))
-    ordered = {k: meta[k] for k in ["ed03", "ed02", "ed01"] if k in meta}
+    ordered = {k: meta[k] for k in ["ed04", "ed03", "ed02", "ed01"] if k in meta}
     meta_path.write_text(json.dumps(ordered, indent=2, ensure_ascii=False), encoding="utf-8")
     print("Metadata written to", meta_path)
 

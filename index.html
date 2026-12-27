@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ÇabukÇabuk — Édition n° 03 · Samedi 26 décembre 2026</title>
-  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 03 illustrée du samedi 26 décembre 2026, archives Éditions n° 02 et n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
+  <title>ÇabukÇabuk — Édition n° 04 · Dimanche 27 décembre 2026</title>
+  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 04 illustrée du dimanche 27 décembre 2026 (12 articles), archives Éditions n° 03, n° 02 et n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -124,6 +124,14 @@
         <div class="flex items-center gap-2 min-w-0">
           <div class="inline-flex items-center rounded-md border border-[var(--border)] bg-[var(--card)] p-0.5" role="group" aria-label="Choisir l'édition">
             <button
+              id="btn-ed-04"
+              type="button"
+              data-edition="ed04"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 04 · 27 déc.
+            </button>
+            <button
               id="btn-ed-03"
               type="button"
               data-edition="ed03"
@@ -148,7 +156,7 @@
               Éd. n° 01 · 24 déc.
             </button>
           </div>
-          <span id="header-date-label" class="hidden sm:inline truncate">Samedi 26 décembre 2026</span>
+          <span id="header-date-label" class="hidden sm:inline truncate">Dimanche 27 décembre 2026 (Matinée)</span>
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
@@ -157,7 +165,7 @@
             type="button"
             class="px-2.5 py-1 rounded border border-[var(--border)] bg-[var(--card)] text-xs text-[var(--foreground)] hover:border-[var(--primary)] transition-colors cursor-pointer"
           >
-            Édito &amp; PAD (4/4)
+            Édito &amp; PAD (12/12)
           </button>
           <button
             id="btn-toggle-search"
@@ -179,7 +187,7 @@
               Çabuk<span class="text-[var(--primary)]">Çabuk</span>
             </span>
             <span id="masthead-badge" class="text-xs font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-              Éd. 03 · PAD
+              Éd. 04 · PAD
             </span>
           </div>
           <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
@@ -234,7 +242,7 @@
       <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--card-border)] text-xs">
         <div class="flex items-center gap-2 min-w-0">
           <span id="thread-edition-pill" class="font-mono uppercase tracking-wider font-semibold px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">
-            Édition n° 03
+            Édition n° 04
           </span>
           <span id="thread-theme-text" class="text-[var(--muted-foreground)] truncate"></span>
         </div>
@@ -481,6 +489,1052 @@
 
   <script>
     const EDITIONS = {
+      ed04: {
+      "id": "ed04",
+      "number": "Édition n° 04",
+      "badge": "Éd. 04 · PAD",
+      "dateLong": "Dimanche 27 décembre 2026 (Matinée)",
+      "dateShort": "27/12/2026",
+      "filConducteur": "Bilan et bascules : l'Afrique entre urnes, sommets, scènes et laboratoires",
+      "edito": {
+            "titre": "Changer d'échelle sans jamais transiger sur l'exigence",
+            "excerpt": "Première édition au format complet (12 articles : 4 grands formats/portraits/dossiers, 4 décryptages, 4 brèves enrichies) — de la carte politique 2026 à WeLovEya, d'Hind Zemmama à l'innovation africaine.",
+            "paragraphs": [
+                  "En ce dimanche matin 27 décembre 2026, <strong>ÇabukÇabuk</strong> franchit un cap majeur avec sa première édition au format complet : <strong>douze articles</strong> répartis sur nos quatre rubriques, conjuguant chaque jour <strong>quatre grands formats</strong> (dossiers, portraits, enquêtes magazine), <strong>quatre décryptages</strong> et <strong>quatre brèves enrichies</strong> pour suivre le pouls du continent à plusieurs vitesses de lecture.",
+                  "Changer d'échelle n'a de sens que si la rigueur grandit au même rythme que le volume. Sur chacun de ces douze papiers, le contrôle final de <strong>Prêt à diffuser (PAD)</strong> s'est attaché aux mêmes garde-fous : <strong>neutralité analytique</strong> dans notre grand dossier de <strong>Une Info</strong> consacré aux recompositions politiques de 2026 dans quinze pays africains, <strong>pluralisme sans procès d'intention</strong> sur la motion constitutionnelle zambienne, <strong>recul anti-publireportage</strong> sur notre <strong>Co-Une Magazine</strong> dédiée au modèle économique et social du festival WeLovEya à Cotonou, <strong>zéro spéculation médicale</strong> dans l'hommage au sprinteur sud-africain Clarence Munyai, et <strong>refus de toute attribution hasardeuse</strong> autour de la cyberattaque contre la LTT en Libye.",
+                  "Des urnes au mont Vinson, de Cotonou à Pabré et Diamniadio, cette Édition n° 04 donne à voir une Afrique multiple, lucide et en mouvement. Bonne lecture et bonne écoute sur <strong>ÇabukÇabuk</strong>."
+            ]
+      },
+      "defaultChart": "ed04_zemmama",
+      "charts": [
+            {
+                  "id": "ed04_zemmama",
+                  "label": "Sept Sommets · Altitudes"
+            },
+            {
+                  "id": "ed04_politique",
+                  "label": "Recompositions 2026"
+            },
+            {
+                  "id": "ed04_weloveya",
+                  "label": "WeLovEya & Médias"
+            },
+            {
+                  "id": "ed04_innovation",
+                  "label": "Innovation 2026"
+            }
+      ],
+      "articles": [
+            {
+                  "id": "ed04_p1",
+                  "placement": "À LA UNE · DOSSIER INFO",
+                  "placementShort": "Une · Dossier",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Dossier",
+                  "readingTime": "7 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Afrique 2026 : urnes, ruptures et recompositions politiques",
+                  "chapo": "Du Maghreb à l'Afrique australe, 2026 a redessiné en profondeur les équilibres politiques africains. Entre alternances, percées féminines, crises ouvertes au sommet de l'État et révisions constitutionnelles d'envergure, quinze pays illustrent une carte institutionnelle en mutation. Décryptage des quatre dynamiques qui façonnent déjà 2027.",
+                  "keyMetric": "15 pays",
+                  "keyMetricLabel": "Cartographie politique africaine 2026",
+                  "motsCles": [
+                        "Afrique 2026",
+                        "élections",
+                        "recomposition politique",
+                        "Sénégal",
+                        "Maroc",
+                        "Cabo Verde",
+                        "Bénin",
+                        "Burkina Faso",
+                        "Zimbabwe",
+                        "Libye"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Urnes et jalons inédits",
+                              "text": "le Maroc nomme sa première femme cheffe du gouvernement, le Cabo Verde bascule vers le PAICV avec une première candidate à la présidentielle, tandis que la Gambie et l'Algérie connaissent des scrutins disputés."
+                        },
+                        {
+                              "label": "Ruptures au sommet",
+                              "text": "au Sénégal, le divorce Bassirou Diomaye Faye–Ousmane Sonko bloque le vote budgétaire ; au Bénin, la transition s'opère sans Les Démocrates."
+                        },
+                        {
+                              "label": "Verrouillages et transitions",
+                              "text": "dissolutions partisanes au Burkina Faso, reports électoraux en Guinée-Bissau, suppression du suffrage direct au Zimbabwe et impasses en Libye pèsent déjà sur 2027."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Urnes, alternances et percées féminines",
+                              "paragraphs": [
+                                    "En 2026, le jeu électoral a produit plusieurs séquences marquantes de renouvellement politique et de représentation féminine, du Maghreb jusqu'en Afrique de l'Ouest.",
+                                    "Au Maroc, les législatives du 23 septembre ont rebattu la hiérarchie partisane : le PAM est arrivé en tête avec 97 sièges sur 395, devant le RNI (66), l'Istiqlal (65) et le PJD (54). Le 29 septembre, le roi Mohammed VI a nommé Fatima Ezzahra El Mansouri (PAM) cheffe du gouvernement, première femme à occuper cette fonction dans le royaume.",
+                                    "La majorité s'est vite structurée autour d'une coalition PAM–Istiqlal–USFP–PPS (207 sièges), annoncée le 12 octobre. Le lendemain, Ahmed Touizi (PAM) a été élu président de la Chambre (220 voix), avant la nomination d'un gouvernement de 32 membres trois jours plus tard et l'adoption du programme 2026–2031 le 22 octobre (204 voix contre 127).",
+                                    "Au Cabo Verde, l'année a conjugué alternance et symbole. Les législatives du 17 mai ont mis fin à deux mandats du MpD au gouvernement, le PAICV obtenant 37 sièges sur 72, contre 33 pour le MpD et 2 pour l'UCID. À la présidentielle du 15 novembre, José Maria Pereira Neves (PAICV) a été réélu avec 82 621 voix (63,96 %), face à Joana Gomes Rosa Amado (MpD), créditée de 40 568 voix (31,40 %) et première femme candidate à la présidentielle du pays.",
+                                    "En Gambie, la présidentielle du 5 décembre, disputée entre sept candidats, s'est jouée dans un scrutin serré. Selon les résultats finaux provisoires de la Commission électorale indépendante (CEI), le sortant Adama Barrow a devancé Ousainou Darboe de 37 552 voix (309 774 contre 272 222), tandis que Talib Ahmed Bensouda a obtenu 104 499 suffrages. Ousainou Darboe et Talib Ahmed Bensouda ont tous deux félicité Adama Barrow.",
+                                    "En Algérie, les locales du 28 novembre ont confirmé un paysage fragmenté : le FLN termine en tête (7 981 sièges communaux et 756 de wilaya), devant le RND (6 100 et 566) et le Front El Moustakbel (4 399 et 424), suivis d'El Bina et du MSP, imposant des coalitions locales."
+                              ]
+                        },
+                        {
+                              "heading": "Fractures au sommet et réalignements institutionnels",
+                              "paragraphs": [
+                                    "Ailleurs, l'année 2026 a été marquée par des ruptures spectaculaires au cœur des exécutifs et des majorités.",
+                                    "Le Sénégal en offre l'exemple le plus vif, avec le divorce ouvert entre le président Bassirou Diomaye Faye et son ex-Premier ministre Ousmane Sonko. Le 22 mai 2026, le chef de l'État a mis fin aux fonctions d'Ousmane Sonko et du gouvernement, avant de nommer Ahmadou Al Aminou Mohamed Lo à la primature le 26 mai. Élu président de l'Assemblée nationale, Ousmane Sonko dirige désormais un Parlement où le Pastef reste majoritaire tout en étant hors de l'exécutif.",
+                                    "Cette crise a entraîné une recomposition partisane et budgétaire. Le 25 juillet, la formation du chef de l'État, Kiiraay-Les Patriotes républicains — issue de la coalition « Diomaye Président » —, a été lancée à Dakar. Après le rejet par l'Assemblée de la loi de finances rectificative 2026 puis de la loi de finances initiale 2027, Bassirou Diomaye Faye a mis en vigueur par décret, le 19 novembre, la loi rectificative. Le Conseil national du Pastef a quant à lui annoncé la radiation de 32 responsables, dont le chef de l'État.",
+                                    "Au Bénin, la présidentielle du 12 avril 2026 a consacré une continuité politique dans un champ électoral restreint. Selon les résultats consolidés de la Cour constitutionnelle, le duo Romuald Wadagni (ex-ministre de l'Économie et des Finances) et Mariam Chabi Talata a été élu avec 94,27 %, contre 5,73 % pour Paul Hounkpè, avec une participation de 58,75 % selon la CENA. Le principal parti d'opposition, Les Démocrates, était absent faute de parrainages requis. Ne pouvant briguer un nouveau mandat, Patrice Talon a été élu président du Sénat.",
+                                    "En Mauritanie, le réalignement a été express : le 9 octobre, le Premier ministre Mokhtar Ould Djiay a démissionné avant d'être reconduit le jour même par le président Mohamed Ould Cheikh El Ghazouani, après un rapport sur les incendies d'août dans deux postes électriques à Nouakchott."
+                              ]
+                        },
+                        {
+                              "heading": "Transitions, dissolutions et verrouillages constitutionnels",
+                              "paragraphs": [
+                                    "Une troisième lame de fond traverse le continent : la consolidation de régimes issus de transitions ou de pouvoirs établis, par la révision constitutionnelle, la dissolution partisane ou des scrutins encadrés.",
+                                    "En Guinée, le général Mamadi Doumbouya a été investi le 17 janvier, après sa victoire présidentielle du 28 décembre 2025 (86,72 %). Un gouvernement de 20 ministres conduit par Amadou Oury Bah a prêté serment le 2 avril, suivi le 30 mai de législatives donnant une Assemblée de 147 membres dominée par les soutiens du président, selon les résultats validés le 19 juin par la Cour suprême (participation de 53,84 %).",
+                                    "Après un remaniement partiel le 27 juillet et des nominations en octobre, la Guinée a organisé ses premières élections de conseillers régionaux le 29 novembre au scrutin indirect : 8 753 conseillers communaux ont élu 424 sièges (participation provisoire de 94,97 %).",
+                                    "Au Burkina Faso, la rupture avec le cadre partisan classique a été totale. Un décret adopté le 29 janvier en Conseil des ministres a dissous tous les partis politiques, approuvé à l'unanimité le 9 février par l'Assemblée législative de transition (abrogeant les lois de 2001 et 2009). Le 27 mars, la Charte de la Révolution a remplacé la Charte de la transition, autorisant Ibrahim Traoré à se présenter aux prochaines élections et consacrant de nouvelles appellations : « gouvernement » et « Assemblée législative du Peuple ».",
+                                    "En Guinée-Bissau, la séquence ouverte par le coup d'État du 26 novembre 2025 a pris un tour similaire. Après une révision votée le 13 janvier par le CNT (faisant du président le chef du gouvernement), le référendum constitutionnel du 30 août convoqué par le président de transition Horta N'Tam a vu le « oui » l'emporter à 70 % en faveur d'un régime présidentiel. Le 26 novembre, la présidentielle et les législatives prévues le 6 décembre 2026 ont été reportées au 26 novembre 2028, pour contraintes techniques et financières et préparation des municipales de 2027.",
+                                    "En Afrique australe et centrale, les cadres institutionnels se sont également resserrés. Au Zimbabwe, le Parlement a adopté le 30 juin — par 226 voix contre 41 à l'Assemblée nationale après le Sénat — le projet de révision constitutionnelle n°3, prolongeant de deux ans le mandat d'Emmerson Mnangagwa et supprimant l'élection présidentielle au suffrage universel direct.",
+                                    "Au Congo (Brazzaville), Denis Sassou Nguesso a été réélu au premier tour le 15 mars avec 94,82 % selon les résultats provisoires du ministère de l'Intérieur, devant Mabio Mavoungou Zinga (environ 1,48 %), dans un scrutin marqué par un boycott partiel de l'opposition et une participation officielle de 84,65 %.",
+                                    "En Tunisie enfin, le politiste Hatem M'rad soulignait en juillet la concentration des pouvoirs autour de Kaïs Saïed malgré une Assemblée active ; le 19 février, le député Ahmed Saïdani avait été condamné à huit mois de prison pour des propos en ligne visant le président après des inondations."
+                              ]
+                        },
+                        {
+                              "heading": "Cap sur 2027 : scrutins différés et impasses en suspens",
+                              "paragraphs": [
+                                    "Deux dossiers majeurs hérités de 2026 s'annoncent déjà comme des tests politiques pour 2027.",
+                                    "Au Cameroun, un décret signé le 9 novembre par Paul Biya a fixé au 7 février 2027 les élections législatives et municipales, déjà reportées en 2025 et 2026. Ce scrutin ouvrira le calendrier électoral de l'année à venir en Afrique centrale.",
+                                    "En Libye, l'impasse politique reste entière malgré une avancée procédurale : le 30 août à Tripoli, le comité restreint « 4+4 » sous l'égide de l'ONU a conclu un accord sur la restructuration de la Haute Commission électorale nationale et sur les lois électorales, sans toutefois lever les blocages entre l'Est et l'Ouest autour d'un calendrier électoral national.",
+                                    "Au terme de 2026, la carte politique africaine apparaît ainsi profondément polarisée. Entre alternances négociées, cohabitations conflictuelles et chartes refondues, c'est l'adhésion des sociétés à ces nouvelles règles qui conditionnera les équilibres de 2027."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Afrique : grandes recompositions politiques de 2026 » (7 décembre 2026)",
+                              "url": "https://fr.apanews.net/ouest/afrique-les-grandes-recompositions-politiques-de-2026/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier long format rédigé le 27 décembre 2026 pour la Une Info de l'Édition n° 04 de ÇabukÇabuk. Les 15 pays du corpus (Gambie, Sénégal, Bénin, Cabo Verde, Guinée, Burkina Faso, Guinée-Bissau, Mauritanie, Congo, Cameroun, Zimbabwe, Maroc, Algérie, Tunisie, Libye) sont intégrés selon 4 dynamiques transversales vérifiées. Points de vigilance signalés au Rédacteur en chef et au Directeur de publication : 1. Attribution stricte des chiffres électoraux : chaque score et taux de participation est rapporté à l'organisme cité dans la veille (CEI en Gambie, Cour constitutionnelle et CENA au Bénin, Cour suprême en Guinée, ministère de l'Intérieur au Congo), sans avaliser de manière indépendante leur caractère incontesté. 2. Neutralité analytique et pluralisme : aucune qualification partisane sur les ruptures (Sénégal), transitions (Guinée, Burkina Faso, Guinée-Bissau) ou révisions constitutionnelles (Zimbabwe, Tunisie) ; l'analyse sur la Tunisie est expressément attribuée au politiste Hatem M'rad. 3. Zéro extrapolation : aucun pourcentage, nom de parti ou événement absent de la dépêche APAnews du 7 décembre 2026 n'a été ajouté.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Dossier d'une grande maîtrise factuelle et analytique couvrant avec exactitude les 15 pays, leurs scores et leurs instances ; confirmé comme proposition d'Article de Une Info de l'Édition n° 04 de ÇabukÇabuk. Retouches éditoriales fines : scission de deux paragraphes denses (Guinée ; Zimbabwe/Congo) pour un rythme mobile-first irréprochable et mise en italique cohérente de Kiiraay-Les Patriotes républicains et de la Charte de la Révolution. Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Article de Une Info de l'Édition n° 04 de ÇabukÇabuk. Contrôle final validé en l'état : rigueur factuelle exemplaire sur les 15 pays, attribution constante des résultats aux institutions concernées (CEI, Cour constitutionnelle, CENA, Cour suprême, ministère de l'Intérieur), neutralité analytique sans procès d'intention sur le divorce Faye–Sonko comme sur les transitions militaires ou révisions constitutionnelles, et excellente tenue de grand dossier de référence pour lancer le format à 12 articles."
+                  }
+            },
+            {
+                  "id": "ed04_c1",
+                  "placement": "CO-UNE · GRAND FORMAT MAGAZINE",
+                  "placementShort": "Co-Une · Grand format",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Grand format",
+                  "readingTime": "6 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "WeLovEya 2026 : Cotonou capitale afro-urbaine et modèle social",
+                  "chapo": "Ce week-end des 26 et 27 décembre 2026, la Place de l'Amazone à Cotonou accueille la cinquième édition de WeLovEya, devenue en cinq ans l'un des carrefours majeurs des musiques afro-urbaines sur le continent. De Rick Ross et Offset à Angélique Kidjo, Olamide et Theodora, le festival béninois combine affiche XXL, billetterie cashless et promesse sociale — un équilibre ambitieux qui interroge aussi l'accès à la fête.",
+                  "keyMetric": "5e édition",
+                  "keyMetricLabel": "Place de l'Amazone, Cotonou · 26–27 déc.",
+                  "motsCles": [
+                        "WeLovEya",
+                        "Cotonou",
+                        "Bénin",
+                        "musique afro-urbaine",
+                        "Rick Ross",
+                        "Angélique Kidjo",
+                        "Theodora",
+                        "EYA Centers",
+                        "festival"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une cinquième édition à portée internationale",
+                              "text": "né en 2022 sous l'impulsion de Lionel Talon et de la Fondation Eya, le rendez-vous béninois réunit les 26 et 27 décembre des têtes d'affiche américaines, francophones, nigérianes et béninoises sur la Place de l'Amazone."
+                        },
+                        {
+                              "label": "Une ingénierie événementielle rodée",
+                              "text": "accès et paiements entièrement dématérialisés par bracelet RFID, partenariat renouvelé avec Moov Africa Bénin et grille tarifaire très étirée, de 10 000 FCFA à 4,5 millions FCFA pour un Salon Élite."
+                        },
+                        {
+                              "label": "Un modèle hybride à l'épreuve",
+                              "text": "chaque billet vendu finance les EYA Centers dédiés à la jeunesse et le dispositif EYA Care ouvre des entrées gratuites contre une journée citoyenne, dans une cohabitation délicate avec les loges très haut de gamme."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "De « Ça y est ! On y va ! » à la Place de l'Amazone",
+                              "paragraphs": [
+                                    "En fongbé, « Eya » signifie « Ça y est ! On y va ! ». Difficile de trouver cri de ralliement plus fidèle à la trajectoire fulgurante d'un festival qui, en ce dimanche 27 décembre 2026, s'apprête à refermer sa cinquième édition sur la Place de l'Amazone, à Cotonou. Né en 2022 dans la capitale économique béninoise, WeLovEya s'est hissé en quelques saisons parmi les temps forts musicaux de la fin d'année en Afrique de l'Ouest.",
+                                    "À la manœuvre figure Lionel Talon, fondateur du Centre culturel et sportif Eya et président de la Fondation Eya. Dès l'origine, le pari dépassait le simple concert hivernal : il s'agissait d'ancrer à Cotonou une scène afro-urbaine capable de dialoguer d'égal à égal avec les grands hubs culturels régionaux et internationaux, tout en adossant l'événement à une structure pérenne.",
+                                    "La montée en puissance s'est nettement accélérée lors de la quatrième édition, en 2025. WeLovEya avait alors frappé un grand coup en réunissant le « Big Three » de l'afropop — Wizkid, Davido et Burna Boy — aux côtés de Tiwa Savage, Diamond Platnumz et Gims. À chaque édition, la presse béninoise rapporte ainsi des dizaines de milliers de festivaliers massés autour de la scène. Alors que cette cinquième édition bat son plein ce dimanche 27 décembre et qu'aucun bilan de fréquentation 2026 n'est encore arrêté, le changement d'échelle ne fait plus débat."
+                              ]
+                        },
+                        {
+                              "heading": "Une affiche 2026 taillée comme un carrefour mondial",
+                              "paragraphs": [
+                                    "Pour succéder au trio nigérian de 2025 sans donner le sentiment d'une redite, la programmation 2026 élargit résolument le spectre géographique et stylistique. Le festival a choisi de faire de Cotonou le point de jonction entre trois marchés musicaux qui s'alimentent mutuellement : le rap américain, la scène urbaine francophone et les poids lourds africains.",
+                                    "Côté américain, la venue de Rick Ross — annoncé pour la soirée du 26 décembre — et d'Offset ancre l'ambition internationale du rendez-vous. Face à eux, le vivier francophone occupe une place centrale : la révélation Theodora, les têtes d'affiche rap Tiakola, Niska, Leto et L2B, ainsi que les voix R&B de Tayc et Singuila reflètent la vitalité des circulations entre scènes européennes, diasporas et publics ouest-africains.",
+                                    "L'équilibre artistique passe toutefois par un solide ancrage continental et national. La star nigériane Olamide prolonge le pont naturel entre Lagos et Cotonou, tandis que la présence d'Angélique Kidjo sur la Place de l'Amazone apporte une dimension intergénérationnelle et patrimoniale à un événement d'abord identifié aux cultures urbaines.",
+                                    "Au milieu de ces noms mondiaux, la scène béninoise défend sa place, représentée notamment par Blaaz et Wantché. Cette présence locale n'a rien d'un détail protocolaire : dans un écosystème où les méga-affiches internationales peuvent parfois reléguer les artistes nationaux aux premières parties oubliées, la crédibilité culturelle d'un festival se mesure aussi à sa capacité à exposer les talents du pays dans des conditions de production équivalentes."
+                              ]
+                        },
+                        {
+                              "heading": "Bracelet RFID, cashless et sponsors : la mécanique industrielle",
+                              "paragraphs": [
+                                    "Derrière la lumière des projecteurs, WeLovEya illustre surtout la professionnalisation rapide de l'industrie du spectacle vivant en Afrique de l'Ouest. Pour cette édition 2026, l'organisation généralise l'accès exclusif par bracelet RFID — une puce d'identification par radiofréquence — qui cumule contrôle aux entrées et paiement cashless, c'est-à-dire sans espèces sur le site.",
+                                    "Ce choix technique répond à des enjeux très concrets : fluidifier les flux aux abords de la Place de l'Amazone, sécuriser les recettes et fiabiliser la gestion d'un événement de masse. Il témoigne aussi d'une standardisation progressive des festivals africains sur les pratiques logistiques des grands rassemblements internationaux.",
+                                    "Cette montée en gamme repose également sur des adossements privés structurants. En octobre, la Fondation Eya et Moov Africa Bénin ont renouvelé leur partenariat, avec l'objectif affiché de soutenir l'événement tout en renforçant la visibilité des artistes locaux. Pour les opérateurs télécoms comme pour les organisateurs, la musique afro-urbaine est devenue un terrain stratégique où se croisent jeunesse hyperconnectée, image de marque et économie des loisirs."
+                              ]
+                        },
+                        {
+                              "heading": "De 10 000 à 4,5 millions FCFA : l'équation sociale à l'épreuve",
+                              "paragraphs": [
+                                    "C'est pourtant sur le terrain financier et social que le modèle WeLovEya soulève les questions les plus intéressantes. Sur le papier, la promesse est claire : le festival n'est pas présenté comme une fin en soi, mais comme le levier économique d'un projet d'intérêt général. Chaque billet vendu contribue ainsi au financement de la construction des EYA Centers, pensés comme des centres communautaires mêlant formation, création, innovation et sport pour la jeunesse.",
+                                    "En parallèle, le programme EYA Care ouvre une passerelle d'accès gratuit : une journée d'engagement solidaire, écologique ou communautaire permet d'obtenir un billet d'entrée. L'idée séduit par son principe d'échange citoyen plutôt que d'assistanat, en liant participation à la fête et utilité locale.",
+                                    "Mais un regard attentif sur la grille tarifaire des deux jours révèle toute la tension de cet équilibre. Le billet Standard démarre à 10 000 FCFA, suivi d'une offre Premium à 50 000 FCFA et d'un accès VIP à 150 000 FCFA. Tout en haut de l'échelle, le Salon Élite culmine à 4 500 000 FCFA pour dix personnes — soit 450 000 FCFA par invité, quarante-cinq fois le tarif de base.",
+                                    "Cette segmentation assumée reflète une réalité économique pragmatique : les recettes issues des espaces haut de gamme et des partenaires privés aident à financer des cachets internationaux lourds sans faire exploser le prix du billet d'entrée, tout en alimentant la mission des EYA Centers. Elle comporte néanmoins un risque classique dans les grands festivals contemporains : celui d'installer une fête à deux vitesses, où la convivialité affichée cohabite avec des barrières visibles entre publics populaires et enclaves privilégiées."
+                              ]
+                        },
+                        {
+                              "heading": "Après la 5e édition, le défi de l'ancrage durable",
+                              "paragraphs": [
+                                    "Passé l'effervescence de ce week-end des 26 et 27 décembre, le véritable test pour WeLovEya commence lorsque les lumières de la Place de l'Amazone s'éteignent. Cinq éditions suffisent à prouver qu'un festival béninois peut attirer des figures mondiales du rap, de l'afropop et de la chanson francophone. Elles ne suffisent pas encore à transformer durablement un écosystème créatif national.",
+                                    "Pour les prochaines saisons, trois chantiers s'imposent à l'observation. D'abord, la place accordée aux artistes béninois : au-delà de figures établies comme Angélique Kidjo, Blaaz ou Wantché, le renouvellement du partenariat avec Moov Africa Bénin devra se traduire par un véritable tremplin pour la relève locale.",
+                                    "Ensuite, la lisibilité du modèle social : l'adhésion durable du public dépendra de la transparence et du déploiement concret des EYA Centers comme de l'accessibilité réelle du dispositif EYA Care tout au long de l'année. Enfin, la capacité à préserver la mixité du festival face à la surenchère des coûts de production. À Cotonou, la musique a prouvé qu'elle savait rassembler le monde ; reste à confirmer que le modèle économique saura, sur la durée, servir autant la ville et sa jeunesse que le calendrier mondial des tournées."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "Festival TV, « WeLovEya : Cotonou, capitale de l'afrobeat les 26 et 27 décembre 2026 »",
+                              "url": "https://festivaltv.tv/article/weloveya-cotonou-capitale-de-l-afrobeat-les-26-et-27-decembre-2026"
+                        },
+                        {
+                              "label": "Music In Africa, « Rick Ross rejoint l'affiche de WeLovEya à Cotonou, où Theodora est aussi attendue » (7 décembre 2026)",
+                              "url": "https://musicinafrica.net/fr/magazine/rick-ross-rejoint-laffiche-de-weloveya-a-cotonou-ou-theodora-est-aussi-attendue/"
+                        },
+                        {
+                              "label": "Site officiel WeLovEya 2026",
+                              "url": "https://weloveyafestival.com/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "5e édition les 26 et 27 décembre 2026 sur la Place de l'Amazone à Cotonou ; origine du nom en fongbé (« Ça y est ! On y va ! »), création en 2022, direction par Lionel Talon (Centre culturel et sportif Eya, Fondation Eya).",
+                              "url": null
+                        },
+                        {
+                              "label": "Précédent 2025 (4e édition) : Wizkid, Davido, Burna Boy, Tiwa Savage, Diamond Platnumz, Gims ; fréquentation attribuée à la presse béninoise (« des dizaines de milliers de festivaliers à chaque édition »), sans aucune estimation inventée pour 2026.",
+                              "url": null
+                        },
+                        {
+                              "label": "Affiche 2026 confirmée : Rick Ross (annoncé le 26 déc.), Offset, Theodora, Tiakola, Niska, Leto, L2B, Tayc, Singuila, Olamide, Angélique Kidjo, Blaaz, Wantché.",
+                              "url": null
+                        },
+                        {
+                              "label": "Modèle économique et social : partenariat Fondation Eya / Moov Africa Bénin renouvelé en octobre, bracelet RFID exclusif / paiement cashless, grille 2 jours (Standard 10 000 FCFA, Premium 50 000 FCFA, VIP 150 000 FCFA, Salon Élite 4 500 000 FCFA pour 10 personnes), financement des EYA Centers et programme EYA Care.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Grand format rédigé le 27 décembre 2026 pour la Co-Une Magazine de l'Édition n° 04 de ÇabukÇabuk. Regard analytique distancié évitant tout ton promotionnel : mise en tension assumée entre la segmentation tarifaire (10 000 à 4,5 M FCFA) et la promesse d'impact social (EYA Centers, EYA Care), et zéro fréquentation 2026 extrapolée.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Grand format vivant, rigoureux, anti-publireportage et mathématiquement exact (ratio 45× vérifié) ; confirmé en Co-Une Magazine de l'Édition n° 04 de ÇabukÇabuk. Retouche temporelle fine adaptée à notre édition matinale du dimanche 27 décembre (« s'apprête à refermer » / « bat son plein ce dimanche 27 décembre » plutôt que « s'achèvent à peine »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Co-Une Magazine de l'Édition n° 04 de ÇabukÇabuk. Contrôle final validé en l'état : équilibre anti-publireportage pleinement maîtrisé (mise en regard critique de l'écart tarifaire 1 à 45 entre billet Standard et Salon Élite face à la promesse sociale des EYA Centers et d'EYA Care, et questions posées sur la transparence et la place de la relève béninoise), zéro fréquentation 2026 extrapolée et résonance optimale avec ce dimanche de clôture à Cotonou."
+                  }
+            },
+            {
+                  "id": "ed04_s1",
+                  "placement": "SPORTS · PORTRAIT",
+                  "placementShort": "Sports · Portrait",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Portrait",
+                  "readingTime": "5 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Hind Zemmama : la Marocaine au bout des « Sept Sommets »",
+                  "chapo": "En atteignant le massif Vinson en Antarctique le 14 décembre 2026, l'alpiniste et entrepreneure marocaine Hind Zemmama a bouclé le défi mythique des « Sept Sommets » après plus de trois ans d'expéditions. De l'Afrique au pôle Sud, son parcours allie rigueur sportive, endurance hors norme et attachement revendiqué aux symboles du Maroc.",
+                  "keyMetric": "7 sommets",
+                  "keyMetricLabel": "Bouclés le 14 déc. 2026 sur le mont Vinson (4 892 m)",
+                  "motsCles": [
+                        "Hind Zemmama",
+                        "Sept Sommets",
+                        "alpinisme",
+                        "Maroc",
+                        "Mont Vinson",
+                        "Everest",
+                        "Antarctique"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Sept continents en trois ans",
+                              "text": "lancée sur le Kilimandjaro en août 2023, Hind Zemmama a conclu son défi le 14 décembre 2026 sur le mont Vinson (4 892 m), en Antarctique."
+                        },
+                        {
+                              "label": "L'Everest comme tournant",
+                              "text": "son ascension du toit du monde (8 849 m), le 15 mai 2025, a accéléré la dernière ligne droite vers l'Indonésie, l'Alaska et le pôle Sud."
+                        },
+                        {
+                              "label": "Un parcours salué au Maroc",
+                              "text": "félicitée par le Roi Mohammed VI après l'Everest, elle a reçu le Wissam Al-Moukafaa Al-Watania au grade d'officier le 30 juillet 2026."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Sur le toit glacé de l'Antarctique, l'aboutissement d'une odyssée",
+                              "paragraphs": [
+                                    "Lundi 14 décembre 2026, à 4 892 mètres d'altitude, Hind Zemmama a mis un point final à une aventure entamée plus de trois ans plus tôt. En atteignant la cime du massif Vinson, point culminant de l'Antarctique, l'alpiniste et entrepreneure marocaine a achevé le défi des « Sept Sommets », qui consiste à gravir la plus haute montagne de chacun des sept continents.",
+                                    "Ce dernier chapitre n'avait rien d'une formalité protocolaire. Si le mont Vinson n'affiche pas l'altitude vertigineuse de l'Himalaya ou des Andes, il impose des conditions climatiques extrêmes et une logistique lourde, propres au continent blanc. Le simple itinéraire de retour illustre cet isolement hors norme : partie du bout du monde, Hind Zemmama n'a regagné le Maroc que le 20 décembre, au terme d'un long périple passant par le Chili puis l'Espagne.",
+                                    "Sur ce sommet polaire, la victoire est autant mentale et organisationnelle que physique. Boucler les « Sept Sommets » suppose d'encaisser le froid polaire comme la très haute altitude, mais aussi de tenir un cap exigeant sur plusieurs années, en enchaînant préparations ciblées, déplacements intercontinentaux et fenêtres météorologiques imprévisibles."
+                              ]
+                        },
+                        {
+                              "heading": "Du Kilimandjaro à l'Elbrouz : trois premières marches pour forger la méthode",
+                              "paragraphs": [
+                                    "Rien, dans la chronologie de cette odyssée, ne relève de l'improvisation. Hind Zemmama a construit son défi par paliers successifs, en choisissant de prendre son élan sur le continent africain. En août 2023, elle a gravi le Kilimandjaro, à 5 895 mètres — une première marche symbolique et exigeante qui a transformé une ambition lointaine en feuille de route concrète.",
+                                    "Six mois plus tard, en février 2024, le changement d'échelle était déjà net. Direction l'Argentine et l'Aconcagua, point culminant de l'Amérique du Sud à 6 961 mètres. Approcher la barre des sept mille mètres impose une gestion minutieuse de l'effort prolongé, de la récupération et de l'acclimatation, bien au-delà d'une simple épreuve d'endurance.",
+                                    "En août 2024, un an exactement après le Kilimandjaro, la Marocaine a ajouté un troisième continent à son tableau de marche en atteignant le sommet du mont Elbrouz, en Russie, à 5 642 mètres. En douze mois, trois des sept géants étaient derrière elle. Cette cadence régulière traduisait déjà la méthode d'une entrepreneure habituée à planifier ses objectifs dans le temps long, à absorber les aléas et à découper un défi colossal en étapes maîtrisées."
+                              ]
+                        },
+                        {
+                              "heading": "L'Everest, le point de bascule d'une aventure hors norme",
+                              "paragraphs": [
+                                    "Le véritable tournant du projet est intervenu le 15 mai 2025. Ce jour-là, Hind Zemmama a atteint le sommet du mont Everest, à 8 849 mètres. Sur le toit du monde, l'enjeu dépassait largement l'ajout d'un quatrième continent : l'Everest concentre le plus haut niveau d'exigence physique et psychologique du défi, et constitue souvent le juge de paix de toute tentative sur les « Sept Sommets ».",
+                                    "L'écho de cette ascension a immédiatement dépassé le cercle des passionnés de haute montagne. Dès le mois de mai 2025, le Roi Mohammed VI lui a adressé un message de félicitations, conférant à son aventure une portée nationale et un rayonnement inédit.",
+                                    "Plutôt que de relâcher la pression après ce sommet phare, l'alpiniste a maintenu son rythme dans les mois suivants, en changeant à chaque fois radicalement d'environnement. En octobre 2025, elle a rejoint l'Indonésie pour gravir la pyramide de Carstensz — également connue sous le nom de Puncak Jaya — et ses 4 884 mètres. Puis, le 9 juin 2026, elle s'est hissée au sommet du Denali, en Alaska, à 6 190 mètres, franchissant l'avant-dernier obstacle avant le pôle Sud. En treize mois à peine, de mai 2025 à juin 2026, elle avait enchaîné l'Asie, l'Océanie et l'Amérique du Nord."
+                              ]
+                        },
+                        {
+                              "heading": "Tenues amazighes, berrad et Wissam : un drapeau hissé comme manifeste",
+                              "paragraphs": [
+                                    "Au fil des continents, Hind Zemmama a donné à ses expéditions une signature visuelle et culturelle immédiatement reconnaissable. Sur chacun des sept sommets, elle a hissé le drapeau marocain ainsi que le portrait du Roi Mohammed VI, revendiquant un attachement constant à son pays, quel que soit l'éloignement géographique.",
+                                    "En Antarctique, pour le point d'orgue de son aventure sur le mont Vinson, cette dimension identitaire a pris un relief tout particulier. L'alpiniste y a célébré son exploit en mettant à l'honneur des tenues traditionnelles amazighes et sahraouies, accompagnées de la traditionnelle théière marocaine, le berrad. Associer ces symboles d'hospitalité et de diversité culturelle aux étendues glacées de l'Antarctique donnait à la dernière étape une charge narrative forte, bien au-delà de la seule performance chronométrique ou altimétrique.",
+                                    "Entre le Denali et le Vinson, ce parcours avait déjà reçu une consécration institutionnelle majeure. Le 30 juillet 2026, à l'occasion de la Fête du Trône, Hind Zemmama a été décorée du Wissam Al-Moukafaa Al-Watania au grade d'officier. Cette distinction saluait à la fois la persévérance de son engagement sportif et la visibilité offerte au Maroc aux quatre coins de la planète.",
+                                    "Repères : les sept ascensions d'Hind Zemmama (2023–2026)",
+                                    "- Août 2023 — Kilimandjaro (Afrique, 5 895 m)",
+                                    "- Février 2024 — Aconcagua (Argentine, 6 961 m)",
+                                    "- Août 2024 — Mont Elbrouz (Russie, 5 642 m)",
+                                    "- 15 mai 2025 — Mont Everest (toit du monde, 8 849 m)",
+                                    "- Octobre 2025 — Pyramide de Carstensz / Puncak Jaya (Indonésie, 4 884 m)",
+                                    "- 9 juin 2026 — Denali (Alaska, 6 190 m)",
+                                    "- 14 décembre 2026 — Mont Vinson (Antarctique, 4 892 m)"
+                              ]
+                        },
+                        {
+                              "heading": "Discipline entrepreneuriale et visibilité nouvelle pour l'alpinisme africain",
+                              "paragraphs": [
+                                    "À l'heure du retour au Maroc, ce que raconte le parcours d'Hind Zemmama dépasse la simple addition d'altitudes spectaculaires. Passer des 5 895 mètres du Kilimandjaro en août 2023 aux 8 849 mètres de l'Everest en mai 2025, traverser l'Argentine, la Russie, l'Indonésie et l'Alaska avant de conclure à 4 892 mètres sur le massif Vinson en décembre 2026, dessine une trajectoire rare par sa continuité.",
+                                    "Dans le sport africain, encore largement polarisé dans l'espace médiatique par les sports collectifs ou les pistes d'athlétisme, la haute montagne demeure une discipline exigeante, discrète et lourde à organiser. Le profil d'alpiniste et d'entrepreneure d'Hind Zemmama éclaire précisément cette capacité à conduire un projet mondialisé de bout en bout, sur plus de trois ans, sans jamais perdre de vue son fil conducteur.",
+                                    "Du Kilimandjaro au mont Vinson, l'odyssée s'achève ainsi sur une image singulière : celle d'une sportive marocaine capable d'allier la rigueur froide des grandes expéditions intercontinentales et la chaleur assumée de ses racines, jusqu'aux confins glacés de l'Antarctique."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Alpinisme : la Marocaine Hind Zemmama boucle le défi des « Sept Sommets » » (20 décembre 2026)",
+                              "url": "https://fr.apanews.net/society/alpinisme-la-marocaine-hind-zemmama-boucle-le-defi-des-sept-sommets/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Portrait rédigé le 27 décembre 2026 (Édition n° 04 de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 20 décembre 2026. Vérifications effectuées : (1) Chronologie et altitudes exactes des 7 sommets (Kilimandjaro 5 895 m août 2023, Aconcagua 6 961 m fév. 2024, Elbrouz 5 642 m août 2024, Everest 8 849 m 15 mai 2025, Carstensz/Puncak Jaya 4 884 m oct. 2025, Denali 6 190 m 9 juin 2026, Vinson 4 892 m 14 déc. 2026 ; retour au Maroc le 20 déc. via le Chili et l'Espagne). (2) Symboles et distinctions vérifiés (tenues amazighes et sahraouies, berrad, drapeau marocain, portrait royal, félicitations royales de mai 2025, Wissam Al-Moukafaa Al-Watania grade d'officier le 30 juillet 2026). (3) Anti-extrapolation stricte : aucun âge, aucune ville de naissance, aucun nom d'entreprise, aucun sponsor, aucun budget et aucun titre de « première femme » non sourcé n'ont été ajoutés.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Portrait exemplaire, rythmé et d'une rigueur anti-extrapolation irréprochable : les 7 altitudes et dates (lundi 14 décembre vérifié), les symboles culturels et les distinctions royales sont 100 % conformes sans aucun ajout d'âge, de ville ou de record non sourcé. Micro-harmonisation orthographique (« hors norme »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : portrait sportif incarné et original (alpinisme), chronologie et altitudes vérifiées sur les 7 sommets, discipline anti-extrapolation tenue à 100 % (aucun âge, ville, entreprise ni titre non sourcé)."
+                  }
+            },
+            {
+                  "id": "ed04_t1",
+                  "placement": "TECHNOLOGIE · DOSSIER",
+                  "placementShort": "Tech · Dossier",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Dossier",
+                  "readingTime": "6 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "IA, espace, barrages : la carte 2026 de l'innovation africaine",
+                  "chapo": "En 2026, plusieurs États africains ont déplacé le curseur technologique bien au-delà des seules applications mobiles. Intelligence artificielle en langue locale, gestion intelligente de l'eau, sciences spatiales, nucléaire agricole et écoles d'ingénieurs : du Maroc au Sénégal en passant par le Burkina Faso, le continent multiplie les chantiers stratégiques. Entre réalisations déjà livrées et feuilles de route encore embryonnaires, tour d'horizon d'une année charnière.",
+                  "keyMetric": "> 37,3 Md FCFA",
+                  "keyMetricLabel": "1re phase ATF Pabré · IA Maroc & UniPod Sénégal",
+                  "motsCles": [
+                        "innovation africaine",
+                        "IA",
+                        "darija",
+                        "spatial",
+                        "nucléaire civil",
+                        "Maroc",
+                        "Sénégal",
+                        "Burkina Faso"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Maroc, IA et eau connectée",
+                              "text": "Rabat a lancé « AI Made in Morocco », livré deux outils open source en darija avec Mistral AI et proposé à la Chine des jumeaux numériques pour ses barrages."
+                        },
+                        {
+                              "label": "Sénégal, recherche et spatial",
+                              "text": "Dakar a inauguré son premier UniPod à Diamniadio, renforcé les formations nucléaires agricoles à l'UCAD et multiplié les projets autour de l'agence spatiale ASES."
+                        },
+                        {
+                              "label": "Burkina Faso et filtre du réel",
+                              "text": "l'Académie technologique du Faso a ouvert à Pabré (plus de 37,3 milliards FCFA), mais l'année 2026 reste marquée par un écart net entre équipements livrés et annonces de long terme."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Maroc : de l'IA en darija aux barrages intelligents",
+                              "paragraphs": [
+                                    "Au nord du continent, le Maroc a fait de l'intelligence artificielle appliquée aux réalités nationales l'un de ses marqueurs de 2026. Dès le 12 janvier à Rabat, le pays a présenté la feuille de route nationale « AI Made in Morocco », assortie de la création de « JAZARI ROOT », présenté comme le noyau des futurs Instituts Al-Jazari, et de la signature de huit conventions. Cette séquence a également scellé un mémorandum entre le ministère de la Transition numérique et l'entreprise Mistral AI, donnant naissance au laboratoire de recherche et développement « Mistral AI & MTNRA ».",
+                                    "L'initiative ne s'est pas arrêtée au stade du protocole d'intention. Le 29 septembre 2026, selon APAnews, ce partenariat a débouché sur la présentation de deux outils en open source — c'est-à-dire dont le code est librement accessible, réutilisable et adaptable par d'autres développeurs ou chercheurs. Le premier est un classificateur capable d'identifier les variantes de la langue arabe, dont la darija marocaine. Le second est un modèle de reconnaissance automatique de la parole conçu pour transcrire la darija, y compris lorsqu'un locuteur alterne entre arabe, français et anglais.",
+                                    "Pour l'écosystème numérique, l'impact potentiel est très concret : adapter les outils vocaux et textuels aux langues réellement parlées au quotidien lève un frein majeur à l'adoption de l'IA dans les services publics, l'éducation ou les entreprises locales.",
+                                    "En toute fin d'année, Rabat a également relié innovation technologique et urgence climatique. Le 23 décembre 2026, des entretiens ont réuni dans la capitale le ministre marocain Nizar Baraka et le vice-ministre chinois Chen Min, dans le prolongement d'un accord signé en décembre 2025 et d'un partenariat académique entre l'École Hassania des travaux publics et l'Université Tongji de Shanghai.",
+                                    "Au menu des discussions : la modernisation de la gestion des urgences hydriques. La partie marocaine a notamment proposé de développer des jumeaux numériques des bassins versants des barrages — des répliques virtuelles alimentées par des données pour simuler et anticiper le comportement réel d'une infrastructure — ainsi que des robots sous-marins télécommandés pour inspecter les ouvrages, aux côtés des barrages intelligents et du dessalement. À la différence des outils linguistiques déjà publiés en septembre, ce volet hydrique demeure toutefois, à ce stade, au niveau de propositions et de pistes de coopération."
+                              ]
+                        },
+                        {
+                              "heading": "Sénégal : innovation universitaire, ambition spatiale et nucléaire agricole",
+                              "paragraphs": [
+                                    "En Afrique de l'Ouest, le Sénégal a choisi de déployer en 2026 un triptyque singulier mêlant innovation universitaire, sciences spatiales et applications civiles du nucléaire. Sur le terrain des infrastructures livrées, le jalon le plus visible remonte au 27 avril 2026, avec l'inauguration du premier Pôle universitaire d'innovation et de technologie (UniPod) à l'Université Amadou Mahtar Mbow de Diamniadio.",
+                                    "Ce site accueille le hub EdTech panafricain de Timbuktoo et accompagne le lancement du « Sénégal Factory Deal », inscrit dans le New Deal technologique national. À cette occasion, le ministre Daouda Ngom a annoncé l'extension future du réseau UniPod à Ziguinchor et à Saint-Louis — une perspective qui reste à concrétiser sur le terrain.",
+                                    "En parallèle, le Sénégal a multiplié les initiatives dans le domaine spatial. Le 3 septembre à Hefei, en Chine, Maram Kaïré, directeur général de l'ASES, a été nommé au premier comité éditorial de la revue scientifique Deep Space Exploration, un cercle réunissant soixante experts mondiaux. Quelques semaines plus tard, le 27 octobre à Dakar, une Plateforme des journalistes en sciences spatiales (PJS) a vu le jour pour accompagner la vulgarisation du secteur.",
+                                    "Le 29 octobre à Toubab Dialaw, les ambitions se sont encore précisées autour de projets d'infrastructures astronomiques, d'un centre d'assemblage de satellites et de la sollicitation d'équipes sénégalaises pour travailler sur des robots et dispositifs lunaires. Comme le relève APAnews, une partie importante de ce programme spatial demeure néanmoins au stade de projets en préparation plutôt que de capacités industrielles déjà opérationnelles.",
+                                    "À l'inverse, le volet consacré aux sciences nucléaires civiles à l'UCAD repose sur des actions de formation déjà tenues en 2026. Du 3 au 7 août, un atelier régional Atoms4Food, porté avec la FAO et l'AIEA, a exploré l'usage des techniques nucléaires dans l'agriculture : amélioration variétale des cultures, gestion de l'irrigation et irradiation alimentaire pour la conservation. Le 23 novembre, l'ITNA a également accueilli une formation en spectrométrie gamma — une méthode d'analyse fine des rayonnements permettant de mesurer et contrôler la composition d'échantillons — dans le cadre du projet national SEN9008 mené avec l'AIEA."
+                              ]
+                        },
+                        {
+                              "heading": "Burkina Faso : le pari de la formation d'ingénieurs à Pabré",
+                              "paragraphs": [
+                                    "Si le Maroc et le Sénégal attirent l'attention par des programmes d'IA ou d'astronomie, le Burkina Faso a rappelé en cette fin d'année qu'aucune souveraineté technologique ne tient sans base de formation technique. Le 23 novembre 2026, le pays a inauguré à Pabré, dans la région du Kadiogo, l'Académie technologique du Faso (ATF), une institution dédiée à la formation d'ingénieurs.",
+                                    "Les travaux de cette infrastructure avaient été lancés en décembre 2025, avec un investissement annoncé pour la première phase supérieur à 37,3 milliards de francs CFA. L'enjeu est de taille : former sur place des cadres techniques capables de soutenir les projets industriels, d'infrastructures ou de modernisation productive sans dépendre uniquement de formations extérieures.",
+                                    "Avec cette inauguration, l'ATF rejoint la catégorie des équipements physiquement livrés en 2026. Son impact réel se mesurera toutefois sur la durée, au rythme des premières promotions formées et de leur intégration dans le tissu économique local."
+                              ]
+                        },
+                        {
+                              "heading": "Livrables concrets ou feuilles de route : le filtre de 2027",
+                              "paragraphs": [
+                                    "Au terme de l'année 2026, le bilan dressé par APAnews invite à une lecture lucide, loin des effets d'annonce. D'un côté, la carte africaine de la recherche et de l'innovation s'élargit indéniablement : des outils open source entraînés sur la darija existent, l'UniPod de Diamniadio est ouvert, les ateliers Atoms4Food et la formation SEN9008 en spectrométrie gamma se sont tenus à l'UCAD, et l'Académie technologique du Faso a été inaugurée à Pabré.",
+                                    "De l'autre, les niveaux d'avancement restent très contrastés. Les jumeaux numériques de barrages et les robots d'inspection sous-marins discutés entre le Maroc et la Chine, les futurs sites UniPod de Ziguinchor et Saint-Louis, ou encore le centre d'assemblage de satellites et les dispositifs lunaires évoqués au Sénégal relèvent encore de feuilles de route, de propositions ou de projets à consolider.",
+                                    "C'est précisément sur ce passage du prototype ou du mémorandum à l'exploitation durable que se jouera 2027. Pour les chercheurs, les étudiants et les citoyens concernés, le véritable marqueur de maturité ne sera plus le nombre de conventions signées, mais la capacité de ces laboratoires, universités et programmes publics à produire des solutions utilisables au quotidien — qu'il s'agisse de sécuriser une récolte, de surveiller un barrage ou de parler à un logiciel dans sa propre langue."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Afrique : la recherche scientifique et l'innovation au centre des initiatives de 2026 » (17 décembre 2026)",
+                              "url": "https://fr.apanews.net/news/afrique-la-recherche-scientifique-et-linnovation-au-centre-des-initiatives-de-2026/"
+                        },
+                        {
+                              "label": "APAnews, « Le Maroc et la Chine veulent renforcer leur coopération dans la gestion des urgences hydriques » (23 décembre 2026)",
+                              "url": "https://fr.apanews.net/technologies/le-maroc-et-la-chine-veulent-renforcer-leur-cooperation-dans-la-gestion-des-urgences-hydriques/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier rédigé le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk conformément au brief T1 et au dossier de veille vérifié. Distinction rigoureuse maintenue entre réalisations livrées en 2026 (outils open source darija Mistral AI/MTNRA, UniPod Diamniadio, formations Atoms4Food et SEN9008 à l'UCAD/ITNA, inauguration de l'ATF à Pabré >37,3 milliards FCFA) et projets/propositions en cours (coopération Maroc–Chine sur les jumeaux numériques et robots sous-marins, sites UniPod Ziguinchor/Saint-Louis, centre d'assemblage de satellites et dispositifs lunaires au Sénégal). Termes techniques vulgarisés dans le fil du texte (open source, jumeaux numériques, spectrométrie gamma). Zéro fait extrapolé.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Dossier d'une grande clarté analytique, respectant chaque date, acronyme et distinction entre livrables concrets et projets en gestation ; vulgarisation fluide et sobriété typographique exemplaire. Micro-retouche rédactionnelle dans le 3e point clé (« plus de 37,3 milliards FCFA » au lieu du symbole >). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé : séparation critique rigoureuse entre livrables concrets de 2026 et projets/propositions en devenir, pédagogie technique fluide et exactitude de l'ensemble des dates et partenaires. Micro-propreté appliquée : suppression de l'acronyme superflu « (UAM) » non réutilisé dans le texte pour coller exactement à l'intitulé de la veille."
+                  }
+            },
+            {
+                  "id": "ed04_p2",
+                  "placement": "POLITIQUE · DÉCRYPTAGE",
+                  "placementShort": "Politique · Décryptage",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Zambie : une motion relance le débat sur les mandats présidentiels",
+                  "chapo": "En Zambie, une motion approuvée à la majorité par les députés ouvre un processus de révision constitutionnelle pouvant lever la limite de deux mandats présidentiels et porter de cinq à sept ans les mandats parlementaires. Le texte réveille un débat vif autour de l'héritage démocratique du pays et de l'après-2031, bien que le président Hakainde Hichilema n'ait annoncé aucune intention de se représenter au-delà de son mandat actuel.",
+                  "keyMetric": "Article 79",
+                  "keyMetricLabel": "Procédure constitutionnelle encadrant la révision",
+                  "motsCles": [
+                        "Zambie",
+                        "Constitution",
+                        "mandats présidentiels",
+                        "Hakainde Hichilema",
+                        "UPND",
+                        "article 79",
+                        "Kenneth Kaunda",
+                        "Parlement"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Double réforme envisagée",
+                              "text": "la motion ouvre un chantier constitutionnel visant la limite de deux mandats présidentiels et l'allongement de cinq à sept ans des mandats parlementaires."
+                        },
+                        {
+                              "label": "Un hémicycle divisé",
+                              "text": "Kondwani Winga invoque le choix des électeurs et la stabilité, tandis que Stephen Kampyongo rappelle les décennies de parti unique sous Kenneth Kaunda."
+                        },
+                        {
+                              "label": "Cadre de l'article 79",
+                              "text": "Jack Mwiimbu promet consultations publiques et respect strict de la Constitution, alors qu'Hakainde Hichilema n'a exprimé aucune intention de briguer un nouveau mandat après 2031."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une motion majoritaire pour rouvrir la Constitution",
+                              "paragraphs": [
+                                    "Le débat constitutionnel revient au cœur de la vie politique à Lusaka. Les députés zambiens ont approuvé à la majorité une motion engageant un processus de révision de la loi fondamentale, selon les éléments rapportés le 24 décembre 2026 par APAnews. Deux dispositions centrales sont visées : la suppression éventuelle de la limitation à deux mandats présidentiels et l'allongement, de cinq à sept ans, de la durée des mandats parlementaires.",
+                                    "À l'origine de la démarche, le député de la circonscription de Chifubu, Kondwani Winga, a défendu une remise à plat des règles actuelles. À ses yeux, limiter à deux le nombre de mandats présidentiels est antidémocratique, car cette barrière restreint le choix des électeurs appelés à se prononcer dans les urnes.",
+                                    "Le parlementaire avance aussi un argument de gouvernance pour justifier le passage de cinq à sept ans des mandats législatifs. Selon lui, un cycle parlementaire plus long renforcerait la stabilité politique, favoriserait la continuité des programmes publics et réduirait le coût récurrent lié à l'organisation des élections."
+                              ]
+                        },
+                        {
+                              "heading": "Mémoire du parti unique et promesse de l'article 79",
+                              "paragraphs": [
+                                    "La motion s'est immédiatement heurtée à une ferme opposition dans l'hémicycle. Le député de Shiwang'andu, Stephen Kampyongo, a mis en garde contre les risques d'une concentration prolongée du pouvoir exécutif au détriment de l'alternance.",
+                                    "Pour étayer sa position, il a convoqué la mémoire politique du pays, rappelant le retour au multipartisme après les décennies de régime de parti unique sous Kenneth Kaunda. En Zambie, cet héritage reste un repère majeur pour les opposants à toute réouverture des verrous constitutionnels.",
+                                    "Soucieux de désamorcer les critiques sur la méthode, le ministre de la Justice, Jack Mwiimbu, a promis le respect strict de l'article 79 de la Constitution et la tenue de consultations publiques. « Nous ne nous écarterons pas de l'article 79. Nous savons que les citoyens ne peuvent s'exprimer que par l'intermédiaire du Parlement », a-t-il affirmé, renvoyant ainsi le débat au cadre légal et à la représentation parlementaire."
+                              ]
+                        },
+                        {
+                              "heading": "L'équation Hakainde Hichilema à l'horizon 2031",
+                              "paragraphs": [
+                                    "Au-delà de la procédure engagée à l'Assemblée, la motion projette inévitablement le débat sur la suite de la présidence d'Hakainde Hichilema. Dirigeant de l'UPND, élu en août 2021 puis réélu en août 2026 pour un deuxième mandat de cinq ans, le chef de l'État doit théoriquement quitter le pouvoir en 2031.",
+                                    "À ce stade, Hakainde Hichilema n'a toutefois annoncé publiquement aucune intention de se représenter au-delà de cette échéance. De plus, l'approbation de la motion par les députés ne modifie pas en elle-même la Constitution : elle ouvre une séquence politique et institutionnelle dont l'issue dépendra des consultations publiques annoncées et du respect des mécanismes de l'article 79.",
+                                    "Le contraste reste ainsi marqué entre les arguments de stabilité mis en avant par les partisans de la motion et la crainte d'un recul démocratique exprimée par ses détracteurs. Les prochaines semaines permettront de mesurer si l'initiative reste un ballon d'essai parlementaire ou si elle débouche sur un projet de révision formel, au risque de polariser durablement la vie politique zambienne bien avant 2031."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Zambie : une motion visant à revoir la durée maximale du mandat présidentiel » (24 décembre 2026)",
+                              "url": "https://fr.apanews.net/news/zambie-une-motion-visant-a-revoir-la-duree-maximale-du-mandat-presidentiel/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk. Points de vigilance déontologique signalés au Rédacteur en chef et au Directeur de publication : 1. Pluralisme et équilibre strict : les trois prises de position du dossier — Kondwani Winga (pour), Stephen Kampyongo (contre, avec le rappel historique de Kenneth Kaunda) et le ministre de la Justice Jack Mwiimbu (garantie sur l'article 79 et citation exacte) — bénéficient d'une exposition équilibrée. 2. Précision indispensable sur Hakainde Hichilema : il est explicitement indiqué dans le chapô, l'encadré et la troisième section que le président réélu en août 2026 n'a annoncé publiquement aucune intention de se représenter après 2031, afin d'éviter tout procès d'intention non sourcé. 3. Zéro extrapolation juridique : aucun détail procédural sur l'article 79 absent de la dépêche APAnews n'a été ajouté.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Équilibre pluraliste irréprochable entre Kondwani Winga, Stephen Kampyongo et Jack Mwiimbu, citation exacte vérifiée, absence de tout procès d'intention contre Hakainde Hichilema et calibre parfait (512 mots corps / 678 total). Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : pluralisme rigoureusement équilibré entre les trois protagonistes parlementaires et gouvernementaux, citation exacte sur l'article 79 et prudence juridique exemplaire écartant tout procès d'intention envers Hakainde Hichilema à l'horizon 2031."
+                  }
+            },
+            {
+                  "id": "ed04_c2",
+                  "placement": "CULTURE · DÉCRYPTAGE",
+                  "placementShort": "Culture · Décryptage",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Gabon : l'État monte à 87 % dans Africa N°1 pour relancer la radio",
+                  "chapo": "L'État gabonais détient désormais 87 % du capital d'Africa N°1, à la suite du transfert unanime des 52 % du Libya Africa Investment Portfolio voté au Caire le 21 décembre 2026. Ce retour dans le giron public ouvre la voie à la relance d'une radio historique lancée en 1981, mais l'équation éditoriale et financière reste entière.",
+                  "keyMetric": "87 %",
+                  "keyMetricLabel": "Part de l'État gabonais dans Africa N°1",
+                  "motsCles": [
+                        "Africa N°1",
+                        "Gabon",
+                        "médias africains",
+                        "radio",
+                        "Brice Clotaire Oligui Nguema",
+                        "Moyabi",
+                        "Libreville"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un contrôle capitalistique retrouvé",
+                              "text": "réuni au Caire les 20 et 21 décembre, le conseil d'administration a approuvé à l'unanimité le transfert des 52 % détenus par le fonds libyen, portant la part de l'État gabonais à 87 %."
+                        },
+                        {
+                              "label": "Un symbole médiatique continental",
+                              "text": "créée le 7 février 1981 sous l'impulsion d'Omar Bongo et portée par son centre émetteur de Moyabi, la station avait longtemps rayonné sur toute l'Afrique avant de décliner."
+                        },
+                        {
+                              "label": "Des murs prêts, un cap à préciser",
+                              "text": "si la réfection du siège de Libreville engagée en 2024 est achevée, ni le budget de relance ni la date de reprise d'antenne n'ont été annoncés."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Au Caire, le retour dans le giron public",
+                              "paragraphs": [
+                                    "Le tournant s'est acté loin de Libreville. Réuni au Caire à partir du 20 décembre, le conseil d'administration d'Africa N°1 a approuvé à l'unanimité, le lundi 21 décembre 2026, le transfert vers l'État gabonais des 52 % de parts jusqu'ici détenus par le Libya Africa Investment Portfolio. L'opération fait grimper la participation publique gabonaise à 87 % du capital de la station.",
+                                    "Pour négocier et entériner ce basculement, Libreville avait dépêché en Égypte une délégation conduite par le président du conseil d'administration Reynald Yvon Radjoumba, accompagné du directeur général Junior Anicet Mangoumba, de la membre du conseil d'administration Rose Guigui Ogouebandja et du syndic judiciaire Maître Gondeth-Marc Bibang.",
+                                    "Cette reprise en main s'inscrit directement dans la stratégie de réappropriation d'actifs jugés stratégiques impulsée par le président gabonais Brice Clotaire Oligui Nguema. En reprenant la majorité écrasante du capital face à son ancien partenaire libyen, l'État lève un verrou d'actionnariat qui pesait sur la gouvernance et retrouve les coudées franches pour redéfinir l'avenir de la station."
+                              ]
+                        },
+                        {
+                              "heading": "De Moyabi au déclin, le poids d'un mythe panafricain",
+                              "paragraphs": [
+                                    "Au-delà d'une opération capitalistique, le dossier touche à une mémoire collective qui dépasse largement les frontières du Gabon. Lancée le 7 février 1981 à Libreville sous l'impulsion du président Omar Bongo, Africa N°1 s'était imposée pendant des décennies comme l'une des grandes voix panafricaines.",
+                                    "Son rayonnement reposait notamment sur la puissance de son centre émetteur de Moyabi, près de Franceville, qui permettait à la station de capter une large audience continentale. Pour plusieurs générations d'auditeurs africains, la radio a incarné un espace commun d'information, de débats et de culture musicale, tout en offrant au Gabon un instrument rare d'influence culturelle à l'échelle du continent.",
+                                    "Mais l'étoile de la station a progressivement pâli. Minée par des difficultés financières et techniques récurrentes, Africa N°1 a perdu en audience comme en influence, laissant un vide symbolique dans un paysage radiophonique africain profondément transformé par les médias privés locaux et les plateformes numériques. C'est précisément cette place singulière que Libreville espère aujourd'hui reconquérir."
+                              ]
+                        },
+                        {
+                              "heading": "Un siège rénové, mais une relance encore à écrire",
+                              "paragraphs": [
+                                    "À Libreville, les premiers signaux matériels de cette volonté de renaissance sont déjà visibles : les travaux de réfection du siège d'Africa N°1, engagés en 2024, sont désormais achevés. L'objectif affiché par les autorités est clair : repositionner la station dans le paysage médiatique africain.",
+                                    "Reste que la reprise du contrôle juridique et la rénovation des locaux ne règlent pas, à elles seules, le défi industriel d'une relance. À ce stade, aucune indication publique n'a été communiquée sur le montant des investissements nécessaires, sur le modèle économique retenu ni sur le calendrier de redémarrage effectif des programmes.",
+                                    "Dans un environnement médiatique désormais dominé par l'écoute mobile, les réseaux sociaux et la concurrence de multiples rédactions locales, redonner vie à Africa N°1 exigera bien plus que la nostalgie de Moyabi. L'enjeu des prochains mois sera d'articuler cet héritage continental avec une proposition éditoriale moderne, crédible auprès des anciens auditeurs comme des jeunes générations, et durablement viable sur le plan financier."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Gabon : Oligui Nguema reprend le contrôle d'Africa N°1 » (23 décembre 2026)",
+                              "url": "https://fr.apanews.net/not-to-be-missed/gabon-oligui-nguema-reprend-le-controle-dafrica-n1/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Transfert unanime des 52 % du Libya Africa Investment Portfolio portant l'État gabonais à 87 %, voté le 21 décembre 2026 au Caire (CA ouvert le 20 décembre).",
+                              "url": null
+                        },
+                        {
+                              "label": "Orthographe exacte de la délégation gabonaise : Reynald Yvon Radjoumba (PCA), Junior Anicet Mangoumba (DG), Rose Guigui Ogouebandja (membre du CA), Maître Gondeth-Marc Bibang (syndic judiciaire).",
+                              "url": null
+                        },
+                        {
+                              "label": "Repères historiques et matériels : lancement le 7 février 1981 à Libreville sous Omar Bongo, centre émetteur de Moyabi (près de Franceville), travaux de réfection du siège à Libreville engagés en 2024 et achevés, stratégie impulsée par Brice Clotaire Oligui Nguema.",
+                              "url": null
+                        },
+                        {
+                              "label": "Aucun budget de relance, montant de rachat ni date de reprise d'antenne extrapolés.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk (C2). Mise en perspective rigoureuse entre reprise capitalistique/rénovation matérielle et défis réels d'une relance médiatique, avec respect strict des faits vérifiés et des noms propres.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Orthographe de la délégation gabonaise, dates (20–21 déc. 2026, 7 fév. 1981) et parts capitalistiques (52 % → 87 %) vérifiées à la lettre ; excellente mise en perspective sur l'absence de budget et de calendrier d'antenne. Micro-retouche de précision sur l'audience historique (« auditeurs africains »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude capitalistique, historique et nominative vérifiée, distance critique juste face à l'absence de budget, de modèle économique et de calendrier de reprise d'antenne."
+                  }
+            },
+            {
+                  "id": "ed04_s2",
+                  "placement": "SPORTS · DÉCRYPTAGE",
+                  "placementShort": "Sports · Décryptage",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Football : pourquoi Al Ahly claque la porte de la Supercoupe",
+                  "chapo": "Samedi 26 décembre 2026, Al Ahly a annoncé officiellement son retrait de la prochaine édition de la Supercoupe d'Égypte, dont il est le tenant du titre. Ce forfait spectaculaire expose au grand jour les zones d'ombre d'une compétition qui n'a encore ni règlement financier, ni pays hôte confirmé, ni date officielle.",
+                  "keyMetric": "4 clubs",
+                  "keyMetricLabel": "Format prévu · Al Ahly forfait le 26 déc.",
+                  "motsCles": [
+                        "Al Ahly",
+                        "Supercoupe d'Égypte",
+                        "football égyptien",
+                        "Zamalek",
+                        "Pyramids",
+                        "Al-Masry"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un retrait acté le 26 décembre",
+                              "text": "Al Ahly, tenant du titre, renonce officiellement après avoir demandé quelques jours plus tôt à examiner le règlement de la compétition."
+                        },
+                        {
+                              "label": "Un flou total de la fédération",
+                              "text": "la Fédération égyptienne de football n'a communiqué ni règlement financier, ni lieu officiel, ni date exacte, malgré des pistes vers le Qatar en janvier."
+                        },
+                        {
+                              "label": "Un format à quatre perturbé",
+                              "text": "le tableau initial prévoyait Al Ahly contre Pyramids d'un côté, et Zamalek contre Al-Masry de Port-Saïd de l'autre."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un forfait annoncé après plusieurs jours d'attente",
+                              "paragraphs": [
+                                    "La décision est tombée samedi 26 décembre 2026 par voie de communiqué officiel : Al Ahly ne disputera pas la prochaine édition de la Supercoupe d'Égypte. Pour le tenant du titre, ce retrait ne sort pas totalement de nulle part. Quelques jours plus tôt, le club avait déjà fait savoir qu'il souhaitait examiner les dispositions du règlement avant d'arrêter sa position définitive.",
+                                    "En passant à l'acte, l'un des poids lourds du football égyptien envoie un signal ferme aux instances nationales. Renoncer volontairement à défendre un trophée dont on détient la couronne reste une démarche rare à ce niveau de compétition. Elle traduit un malaise persistant autour des conditions pratiques dans lesquelles cette édition est préparée."
+                              ]
+                        },
+                        {
+                              "heading": "Un flou organisationnel qui met la fédération sous pression",
+                              "paragraphs": [
+                                    "Au cœur de cette crise se trouvent les zones d'ombre laissées par la Fédération égyptienne de football. À l'heure où Al Ahly publie son communiqué de retrait, ni le règlement financier de l'épreuve, ni le pays organisateur, ni la date exacte du tournoi n'ont encore été officiellement annoncés par l'instance.",
+                                    "Or l'échéance approche très vite. Plusieurs indices pointent vers une organisation au Qatar dès le mois de janvier prochain. Planifier un déplacement à l'étranger dans un délai aussi serré, sans cadre financier ni calendrier formellement arrêtés, place les clubs qualifiés face à une incertitude sportive et logistique difficilement tenable.",
+                                    "Le choix d'Al Ahly met ainsi en lumière une question de gouvernance plus large : celle de la transparence et de la prévisibilité des compétitions nationales lorsqu'elles se délocalisent hors du pays. Sans règles du jeu arrêtées en amont, l'équilibre entre enjeux sportifs, contraintes de calendrier et attentes des clubs devient rapidement fragile."
+                              ]
+                        },
+                        {
+                              "heading": "Un plateau à quatre chamboulé avant janvier",
+                              "paragraphs": [
+                                    "Sur le plan sportif, le forfait du tenant du titre vient directement bousculer l'architecture prévue pour cette édition. La Supercoupe d'Égypte doit se disputer selon un format à quatre équipes, articulé autour de deux demi-finales, d'une finale et d'un match pour la troisième place.",
+                                    "Le tableau initial promettait un plateau relevé réunissant les principaux acteurs de la saison écoulée. Dans la première demi-finale, Al Ahly devait affronter Pyramids, vainqueur de la Coupe d'Égypte 2025–2026. Dans l'autre partie de tableau, le Zamalek, champion d'Égypte 2025–2026, devait croiser Al-Masry de Port-Saïd, lauréat de la Coupe de la Ligue professionnelle 2025–2026.",
+                                    "Ce contraste est saisissant : si les qualifications sportives étaient parfaitement établies, le cadre administratif, lui, est resté dans le flou jusqu'à la fin décembre. Désormais, la balle est dans le camp de la Fédération égyptienne de football.",
+                                    "Elle doit à la fois clarifier d'urgence la date exacte, le pays hôte et le règlement financier, mais aussi statuer sur la suite donnée à un tableau privé de son tenant du titre — et sur l'avenir de la demi-finale qui devait opposer Al Ahly à Pyramids. À l'approche de janvier, c'est toute la crédibilité organisationnelle de cette Supercoupe à quatre qui se joue dans les tout prochains jours, sous le regard attentif des trois autres clubs engagés."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Football : Al Ahly se retire de la prochaine édition de la Supercoupe d'Égypte » (26 décembre 2026, 20:07)",
+                              "url": "https://fr.apanews.net/society/football-al-ahly-se-retire-de-la-prochaine-edition-de-la-supercoupe-degypte/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 (Édition n° 04 de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 26 décembre 2026 (20:07). Vérifications effectuées : date du communiqué (samedi 26 déc. 2026), statut d'Al Ahly (tenant du titre), zones d'ombre de la Fédération égyptienne (règlement financier, pays hôte, date exacte, piste Qatar en janvier), format à 4 clubs et affiches des demi-finales (Al Ahly–Pyramids vainqueur Coupe d'Égypte 2025–2026 ; Zamalek champion d'Égypte 2025–2026–Al-Masry de Port-Saïd vainqueur Coupe de la Ligue professionnelle 2025–2026). Aucun motif financier caché, aucun remplaçant ni aucune sanction non sourcés n'ont été inventés.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Exactitude intégrale des qualifications 2025–2026, du tableau à quatre et des zones d'ombre fédérales ; zéro spéculation sur un remplaçant ou une sanction. Calibre parfait (508 mots corps / 656 total). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude du tableau à quatre et des titres 2025–2026, analyse de gouvernance sportive équilibrée et zéro spéculation sur un remplaçant ou une sanction fédérale."
+                  }
+            },
+            {
+                  "id": "ed04_t2",
+                  "placement": "TECHNOLOGIE · DÉCRYPTAGE",
+                  "placementShort": "Tech · Décryptage",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Burkina–Éthiopie : un accord de transfert tech minier et industriel",
+                  "chapo": "Du 16 au 20 décembre 2026, une mission burkinabè s'est rendue en Éthiopie pour poser les bases d'un transfert technologique Sud-Sud. Entre équipements pour l'artisanat minier, engrais biologiques et formation en commande numérique, l'initiative vise des secteurs vitaux pour l'économie locale. Mais budgets, calendrier et modalités concrètes restent encore à définir.",
+                  "keyMetric": "3 axes",
+                  "keyMetricLabel": "Équipements miniers, bio-engrais & formation CNC",
+                  "motsCles": [
+                        "Burkina Faso",
+                        "Éthiopie",
+                        "transfert de technologie",
+                        "SOPAMIB",
+                        "mines",
+                        "CNC",
+                        "engrais biologiques"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un mémorandum dans les mines",
+                              "text": "la SOPAMIB burkinabè et Bejai Ethio Engineering ont signé un accord visant le transfert d'équipements adaptés à l'artisanat minier."
+                        },
+                        {
+                              "label": "Trois secteurs ciblés",
+                              "text": "la mission conduite par Koudougoudiou Abdourasmane Konaté a aussi exploré les engrais biologiques (Biosoils Systems LLC) et la formation en commande numérique (CNC)."
+                        },
+                        {
+                              "label": "Un cadre encore préliminaire",
+                              "text": "les deux parties évoquent une future feuille de route, sans avoir encore précisé les budgets, les échéances ni les engagements opérationnels."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Mines, intrants bio et machines CNC : une mission à trois étages",
+                              "paragraphs": [
+                                    "L'initiative a pris forme lors d'une mission de travail burkinabè en Éthiopie organisée du 16 au 20 décembre 2026 et conduite par Koudougoudiou Abdourasmane Konaté, ministre conseiller spécial à la Présidence du Faso. Selon une dépêche d'APAnews publiée ce dimanche 27 décembre, ce déplacement s'est structuré autour de trois axes techniques très ciblés.",
+                                    "Le premier volet, le plus formalisé à ce stade, concerne le secteur minier. La Société de participation minière du Burkina Faso (SOPAMIB) a signé un mémorandum d'entente avec Bejai Ethio Engineering, une entreprise spécialisée dans la fabrication d'équipements industriels et de machines de traitement du minerai. L'accord vise un transfert de technologie et la mise à disposition d'équipements adaptés à l'artisanat minier.",
+                                    "Le deuxième axe touche à l'agriculture et aux intrants. La délégation a visité Biosoils Systems LLC, une entreprise dédiée à la production d'engrais biologiques, avec en ligne de mire l'amélioration de la productivité agricole et le renforcement de la sécurité alimentaire.",
+                                    "Enfin, un troisième volet porte sur les compétences industrielles. Les échanges avec l'institution FDRE Technical and Vocational Training ont porté sur la formation de formateurs en commande numérique par ordinateur (CNC) — des machines-outils pilotées par ordinateur qui permettent d'usiner avec une grande précision des pièces mécaniques — afin de soutenir la fabrication mécanique et la maintenance."
+                              ]
+                        },
+                        {
+                              "heading": "Pourquoi le pari du transfert technologique Sud-Sud",
+                              "paragraphs": [
+                                    "Au-delà de la diplomatie économique, la démarche burkinabè illustre une logique pragmatique de coopération technologique entre pays africains. Plutôt que de se limiter à l'importation de solutions clés en main, l'accent mis sur des machines de traitement du minerai pour l'artisanat minier et sur la formation de formateurs en CNC répond à un besoin concret : maîtriser localement la fabrication et la maintenance des outils de production.",
+                                    "Dans l'artisanat minier, disposer d'équipements industriels mieux adaptés constitue un levier direct d'efficacité opérationnelle. De la même façon, investir dans la formation de formateurs en commande numérique permet, en théorie, de diffuser plus largement un savoir-faire mécanique indispensable pour réparer et produire des pièces sur place, plutôt que de dépendre entièrement de prestataires extérieurs.",
+                                    "L'association de ces deux volets industriels à une prospection sur les engrais biologiques confirme par ailleurs une approche centrée sur l'économie réelle : mines, agriculture et ateliers mécaniques."
+                              ]
+                        },
+                        {
+                              "heading": "Et après ? Une feuille de route qui reste à chiffrer",
+                              "paragraphs": [
+                                    "Reste que ce déplacement relève encore, pour l'essentiel, d'une phase d'amorçage. Si un mémorandum d'entente a bien été signé entre la SOPAMIB et Bejai Ethio Engineering, les volets consacrés aux engrais biologiques (Biosoils Systems LLC) et à la formation CNC (FDRE Technical and Vocational Training) en sont au stade des visites et des discussions exploratoires.",
+                                    "Surtout, aucune donnée chiffrée n'a été rendue publique à l'issue de la mission. Les parties évoquent la préparation d'une future feuille de route, mais les modalités pratiques, les budgets mobilisés, le calendrier de déploiement et les engagements opérationnels précis restent à formaliser.",
+                                    "En 2027, la portée réelle de ce rapprochement entre Ouagadougou et Addis-Abeba se mesurera donc à sa traduction sur le terrain : premières livraisons d'équipements miniers, démarrage effectif de cycles de formation CNC et passage du mémorandum d'entente à des contrats industriels exécutables."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Burkina-Éthiopie : un accord pour le transfert de technologie minière » (27 décembre 2026)",
+                              "url": "https://fr.apanews.net/diplomacy/burkina-ethiopie-un-accord-pour-le-transfert-de-technologie-miniere/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk conformément au brief T2 et au dossier de veille vérifié. Exactitude contrôlée des dates (16–20 décembre 2026), noms propres et entités (Koudougoudiou Abdourasmane Konaté, SOPAMIB, Bejai Ethio Engineering, Biosoils Systems LLC, FDRE Technical and Vocational Training). Vulgarisation immédiate de la commande numérique par ordinateur (CNC). Ton analytique distancié : distinction entre mémorandum signé (mines) et visites exploratoires (engrais bio, CNC), rappel explicite que modalités, budgets et échéances restent à préciser. Zéro fait inventé.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Exactitude parfaite des noms, dates et entités, vulgarisation claire de la CNC et distance critique irréprochable sur l'absence de budgets et de calendrier. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude des entités et des dates, vulgarisation claire de la CNC et distance critique tenue sur le caractère préliminaire d'une feuille de route encore non chiffrée."
+                  }
+            },
+            {
+                  "id": "ed04_p3",
+                  "placement": "POLITIQUE · BRÈVE ENRICHIE",
+                  "placementShort": "Politique · Flash",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Côte d'Ivoire : 750 militaires déployés en Haïti dès le 29 décembre",
+                  "chapo": "La Côte d'Ivoire s'apprête à engager 750 militaires en Haïti à compter du 29 décembre 2026, dans le cadre de la Force de répression des gangs. Premier déploiement de l'armée ivoirienne hors du continent africain, cette mission en appui à la Police nationale haïtienne marque une étape inédite après neuf mois de préparation.",
+                  "keyMetric": "750 soldats",
+                  "keyMetricLabel": "Départ dès le 29 déc. · 1re mission hors Afrique",
+                  "motsCles": [
+                        "Côte d'Ivoire",
+                        "Haïti",
+                        "Forces armées ivoiriennes",
+                        "Lassina Doumbia",
+                        "Force de répression des gangs",
+                        "sécurité"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Départ imminent",
+                              "text": "750 militaires ivoiriens seront déployés en Haïti à partir du 29 décembre 2026."
+                        },
+                        {
+                              "label": "Première historique",
+                              "text": "il s'agit du premier déploiement des Forces armées ivoiriennes hors d'Afrique, au terme de neuf mois de préparation opérationnelle."
+                        },
+                        {
+                              "label": "Consignes strictes",
+                              "text": "le général Lassina Doumbia a exhorté les soldats à respecter le droit international et à protéger les civils."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un premier déploiement hors d'Afrique dès le 29 décembre",
+                              "paragraphs": [
+                                    "C'est une séquence sans précédent pour la défense ivoirienne. Selon les informations publiées ce dimanche 27 décembre 2026 par Africa24 TV, la Côte d'Ivoire va déployer un contingent de 750 militaires en Haïti, avec un départ prévu à partir du mardi 29 décembre 2026.",
+                                    "Les soldats ivoiriens interviendront au sein de la Force de répression des gangs, avec pour mission d'appuyer la Police nationale haïtienne sur le terrain. Cet engagement marque le tout premier déploiement des Forces armées ivoiriennes en dehors du continent africain, franchissant une étape inédite dans leur posture extérieure.",
+                                    "Cette projection lointaine a été préparée en amont. Avant ce départ annoncé vers Haïti, le contingent mobilisé a suivi neuf mois de préparation opérationnelle, afin d'ajuster ses procédures et son organisation aux exigences d'un théâtre d'intervention éloigné et sécuritairement sensible."
+                              ]
+                        },
+                        {
+                              "heading": "Droit international et protection des civils comme cap",
+                              "paragraphs": [
+                                    "À l'approche du départ des troupes, le haut commandement militaire a tenu à rappeler les règles de conduite qui encadreront la mission. Le chef d'état-major général des armées, le général Lassina Doumbia, a exhorté les militaires à respecter strictement le droit international et à assurer la protection des populations civiles.",
+                                    "Dans un environnement urbain complexe où le soutien aux forces de sécurité locales expose directement les unités engagées au contact des habitants, ces consignes rappellent le double impératif opérationnel et juridique assigné au contingent dès son entrée en mission.",
+                                    "En mobilisant 750 militaires à la veille de l'année 2027, la Côte d'Ivoire inaugure un nouveau chapitre de son engagement sécuritaire international. Après neuf mois de préparation dédiée, la mise en œuvre de ce premier déploiement hors d'Afrique en appui à la Police nationale haïtienne sera suivie de près dès le 29 décembre."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "Africa24 TV, « Côte d'Ivoire : 750 militaires mobilisés pour une mission de sécurité en Haïti » (27 décembre 2026, 06:52)",
+                              "url": "https://africa24tv.com/cote-divoire-750-militaires-mobilises-pour-une-mission-de-securite-en-haiti/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk. Points de vigilance signalés au Rédacteur en chef et au Directeur de publication : 1. Zéro extrapolation : aucune donnée sur le financement, la durée exacte de la mission, le mandat onusien précis ou d'autres contingents internationaux absents de la dépêche Africa24 TV du 27 décembre 2026 n'a été ajoutée. 2. Précision factuelle : effectif (750 militaires), date de départ (29 décembre 2026), durée de préparation (neuf mois), cadre (« Force de répression des gangs » en appui à la Police nationale haïtienne) et consignes du général Lassina Doumbia strictement conformes à la veille.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Brève enrichie fraîche, concise, calibrée au cordeau (292 mots corps / 417 total) et strictement fidèle à la dépêche du 27 décembre matin (mardi 29 décembre vérifié, zéro extrapolation). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : fraîcheur matinale, exactitude des faits vérifiés (750 militaires, mardi 29 décembre, neuf mois de préparation, consignes du général Lassina Doumbia) et zéro extrapolation sur le financement ou la durée de la mission."
+                  }
+            },
+            {
+                  "id": "ed04_c3",
+                  "placement": "CULTURE · BRÈVE ENRICHIE",
+                  "placementShort": "Culture · Flash",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Bamako : la jeunesse soninké lie culture, diaspora et migration",
+                  "chapo": "Ouvert samedi 26 décembre à Bamako pour deux jours, le premier Congrès international de la jeunesse soninké réunit jeunes du Mali et de la diaspora autour d'un double cap : valoriser l'héritage linguistique du Wagadou et transformer la solidarité diasporique en levier économique face aux défis migratoires.",
+                  "keyMetric": "> 1 000",
+                  "keyMetricLabel": "Participants visés à Bamako · Langue UNESCO",
+                  "motsCles": [
+                        "Soninké",
+                        "Bamako",
+                        "Mali",
+                        "Wagadou",
+                        "UNESCO",
+                        "diaspora",
+                        "langue africaine"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un rendez-vous inédit",
+                              "text": "organisé les 26 et 27 décembre par l'Union des jeunes Soninké du Mali (créée en février 2025), le congrès vise plus de 1 000 participants."
+                        },
+                        {
+                              "label": "Une reconnaissance UNESCO",
+                              "text": "le soninké est la deuxième langue africaine, après le kiswahili, à disposer d'une Journée internationale (le 25 septembre, proclamée en novembre 2023)."
+                        },
+                        {
+                              "label": "Cap sur l'économie productive",
+                              "text": "le ministre malien Abdoulaye Diop appelle la diaspora à orienter ses investissements vers des activités créatrices d'opportunités."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un premier congrès sous le signe du Wagadou et de l'UNESCO",
+                              "paragraphs": [
+                                    "À Bamako, la jeunesse soninké entend conjuguer mémoire culturelle et avenir économique. Ouvert samedi 26 décembre 2026 pour deux jours et organisé par l'Union des jeunes Soninké du Mali — une association fondée en février 2025 —, ce premier Congrès international affiche un objectif de plus de 1 000 participants issus du Mali et de la diaspora.",
+                                    "L'événement puise dans l'héritage historique de l'ancien empire du Ghana, le Wagadou, qui relie aujourd'hui des communautés réparties dans cinq pays d'Afrique de l'Ouest : le Mali, la Mauritanie, le Sénégal, la Gambie et la Guinée-Bissau. Cette mobilisation culturelle s'appuie aussi sur un jalon diplomatique récent : en novembre 2023, l'UNESCO a proclamé le 25 septembre Journée internationale de la langue soninké, faisant d'elle la deuxième langue africaine, après le kiswahili, à recevoir cette reconnaissance internationale."
+                              ]
+                        },
+                        {
+                              "heading": "Diaspora et migration : passer de la solidarité à l'investissement",
+                              "paragraphs": [
+                                    "Au-delà de la transmission linguistique et patrimoniale, les échanges de Bamako placent la question migratoire au cœur des débats. La communauté soninké s'appuie de longue date sur des réseaux associatifs particulièrement actifs en France, qui financent déjà de nombreux projets locaux dans la vallée du fleuve Sénégal et maintiennent un lien constant entre villages d'origine et diasporas européennes.",
+                                    "S'adressant aux participants, le ministre malien des Affaires étrangères Abdoulaye Diop a plaidé pour mieux structurer cette diaspora et orienter ses investissements vers des activités productives. L'ambition affichée à l'issue de ces deux journées est claire : répondre aux défis migratoires non par le seul constat, mais par la création de perspectives économiques durables sur place, en faisant de la cohésion culturelle un véritable levier de développement pour les jeunes générations."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Mali : la jeunesse soninké se mobilise autour de la culture et de la migration » (27 décembre 2026, 07:57)",
+                              "url": "https://fr.apanews.net/community/mali-la-jeunesse-soninke-se-mobilise-autour-de-la-culture-et-de-la-migration/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "1er Congrès international de la jeunesse soninké ouvert le 26 décembre 2026 à Bamako (2 jours), organisé par l'Union des jeunes Soninké du Mali (créée en février 2025), objectif de plus de 1 000 participants (aucun bilan définitif inventé).",
+                              "url": null
+                        },
+                        {
+                              "label": "Cinq pays ouest-africains exacts (Mali, Mauritanie, Sénégal, Gambie, Guinée-Bissau), héritage du Wagadou, réseaux associatifs en France finançant des projets dans la vallée du fleuve Sénégal.",
+                              "url": null
+                        },
+                        {
+                              "label": "Reconnaissance UNESCO : 25 septembre proclamé en novembre 2023 Journée internationale de la langue soninké, 2e langue africaine après le kiswahili ; appel du ministre Abdoulaye Diop.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie (Option C3-A retenue) rédigée le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk. Respect strict des faits de la dépêche APAnews du 27 décembre matin et calibrage flash.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Brève fraîche et exacte sur les 5 pays ouest-africains, le Wagadou, l'UNESCO et l'appel d'Abdoulaye Diop, sans extrapolation sur la fréquentation finale. Micro-retouche typographique (italique sur Journée internationale de la langue soninké et suppression de « à travers le monde »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Arbitrage de sélection C3-A confirmé (fraîcheur matinale et équilibre géographique évitant un doublon Égypte) ; exactitude factuelle vérifiée sur les cinq pays, l'UNESCO et les objectifs non extrapolés."
+                  }
+            },
+            {
+                  "id": "ed04_s3",
+                  "placement": "SPORTS · BRÈVE ENRICHIE",
+                  "placementShort": "Sports · Flash",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Clarence Munyai : le sprinteur sud-africain décède à 28 ans",
+                  "chapo": "Le sprinteur sud-africain Clarence Munyai est décédé jeudi 24 décembre 2026 à 28 ans, sans que les causes de sa mort ne soient précisées. Recordman national du 200 m depuis 2018, il laisse une marque forte dans le sprint africain.",
+                  "keyMetric": "19 s 69",
+                  "keyMetricLabel": "Record national du 200 m (Pretoria, 2018)",
+                  "motsCles": [
+                        "Clarence Munyai",
+                        "athlétisme",
+                        "Afrique du Sud",
+                        "200 m",
+                        "sprint"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Disparition à 28 ans",
+                              "text": "décédé le 24 décembre 2026, il a reçu l'hommage de sa fédération le 25 décembre ; les causes du décès ne sont pas communiquées."
+                        },
+                        {
+                              "label": "Recordman du 200 m",
+                              "text": "ses 19 s 69 courus à Pretoria en mars 2018 (à 20 ans) restent le record national sud-africain."
+                        },
+                        {
+                              "label": "Pilier du relais 4×100 m",
+                              "text": "recordman d'Afrique (37 s 65 à Doha 2019), il avait disputé les JO de Rio 2016 et Tokyo 2021."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une disparition qui endeuille le sprint sud-africain",
+                              "paragraphs": [
+                                    "L'athlétisme sud-africain est en deuil. Vendredi 25 décembre 2026, la Fédération sud-africaine d'athlétisme a annoncé le décès de Clarence Munyai, survenu la veille, jeudi 24 décembre, à l'âge de 28 ans, en rendant hommage à l'athlète. Les causes de sa disparition n'ont pas été précisées par l'instance nationale.",
+                                    "Révélé très tôt sur la scène internationale, Munyai s'était imposé dès ses années juniors comme l'un des grands espoirs de sa génération. Retenu pour les Jeux olympiques de Rio en 2016, il avait confirmé dès 2017 en remportant le titre continental des moins de 20 ans et en établissant le record du monde junior du 300 mètres. Cinq ans après ses débuts olympiques, il avait retrouvé les pistes des Jeux à Tokyo en 2021."
+                              ]
+                        },
+                        {
+                              "heading": "Record national du 200 m et empreinte sur le relais africain",
+                              "paragraphs": [
+                                    "C'est toutefois en mars 2018, à Pretoria, que Clarence Munyai avait inscrit son nom en lettres d'or dans l'histoire de son pays. À seulement 20 ans, il avait avalé le 200 mètres en 19 s 69, signant un record national sud-africain toujours inégalé aujourd'hui. En 2022, il avait également décroché la médaille de bronze aux Championnats d'Afrique disputés à Maurice.",
+                                    "Spécialiste précieux en collectif, il faisait partie du relais 4×100 mètres sud-africain auteur du record d'Afrique en 37 s 65 aux Championnats du monde de Doha en 2019. Le titre remporté aux Relais mondiaux de 2021 avait ensuite été retiré à l'équipe uniquement à la suite du contrôle antidopage positif de son coéquipier Thando Dlodlo.",
+                                    "Sur le plan de sa trajectoire récente, Clarence Munyai avait pris part en mai 2026 à la première édition des Enhanced Games, compétition autorisant l'usage de substances améliorant les performances sous supervision médicale — un fait de parcours sans lien établi avec les circonstances, non communiquées, de son décès."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Athlétisme : le Sud-Africain Clarence Munyai décède à 28 ans » (26 décembre 2026, 08:36)",
+                              "url": "https://fr.apanews.net/sport/athletisme-le-sud-africain-clarence-munyai-decede-a-28-ans/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 (Édition n° 04 de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 26 décembre 2026 (08:36). Vigilances déontologiques respectées à la lettre : (1) il est explicitement indiqué que les causes du décès n'ont pas été précisées ; (2) sa participation aux Enhanced Games en mai 2026 est mentionnée de manière strictement factuelle dans sa trajectoire sportive, sans aucun lien causal ni spéculation médicale avec son décès ; (3) il est clairement précisé que le retrait du titre aux Relais mondiaux 2021 résultait du contrôle positif de son coéquipier Thando Dlodlo.",
+                        "redacteur": "Relecture et fact-checking déontologique renforcé effectués le 27 décembre 2026. Respect irréprochable de la règle de non-spéculation sur les causes du décès, séparation totale entre la mention factuelle des Enhanced Games (mai 2026) et le décès, et précision juridique impeccable sur Thando Dlodlo. Micro-retouche déontologique : suppression de l'adjectif « brutale » dans l'intertitre 1 afin de ne présumer aucune circonstance non communiquée. Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle déontologique et juridique renforcé validé : absence totale de spéculation médicale, attribution stricte du retrait de 2021 au seul contrôle positif de Thando Dlodlo et ultime sécurisation ajoutée sur la phrase finale (Enhanced Games en italique + clausule explicite « un fait de parcours sans lien établi avec les circonstances, non communiquées, de son décès ») afin d'écarter tout effet d'insinuation en chute d'article."
+                  }
+            },
+            {
+                  "id": "ed04_t3",
+                  "placement": "TECHNOLOGIE · BRÈVE ENRICHIE",
+                  "placementShort": "Tech · Flash",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Libye : une cyberattaque perturbe les sites publics via la LTT",
+                  "chapo": "En Libye, plusieurs sites gouvernementaux ont été partiellement perturbés après une cyberattaque le 19 décembre 2026 contre les serveurs de la LTT. Si un plan de riposte a été activé dès le lendemain, le bilan exact et les auteurs restent inconnus.",
+                  "keyMetric": "3 agences",
+                  "keyMetricLabel": "Riposte conjointe LTT · NISSA · LY-CERT",
+                  "motsCles": [
+                        "Libye",
+                        "cybersécurité",
+                        "cyberattaque",
+                        "LTT",
+                        "NISSA",
+                        "LY-CERT"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Cible clé",
+                              "text": "les serveurs d'hébergement de la LTT, principal fournisseur d'accès internet du pays, ont été visés le 19 décembre."
+                        },
+                        {
+                              "label": "Riposte conjointe",
+                              "text": "la NISSA, le LY-CERT et la LTT ont annoncé le 20 décembre un plan de réponse aux incidents."
+                        },
+                        {
+                              "label": "Zones d'ombre",
+                              "text": "le nombre exact de sites affectés et l'identité des auteurs ne sont pas communiqués."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une attaque ciblée sur l'hébergeur public de référence",
+                              "paragraphs": [
+                                    "Une cyberattaque a visé samedi 19 décembre 2026 les serveurs d'hébergement de la Société libyenne de télécommunications et de technologie (LTT), principal fournisseur d'accès internet de Libye. Selon une dépêche d'APAnews publiée le 20 décembre, l'incident a partiellement perturbé l'accès à plusieurs sites gouvernementaux hébergés sur cette infrastructure.",
+                                    "En prenant pour cible l'infrastructure d'hébergement d'un acteur central des télécommunications nationales, l'incident met en lumière la fragilité des services numériques publics lorsqu'ils dépendent d'un même point d'appui technique. Les perturbations partielles ont touché l'accès aux portails institutionnels concernés, sans que les autorités détaillent la durée exacte des indisponibilités rencontrées par les usagers ni les services précis affectés."
+                              ]
+                        },
+                        {
+                              "heading": "Riposte technique en cours, zones d'ombre persistantes",
+                              "paragraphs": [
+                                    "Dimanche 20 décembre, trois entités ont annoncé conjointement une réponse coordonnée : l'Autorité nationale pour la sécurité et la sûreté de l'information (NISSA), la LTT et le LY-CERT — une équipe nationale de réponse aux incidents informatiques, autrement dit une cellule spécialisée chargée de détecter, contenir et analyser ce type d'attaque.",
+                                    "Un plan de réponse aux incidents a été déclenché immédiatement avec trois objectifs affichés : contenir l'offensive pour éviter toute extension sur les serveurs, analyser sa source ainsi que sa nature technique, et rétablir la totalité du service sur les plateformes publiques touchées.",
+                                    "Des zones d'ombre majeures subsistent toutefois à ce stade. Le nombre exact de sites gouvernementaux perturbés n'a pas été précisé par les trois institutions, et l'identité comme l'origine des auteurs de la cyberattaque demeurent inconnues. En l'absence d'éléments publics supplémentaires sur les conclusions de l'enquête technique en cours, l'enjeu immédiat reste la stabilisation complète des serveurs d'hébergement de la LTT et la remise en ligne durable des portails institutionnels libyens."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Libye : une cyberattaque perturbe les sites gouvernementaux » (20 décembre 2026)",
+                              "url": "https://fr.apanews.net/security/libye-une-cyberattaque-perturbe-les-sites-gouvernementaux/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 pour l'Édition n° 04 de ÇabukÇabuk conformément au brief T3 et au dossier de veille vérifié. Dates exactes vérifiées (attaque le 19 déc., annonce conjointe le 20 déc.), institutions vérifiées (LTT, NISSA, LY-CERT), rôle du CERT vulgarisé sobrement. Rappel explicite des zones d'ombre (nombre de sites touchés et identité des auteurs inconnus), zéro spéculation.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026. Brève cyber précise, sobre et bien vulgarisée (rôle du CERT), avec un strict respect des zones d'ombre et zéro spéculation sur les auteurs. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : neutralité absolue et refus exemplaire de toute attribution spéculative sur les auteurs ou l'ampleur exacte de la cyberattaque contre la LTT."
+                  }
+            }
+      ]
+},
       ed03: {
       "id": "ed03",
       "number": "Édition n° 03",
@@ -1364,8 +2418,8 @@
       }
     };
 
-    // Editorial 16:9 photos for all 12 articles (Ed. 03, Ed. 02 & Ed. 01)
-    const ARTICLE_PHOTOS = {"tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
+    // Editorial 16:9 photos for all 24 articles (Ed. 04, Ed. 03, Ed. 02 & Ed. 01)
+    const ARTICLE_PHOTOS = {"ed04_p1": {"src": "./images/ed04-p1-afrique2026.jpg", "alt": "Citoyens votant dans une enceinte institutionnelle africaine baignée de lumière dorée", "caption": "De Banjul à Rabat et Dakar, quinze pays africains ont illustré en 2026 une profonde recomposition institutionnelle et électorale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c1": {"src": "./images/ed04-c1-weloveya.jpg", "alt": "Scène en plein air du festival afro-urbain WeLovEya au crépuscule à Cotonou devant une foule équipée de bracelets lumineux", "caption": "À Cotonou, la 5e édition de WeLovEya conjugue têtes d'affiche internationales, bracelet RFID cashless et financement des EYA Centers.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s1": {"src": "./images/ed04-s1-zemmama.jpg", "alt": "Alpiniste marocaine en équipement polaire sur une crête enneigée d'Antarctique brandissant une théière berrad", "caption": "Du Kilimandjaro (août 2023) au mont Vinson (14 déc. 2026), Hind Zemmama a conclu son défi des « Sept Sommets » avec le berrad marocain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t1": {"src": "./images/ed04-t1-innovation.jpg", "alt": "Jeunes ingénieurs et chercheuses africains travaillant sur l'optique, la robotique et la télémétrie satellitaire en laboratoire", "caption": "IA open source en darija au Maroc, UniPod et spatial au Sénégal, académie d'ingénieurs au Burkina : la carte 2026 de l'innovation africaine.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p2": {"src": "./images/ed04-p2-zambie.jpg", "alt": "Bâtiment de l'Assemblée nationale de Zambie à Lusaka au lever du jour", "caption": "À Lusaka, la motion parlementaire sur la limitation des mandats ravive un vif débat institutionnel à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c2": {"src": "./images/ed04-c2-african1.jpg", "alt": "Studio de radiodiffusion africain moderne avec console de mixage et animateur préparant son conducteur", "caption": "Après le transfert des 52 % libyens voté au Caire le 21 décembre, Libreville retrouve le contrôle majoritaire de la radio historique lancée en 1981.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s2": {"src": "./images/ed04-s2-alahly.jpg", "alt": "Grand stade de football au Caire éclairé de nuit sous les projecteurs avant un match de coupe", "caption": "Le retrait d'Al Ahly expose les zones d'ombre d'une Supercoupe d'Égypte encore sans date, ni pays hôte confirmé, ni règlement financier.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t2": {"src": "./images/ed04-t2-burkina-ethiopie.jpg", "alt": "Ingénieurs mécaniques africains examinant une machine-outil à commande numérique CNC en atelier industriel", "caption": "Entre la SOPAMIB et Bejai Ethio Engineering, Ouagadougou et Addis-Abeba posent les bases d'un transfert technologique Sud-Sud.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p3": {"src": "./images/ed04-p3-haiti.jpg", "alt": "Militaires ouest-africains en formation disciplinée sur le tarmac d'une base aérienne à l'aube devant un avion de transport", "caption": "Après neuf mois de préparation opérationnelle, les Forces armées ivoiriennes engagent leur premier déploiement hors du continent africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c3": {"src": "./images/ed04-c3-soninke.jpg", "alt": "Jeunes délégués maliens et ouest-africains échangeant lors d'un congrès culturel à Bamako", "caption": "Réunie à Bamako les 26 et 27 décembre, la jeunesse soninké articule patrimoine du Wagadou et investissement productif de la diaspora.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s3": {"src": "./images/ed04-s3-munyai.jpg", "alt": "Starting-blocks vides dans le virage d'une piste d'athlétisme à Pretoria au soleil couchant", "caption": "Disparu le 24 décembre à 28 ans, Clarence Munyai laisse un record national du 200 m toujours inégalé depuis 2018.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t3": {"src": "./images/ed04-t3-libye-cyber.jpg", "alt": "Centre d'opérations de cybersécurité télécoms avec écrans de surveillance réseau et baies serveurs", "caption": "La cyberattaque du 19 décembre contre les serveurs de la LTT a perturbé l'accès à plusieurs sites gouvernementaux libyens.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
 
     function renderEditorialArt(articleId, mode = "card") {
       const photo = ARTICLE_PHOTOS[articleId];
@@ -1398,6 +2452,138 @@
     }
 
     const DATA_SPOTLIGHTS = {
+      // Edition 04 spotlights
+      ed04_zemmama: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 490 250" class="w-full min-w-[320px] h-auto" role="img" aria-label="Altitudes des Sept Sommets gravis par Hind Zemmama">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">HIND ZEMMAMA · LES « SEPT SOMMETS » (2023–2026 · ALTITUDE EN M)</text>
+
+              <text x="0" y="48" fill="var(--foreground)" font-size="12" font-weight="700">Everest (mai 25)</text>
+              <rect x="148" y="34" width="265" height="18" rx="4" fill="var(--primary)" />
+              <text x="421" y="48" fill="var(--foreground)" font-size="12" font-weight="700">8 849 m</text>
+
+              <text x="0" y="78" fill="var(--muted-foreground)" font-size="12">Aconcagua (fév. 24)</text>
+              <rect x="148" y="64" width="208" height="18" rx="4" fill="var(--chart-2)" opacity="0.85" />
+              <text x="364" y="78" fill="var(--foreground)" font-size="12" font-weight="600">6 961 m</text>
+
+              <text x="0" y="108" fill="var(--muted-foreground)" font-size="12">Denali (juin 26)</text>
+              <rect x="148" y="94" width="185" height="18" rx="4" fill="var(--chart-2)" opacity="0.75" />
+              <text x="341" y="108" fill="var(--foreground)" font-size="12" font-weight="600">6 190 m</text>
+
+              <text x="0" y="138" fill="var(--muted-foreground)" font-size="12">Kilimandjaro (août 23)</text>
+              <rect x="148" y="124" width="176" height="18" rx="4" fill="var(--chart-3)" opacity="0.8" />
+              <text x="332" y="138" fill="var(--foreground)" font-size="12" font-weight="600">5 895 m</text>
+
+              <text x="0" y="168" fill="var(--muted-foreground)" font-size="12">Elbrouz (août 24)</text>
+              <rect x="148" y="154" width="169" height="18" rx="4" fill="var(--chart-3)" opacity="0.7" />
+              <text x="325" y="168" fill="var(--foreground)" font-size="12" font-weight="600">5 642 m</text>
+
+              <text x="0" y="198" fill="var(--foreground)" font-size="12" font-weight="700">Vinson (14 déc. 26)</text>
+              <rect x="148" y="184" width="146" height="18" rx="4" fill="var(--primary)" opacity="0.85" />
+              <text x="302" y="198" fill="var(--foreground)" font-size="12" font-weight="700">4 892 m</text>
+
+              <text x="0" y="228" fill="var(--muted-foreground)" font-size="12">Carstensz (oct. 25)</text>
+              <rect x="148" y="214" width="146" height="18" rx="4" fill="var(--border)" />
+              <text x="302" y="228" fill="var(--foreground)" font-size="12" font-weight="600">4 884 m</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Défi achevé</div>
+              <div class="font-editorial text-2xl font-bold mt-1">14 déc. 2026</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Massif Vinson (Antarctique)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Durée totale</div>
+              <div class="font-editorial text-2xl font-bold mt-1">3+ ans</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Août 2023 → déc. 2026</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Distinction royale</div>
+              <div class="font-editorial text-lg font-bold mt-1">30 juil. 2026</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Wissam Al-Moukafaa (Officier)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Symboles emportés</div>
+              <div class="font-editorial text-lg font-bold mt-1">Berrad &amp; tenues</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Amazighes &amp; sahraouies</div>
+            </div>
+          </div>
+        </div>
+      `,
+      ed04_politique: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MAROC · LÉGISLATIVES 2026</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">207 / 395</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Majorité PAM–Istiqlal–USFP–PPS ; <strong>Fatima Ezzahra El Mansouri</strong>, 1re femme cheffe du gouvernement.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">CABO VERDE · DOUBLE SCRUTIN</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">63,96 %</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>José Maria Neves</strong> réélu (vs 31,40 % pour Joana Gomes Rosa Amado) ; PAICV 37 sièges / 72.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">GAMBIE · 5 DÉCEMBRE 2026</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">309 774 voix</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Adama Barrow</strong> devance Ousainou Darboe (272 222) de 37 552 voix ; félicitations de ses rivaux.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">HAÏTI · CÔTE D'IVOIRE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">750 soldats</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Départ dès le <strong>29 décembre</strong> : 1er déploiement hors d'Afrique après 9 mois de préparation.</p>
+          </div>
+        </div>
+      `,
+      ed04_weloveya: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">COTONOU · 26–27 DÉC. 2026</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">5e édition</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Place de l'Amazone : Rick Ross, Offset, Angélique Kidjo, Olamide, Theodora, Tiakola, Tayc, Blaaz.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">ÉCART TARIFAIRE (2 JOURS)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">10k → 4,5M</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">En FCFA : Standard 10 000, Premium 50 000, VIP 150 000, Salon Élite 4 500 000 (10 pers.).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MODÈLE SOCIAL &amp; TECH</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">RFID · EYA</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Accès 100 % bracelet cashless ; recettes dédiées aux <strong>EYA Centers</strong> et billets solidaires <strong>EYA Care</strong>.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MÉDIAS · AFRICA N°1</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">87 % Gabon</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Transfert des 52 % libyens voté au Caire (21 déc.) pour relancer la radio née en 1981.</p>
+          </div>
+        </div>
+      `,
+      ed04_innovation: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MAROC · IA &amp; EAU</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">2 outils IA</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Modèles open source <strong>Mistral AI</strong> en darija (29 sept.) + projets jumeaux numériques de barrages avec la Chine.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">BURKINA FASO · PABRÉ</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">&gt; 37,3 Md</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">FCFA annoncés pour la 1re phase de l'<strong>Académie technologique du Faso (ATF)</strong> + accord SOPAMIB–Éthiopie.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">SÉNÉGAL · UNIPOD &amp; ASES</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">60 experts</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Maram Kaïré</strong> au comité <em>Deep Space Exploration</em>, UniPod Diamniadio et nucléaire civil AIEA à l'UCAD.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">LIBYE · CYBERSÉCURITÉ</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">19 déc. 2026</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Cyberattaque contre les serveurs de la <strong>LTT</strong> ; riposte conjointe NISSA / LY-CERT, auteurs inconnus.</p>
+          </div>
+        </div>
+      `,
       // Edition 03 spotlights
       foncier: () => `
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
@@ -1734,11 +2920,11 @@
     const EDITION_ORDER = Object.keys(EDITIONS);
 
     let state = {
-      activeEditionId: "ed03",
-      activeArticleEditionId: "ed03",
+      activeEditionId: "ed04",
+      activeArticleEditionId: "ed04",
       activeSection: "all",
       activeArticleId: null,
-      activeChart: "foncier",
+      activeChart: "ed04_zemmama",
       searchQuery: "",
       readerFontScale: 1.0
     };
@@ -1968,7 +3154,7 @@
                         <span class="px-2 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)] font-semibold">${a.editionNumber}</span>
                         <span class="text-[var(--muted-foreground)]">${a.date}</span>
                         <span class="text-[var(--muted-foreground)]">·</span>
-                        <span class="text-[var(--primary)] font-semibold">${a.placementShort}</span>
+                        <span class="text-[var(--primary)] font-semibold">${a.format} · ${a.placementShort}</span>
                         <span class="text-[var(--muted-foreground)]">·</span>
                         <span class="text-[var(--muted-foreground)]">${a.readingTime}</span>
                         <span class="text-[var(--muted-foreground)]">·</span>
@@ -2567,7 +3753,7 @@
     });
 
 
-    const PODCASTS = {"ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
+    const PODCASTS = {"ed04": {"title": "Le Flash Audio — Édition n° 04 (27 déc. · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-04-2026-12-27.mp3", "duration": 87.86, "src": "./podcasts/cabukcabuk-edition-04-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 9.39}, {"id": "actu2", "label": "2. Culture (3)", "time": 29.05}, {"id": "actu3", "label": "3. Sports (3)", "time": 46.21}, {"id": "actu4", "label": "4. Tech (3)", "time": 63.29}]}, "ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
 
     const podAudio = document.getElementById("pod-audio");
     const podPlayBtn = document.getElementById("pod-play-btn");
