@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ÇabukÇabuk — Édition n° 04 · Dimanche 27 décembre 2026</title>
-  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 04 illustrée du dimanche 27 décembre 2026 (12 articles), archives Éditions n° 03, n° 02 et n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
+  <title>ÇabukÇabuk — Édition n° 05 · Dimanche 27 décembre 2026 (Soir)</title>
+  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 05 du soir (dimanche 27 décembre 2026, 12 articles, spécial Sports Europe & Afrique), archives Éditions n° 04 à n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -124,12 +124,20 @@
         <div class="flex items-center gap-2 min-w-0">
           <div class="inline-flex items-center rounded-md border border-[var(--border)] bg-[var(--card)] p-0.5" role="group" aria-label="Choisir l'édition">
             <button
+              id="btn-ed-05"
+              type="button"
+              data-edition="ed05"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 05 · 27 déc. soir
+            </button>
+            <button
               id="btn-ed-04"
               type="button"
               data-edition="ed04"
               class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
             >
-              Éd. n° 04 · 27 déc.
+              Éd. n° 04 · 27 déc. mat.
             </button>
             <button
               id="btn-ed-03"
@@ -156,7 +164,7 @@
               Éd. n° 01 · 24 déc.
             </button>
           </div>
-          <span id="header-date-label" class="hidden sm:inline truncate">Dimanche 27 décembre 2026 (Matinée)</span>
+          <span id="header-date-label" class="hidden sm:inline truncate">Dimanche 27 décembre 2026 (Soir)</span>
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
@@ -187,7 +195,7 @@
               Çabuk<span class="text-[var(--primary)]">Çabuk</span>
             </span>
             <span id="masthead-badge" class="text-xs font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-              Éd. 04 · PAD
+              Éd. 05 · PAD
             </span>
           </div>
           <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
@@ -242,7 +250,7 @@
       <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--card-border)] text-xs">
         <div class="flex items-center gap-2 min-w-0">
           <span id="thread-edition-pill" class="font-mono uppercase tracking-wider font-semibold px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">
-            Édition n° 04
+            Édition n° 05
           </span>
           <span id="thread-theme-text" class="text-[var(--muted-foreground)] truncate"></span>
         </div>
@@ -489,6 +497,1077 @@
 
   <script>
     const EDITIONS = {
+      ed05: {
+      "id": "ed05",
+      "number": "Édition n° 05",
+      "badge": "Éd. 05 · PAD",
+      "dateLong": "Dimanche 27 décembre 2026 (Soir)",
+      "dateShort": "27/12 soir",
+      "filConducteur": "Drame à Yaoundé, soirées d'Europe et alertes continentales : l'Afrique à l'épreuve de la confiance",
+      "edito": {
+            "titre": "Dignité devant le drame, précision devant le bruit",
+            "excerpt": "Une Info sur la bousculade meurtrière de Yaoundé, Co-Une Magazine sur les joueurs africains du Boxing Day et les grands clubs d'Angleterre, d'Espagne et de France, et 12 articles vérifiés au PAD.",
+            "paragraphs": [
+                  "En ce dimanche soir 27 décembre 2026, notre <strong>Édition n° 05</strong> s'ouvre sur une tragédie qui endeuille Yaoundé et toute la scène culturelle africaine : la bousculade meurtrière survenue samedi soir à l'entrée du stade militaire de Ngoa-Ekellé avant un concert de Tiakola. En plaçant cet événement en <strong>Une Info</strong>, <strong>ÇabukÇabuk</strong> choisit la sobriété absolue : s'en tenir au bilan provisoire officiellement communiqué par les services du Premier ministre camerounais, refuser toute spéculation hâtive sur les responsabilités, et poser avec rigueur la question récurrente de la sécurité des grands rassemblements.",
+                  "En <strong>Co-Une Magazine</strong>, notre commande spéciale du week-end met en lumière l'empreinte des joueurs et techniciens africains lors du Boxing Day anglais — de Nicolas Jackson et Noah Sadiki à Noussair Mazraoui, Semi Ajayi et Sone Aluko — complétée par un bilan lucide et à l'heure exacte des grands championnats d'Angleterre, d'Espagne et de France (sans jamais anticiper un match non encore disputé).",
+                  "De la fragile médiation d'Alger entre N'Djaména et Niamey à la fraude présumée sur M-Pesa au Kenya — où la présomption d'innocence et l'utilité citoyenne guident chaque ligne —, en passant par le phénomène Nollywood de Bimbo Ademoye sur YouTube et la sanction de l'ARTP contre la Sonatel, cette édition du soir confirme notre promesse : <strong>informer vite, sécuriser chaque fait et rester digne de la confiance de nos lecteurs</strong>."
+            ]
+      },
+      "defaultChart": "ed05_europe_clubs",
+      "charts": [
+            {
+                  "id": "ed05_europe_clubs",
+                  "label": "Grands clubs Europe"
+            },
+            {
+                  "id": "ed05_africains_boxing",
+                  "label": "Africains Boxing Day"
+            },
+            {
+                  "id": "ed05_nollywood_youtube",
+                  "label": "Nollywood · YouTube"
+            },
+            {
+                  "id": "ed05_cyber_tech",
+                  "label": "Tech & Gouvernance"
+            }
+      ],
+      "articles": [
+            {
+                  "id": "ed05_c1",
+                  "placement": "À LA UNE · INFO SOIR",
+                  "placementShort": "Une · Info",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Yaoundé : 21 morts dans une bousculade avant un concert de Tiakola",
+                  "chapo": "Au moins 21 personnes ont perdu la vie et 31 autres ont été blessées samedi soir 26 décembre lors d'une bousculade survenue à l'entrée du stade militaire de Ngoa-Ekellé, à Yaoundé, avant un concert du rappeur franco-congolais Tiakola. Dimanche, les autorités camerounaises ont tenu une réunion de crise tandis que l'équipe de l'artiste a annoncé l'annulation du reste de sa tournée africaine.",
+                  "keyMetric": "≥ 21 morts",
+                  "keyMetricLabel": "Bilan provisoire · 31 blessés · Stade Ngoa-Ekellé",
+                  "motsCles": [
+                        "Yaoundé",
+                        "Cameroun",
+                        "Tiakola",
+                        "stade militaire de Ngoa-Ekellé",
+                        "bousculade",
+                        "sécurité des concerts"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un bilan provisoire très lourd",
+                              "text": "au moins 21 morts et 31 blessés, dont le pronostic vital n'est pas engagé, selon un communiqué des services du Premier ministre Joseph Dion Ngute publié dimanche 27 décembre."
+                        },
+                        {
+                              "label": "Tournée interrompue et cellule de crise",
+                              "text": "Tiakola n'est pas monté sur scène et son équipe a annulé la suite de sa tournée africaine ; une réunion interministérielle de crise s'est tenue dimanche à Yaoundé."
+                        },
+                        {
+                              "label": "La sécurité des grands rassemblements en question",
+                              "text": "des témoignages évoquent une forte affluence aux accès, alors que les circonstances exactes restent à établir et que deux précédents récents reviennent en mémoire."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une soirée musicale endeuillée à Ngoa-Ekellé",
+                              "paragraphs": [
+                                    "Le drame s'est noué samedi soir 26 décembre aux abords du stade militaire de Ngoa-Ekellé, dans la capitale camerounaise. Des milliers de spectateurs s'étaient rassemblés pour accéder à l'enceinte et assister à un concert du rappeur franco-congolais Tiakola, programmé dans le cadre de sa tournée africaine, avant qu'une bousculade meurtrière ne survienne à l'entrée.",
+                                    "Dans un communiqué publié dimanche 27 décembre et signé par le secrétaire général des services du Premier ministre, Séraphin Magloire Fouda, les services de Joseph Dion Ngute ont fait état d'un bilan provisoire d'au moins 21 morts et 31 blessés. Selon la même source officielle, le pronostic vital des blessés, évacués et pris en charge dans plusieurs hôpitaux de Yaoundé, n'est pas engagé.",
+                                    "L'artiste n'est finalement pas monté sur scène. Face à la gravité de la tragédie, l'équipe de Tiakola a exprimé publiquement sa solidarité envers les victimes et leurs familles, avant d'annoncer l'annulation du reste de sa tournée africaine."
+                              ]
+                        },
+                        {
+                              "heading": "Réunion de crise et circonstances encore à établir",
+                              "paragraphs": [
+                                    "Dimanche 27 décembre, le Premier ministre Joseph Dion Ngute a présidé une réunion interministérielle de crise consacrée à la gestion du drame, à l'accompagnement médical des blessés et à l'établissement précis des faits. À ce stade, aucune conclusion officielle n'a été communiquée sur les causes exactes de la bousculade ni sur d'éventuelles responsabilités.",
+                                    "Sur le terrain, des témoignages recueillis après la soirée font toutefois état d'une très forte concentration de spectateurs au niveau des accès du stade militaire de Ngoa-Ekellé. Ces récits soulèvent d'ores et déjà de lourdes interrogations sur l'organisation matérielle du concert, la gestion des flux aux abords de l'enceinte et le contrôle des entrées, autant de points que les vérifications attendues devront éclaircir.",
+                                    "Pour les familles endeuillées et le public de Yaoundé, la priorité immédiate demeure la consolidation de ce bilan encore provisoire, le suivi hospitalier des 31 personnes blessées et l'établissement transparent du déroulement de la soirée."
+                              ]
+                        },
+                        {
+                              "heading": "L'épreuve récurrente de la sécurité des grands spectacles",
+                              "paragraphs": [
+                                    "Au-delà de la consternation provoquée au Cameroun et dans la diaspora, la tragédie de Ngoa-Ekellé replace brutalement au premier plan la question de la sécurisation des événements de masse sur le continent, en plein pic des tournées et concerts de fin d'année.",
+                                    "Comme le rappelle APAnews, deux précédents factuels éclairent l'acuité de cet enjeu. Quelques jours plus tôt, le 20 décembre, un concert de Tiakola à Abidjan, en Côte d'Ivoire, avait déjà dû être interrompu à la suite de mouvements de foule et de débordements.",
+                                    "À Yaoundé même, la soirée du 26 décembre réveille par ailleurs la mémoire douloureuse de la bousculade survenue en janvier 2022 au stade d'Olembé, qui avait coûté la vie à huit personnes lors de la Coupe d'Afrique des nations.",
+                                    "Sans préjuger des conclusions qui seront tirées sur le drame de Ngoa-Ekellé par les autorités camerounaises, la répétition de ces tragédies rappelle l'exigence de dispositifs d'accueil, de filtrage et d'encadrement rigoureusement dimensionnés à l'échelle de l'engouement populaire, afin que le spectacle vivant reste un espace sûr pour les publics."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Cameroun : 21 morts dans une bousculade avant un concert de Tiakola à Yaoundé » (27 décembre 2026, 18:45)",
+                              "url": "https://fr.apanews.net/news/cameroun-21-morts-dans-une-bousculade-avant-un-concert-de-tiakola-a-yaounde/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Bilan provisoire strictement attribué aux services du Premier ministre Joseph Dion Ngute (communiqué signé par le secrétaire général Séraphin Magloire Fouda, dimanche 27 décembre 2026) : au moins 21 morts et 31 blessés (pronostic vital non engagé, pris en charge dans plusieurs hôpitaux de Yaoundé).",
+                              "url": null
+                        },
+                        {
+                              "label": "Lieu et date : entrée du stade militaire de Ngoa-Ekellé à Yaoundé, samedi soir 26 décembre 2026. Tiakola non monté sur scène ; solidarité exprimée par son équipe et annulation du reste de sa tournée africaine.",
+                              "url": null
+                        },
+                        {
+                              "label": "Précédents factuels vérifiés : interruption d'un concert de Tiakola le 20 décembre à Abidjan (mouvements de foule et débordements) ; bousculade du stade d'Olembé en janvier 2022 (8 morts lors de la CAN).",
+                              "url": null
+                        },
+                        {
+                              "label": "Prudence déontologique : mention explicite du caractère provisoire du bilan et du fait que les circonstances exactes restent à établir, sans aucune spéculation sur les responsabilités.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Une Info rédigée le 27 décembre 2026 (Édition n° 05 du soir de ÇabukÇabuk) sur un ton strictement sobre, digne et factuel. Zéro sensationnalisme, zéro spéculation sur les responsabilités et respect intégral du bilan provisoire communiqué par les autorités.",
+                        "redacteur": "Relecture et fact-checking déontologique renforcé effectués le 27 décembre 2026 (soir). Traitement irréprochable : sobriété, dignité, bilan provisoire strictement attribué aux services du Premier ministre Joseph Dion Ngute (communiqué signé Séraphin Magloire Fouda), zéro spéculation sur les causes ou responsabilités et précédents factuels exacts (Abidjan 20 déc., Olembé janv. 2022). Confirmé comme Article de Une Info de l'Édition n° 05 (soir). Micro-retouche mobile-first : scission du paragraphe final pour isoler la chute. Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Article de Une Info de l'Édition n° 05 (soir) de ÇabukÇabuk. Contrôle légal et déontologique pleinement validé : ton digne et rigoureusement sobre face à un drame meurtrier, caractère provisoire du bilan (au moins 21 morts et 31 blessés) strictement attribué au communiqué des services du Premier ministre Joseph Dion Ngute signé Séraphin Magloire Fouda, absence totale de spéculation ou de mise en cause prématurée sur les causes et responsabilités, et mise en contexte factuelle exacte (Abidjan 20 décembre, Olembé janvier 2022)."
+                  }
+            },
+            {
+                  "id": "ed05_s1",
+                  "placement": "CO-UNE · DOSSIER WEEK-END",
+                  "placementShort": "Co-Une · Dossier",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Boxing Day : le week-end contrasté des joueurs africains en Europe",
+                  "chapo": "Alors que l'Espagne et la France observent leur trêve hivernale, la Premier League a offert aux internationaux africains une scène de choix les 26 et 27 décembre 2026. Entre le 10e but de Nicolas Jackson, la frappe lumineuse de Noah Sadiki, le sauvetage salvateur de Noussair Mazraoui et les débuts sur le banc de Sone Aluko, le bilan de ce Boxing Day mêle exploits marquants et lourds revers.",
+                  "keyMetric": "10 buts PL",
+                  "keyMetricLabel": "Jackson (Villa) · Sadiki, Mazraoui, Ajayi, Aluko",
+                  "motsCles": [
+                        "Boxing Day",
+                        "Premier League",
+                        "Nicolas Jackson",
+                        "Noah Sadiki",
+                        "Noussair Mazraoui",
+                        "Semi Ajayi",
+                        "Sone Aluko",
+                        "Amine Gouiri"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Des buteurs en vue",
+                              "text": "le Sénégalais Nicolas Jackson a inscrit son 10e but en Premier League avec Aston Villa contre Leeds (2-0), et le Congolais Noah Sadiki a scellé le succès de Sunderland à Everton (2-0)."
+                        },
+                        {
+                              "label": "Des défenseurs décisifs",
+                              "text": "le Marocain Noussair Mazraoui a offert à Manchester United son premier clean sheet de la saison face à Nottingham Forest (2-0), tandis que le Nigérian Semi Ajayi a contribué au nul de Hull City contre Liverpool (1-1)."
+                        },
+                        {
+                              "label": "Contrastes et banc de touche",
+                              "text": "débuts historiques de Sone Aluko sur le banc d'Ipswich (0-0 vs Brentford), passes et titularisations pour les Ghanéens Thomas-Asante et Semenyo, mais lourde défaite d'Iwobi et Bassey avec Fulham (0-4 vs Brighton)."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Nicolas Jackson et Noah Sadiki : les détonateurs du Boxing Day",
+                              "paragraphs": [
+                                    "Sur les pelouses anglaises du 26 décembre, deux visages africains ont immédiatement donné le ton de cette 17e journée de Premier League. Le premier est celui de Nicolas Jackson. L'attaquant international sénégalais d'Aston Villa a débloqué la rencontre contre Leeds United (2-0) d'une reprise en une touche, à la réception d'un centre rasant de Johan Manzambi.",
+                                    "Ce geste de pur finisseur revêt une valeur statistique forte : il s'agit déjà du dixième but en championnat cette saison pour Jackson, qui avait notamment signé un triplé plus tôt en décembre. Aidé ensuite par un but contre son camp d'Ilia Gruev à la 28e minute, Aston Villa étire ainsi sa série d'invincibilité à treize rencontres de Premier League et conforte sa cinquième place avec 28 points.",
+                                    "Le même jour, dans une tout autre partie du tableau, le milieu international congolais Noah Sadiki a marqué les esprits sur la pelouse d'Everton, au Hill Dickinson Stadium. Alors que Sunderland menait grâce à l'ouverture du score de Nilson Angulo juste avant la pause, Sadiki a tué tout suspense à la 70e minute d'une frappe puissante décochée de l'extérieur de la surface, hors de portée de Jordan Pickford (0-2).",
+                                    "Au-delà de la beauté du geste, ce but pèse lourd dans la lutte pour le maintien. Il permet à Sunderland de totaliser 17 points et de creuser un écart de quatre unités sur la zone de relégation, tout en gâchant le 600e match de David Moyes sur le banc d'Everton, englué dans une série de sept rencontres sans victoire."
+                              ]
+                        },
+                        {
+                              "heading": "Mazraoui et Ajayi : l'impact décisif des remparts défensifs",
+                              "paragraphs": [
+                                    "L'empreinte africaine de ce week-end ne s'est pas limitée aux statistiques offensives. Ce dimanche 27 décembre, à Old Trafford, le défenseur international marocain Noussair Mazraoui a joué un rôle capital dans le succès libérateur de Manchester United face à Nottingham Forest (2-0).",
+                                    "Portés au retour des vestiaires par deux buts rapides de Youri Tielemans (47e) puis Marcus Rashford (51e) — le premier de l'attaquant anglais pour les Red Devils depuis 756 jours —, les joueurs de Mauricio Pochettino ont dû serrer les rangs pour éviter le retour de Forest. Après un arrêt du gardien Senne Lammens devant Liam Delap, Mazraoui s'est jeté pour réaliser un sauvetage décisif sur sa propre ligne face à la tentative de Morgan Gibbs-White.",
+                                    "Ce geste défensif change la physionomie d'une saison jusque-là très éprouvante. Il garantit à Manchester United son tout premier clean sheet de l'exercice 2026–2027 en Premier League, à l'occasion de la 17e journée, et permet surtout au club de quitter la 20e place et la zone de relégation pour remonter au 17e rang.",
+                                    "La veille, le 26 décembre, un autre défenseur africain avait brillé dans l'abnégation : le Nigérian Semi Ajayi. Au MKM Stadium, le roc de Hull City a livré une prestation solide pour contenir les assauts de Liverpool et arracher un match nul précieux (1-1), dans une rencontre où Alexis Mac Allister avait ouvert le score avant l'égalisation contestée de John Egan. Promu cette saison dans l'élite, Hull City reste invaincu sur sa pelouse et pointe à une remarquable neuvième place avec 25 points."
+                              ]
+                        },
+                        {
+                              "heading": "Semenyo, Thomas-Asante et Aluko : de la pelouse au banc de touche",
+                              "paragraphs": [
+                                    "Le week-end anglais a également mis en lumière la diversité des rôles tenus par les internationaux africains — et leurs représentants ghanéens. Le 26 décembre, Antoine Semenyo a été titularisé par Enzo Maresca lors du déplacement victorieux de Manchester City à Newcastle (2-1), contribuant à un succès précieux dans la course au titre.",
+                                    "Dimanche 27 décembre, un autre international ghanéen s'est illustré malgré la défaite de son équipe : Brandon Thomas-Asante. Avec Coventry City, face à Chelsea (1-3), il a délivré la passe décisive permettant à Ephron Mason-Clark de réduire l'écart à la 76e minute, offrant un sursaut tardif devant son public.",
+                                    "Mais l'une des images les plus symboliques du Boxing Day s'est jouée hors du rectangle vert, dans la zone technique de Portman Road. Ancien attaquant des Super Eagles du Nigeria, Sone Aluko a effectué ses débuts historiques en tant qu'entraîneur intérimaire d'Ipswich Town, appelé à prendre le relais après le départ de Gary O'Neil.",
+                                    "Pour sa première sortie, Aluko a immédiatement stoppé l'hémorragie. En tenant Brentford en échec (0-0), dans un match où Issa Diop a notamment trouvé la barre transversale, son équipe a mis fin à une série de quatre défaites consécutives. Un point de départ encourageant qui ouvre une page remarquée sur un banc de Premier League."
+                              ]
+                        },
+                        {
+                              "heading": "À Craven Cottage, l'après-midi cauchemar d'Iwobi et Bassey",
+                              "paragraphs": [
+                                    "Le football européen reste toutefois impitoyable, et le Boxing Day a réservé un tout autre scénario aux Nigérians de Fulham. À Craven Cottage, le 26 décembre, Alex Iwobi et Calvin Bassey ont vécu une après-midi cauchemardesque face à Brighton, vainqueur sans appel (0-4) grâce à un doublé de Jack Hinshelwood et des buts de Charalampos Kostoulas et Yasin Ayari.",
+                                    "Dans un collectif largement dépassé, Iwobi a cédé sa place à la 77e minute, remplacé par Harrison Reed, tandis que Bassey a disputé l'intégralité de la rencontre, écopant d'un carton jaune en fin de partie. Ce lourd revers prolonge la spirale négative de Fulham, désormais sans victoire depuis neuf à dix rencontres en championnat."
+                              ]
+                        },
+                        {
+                              "heading": "Et hors d'Angleterre ? Le clin d'œil d'Amine Gouiri avant la reprise de janvier",
+                              "paragraphs": [
+                                    "Si l'Angleterre a monopolisé les projecteurs ces 26 et 27 décembre en raison des trêves hivernales observées en Espagne et en France, les performances africaines avaient déjà animé la dernière ligne droite avant la pause sur le continent. En Ligue 1, le dernier grand coup d'éclat de l'année avant la coupure portait la signature d'Amine Gouiri.",
+                                    "Les 13 et 14 décembre, lors de la 14e journée, l'attaquant international algérien de l'Olympique de Marseille avait frappé fort dans le choc à Lyon en inscrivant un doublé dès la première période pour offrir une victoire marquante à l'OM (2-1). Une prestation qui laisse Marseille en embuscade à la deuxième place avant le retour du championnat français dès les 1er au 3 janvier 2027.",
+                                    "Entre le Sénégalais Nicolas Jackson déjà à dix buts, le Congolais Noah Sadiki décisif dans la bataille du maintien, le Marocain Noussair Mazraoui sauveur d'Old Trafford, le Nigérian Semi Ajayi impérial face à Liverpool et la première de Sone Aluko sur un banc de Premier League, ce dernier week-end de 2026 résume le poids multiforme des acteurs africains en Europe : décisifs dans les deux surfaces, et désormais visibles jusqu'aux bancs de touche."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa (26 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/jackson-sadiki-boxing-day/"
+                        },
+                        {
+                              "label": "Premium Times Nigeria (27 décembre 2026)",
+                              "url": "https://www.premiumtimesng.com/news/more-news/935032-epl-ajayi-enjoys-liverpool-draw-iwobi-bassey-suffer-boxing-day-defeat.html"
+                        },
+                        {
+                              "label": "Citi Sports Online (27 décembre 2026)",
+                              "url": "https://citisportsonline.com/2026/12/manchester-united-beat-nottingham-forest-to-escape-relegation-zone/"
+                        },
+                        {
+                              "label": "Citi Sports Online (27 décembre 2026)",
+                              "url": "https://citisportsonline.com/2026/12/joao-pedro-hat-trick-fires-chelsea-past-coventry-city/"
+                        },
+                        {
+                              "label": "Great Park Gazette (27 décembre 2026)",
+                              "url": "https://www.greatparkgazette.co.uk/news/newcastle-united-1-2-manchester-city-boxing-day-match-report-2026"
+                        },
+                        {
+                              "label": "101GreatGoals (26–27 décembre 2026)",
+                              "url": "https://www.101greatgoals.com/match-reports/premier-league-results-today-reports-scores-watch-highlights-fulham-vs-brighton-tottenham-vs-bournemouth-everton-vs-sunderland-and-ipswich-vs-brentford/"
+                        },
+                        {
+                              "label": "LiveFootballTickets (14 décembre 2026)",
+                              "url": "https://www.livefootballtickets.com/fr/actualites-de-football/19832/ligue-1-marseille-gagne-%C3%A0-lyon-et-le-psg-conforte-son-avance.html"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier Co-Une Magazine rédigé le 27 décembre 2026 (Édition n° 05 du soir de ÇabukÇabuk) à partir des sept sources du dossier de veille. Tous les scores, minutes, clubs, entraîneurs (Enzo Maresca, Mauricio Pochettino, David Moyes, Gary O'Neil/Sone Aluko), nationalités et classements ont été strictement vérifiés contre la veille, sans ajout de joueur ni de statistique non sourcée.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Très riche panorama vivant et rigoureusement vérifié sur les 9 acteurs africains suivis ce week-end (plus Amine Gouiri avant la trêve) ; confirmé en Co-Une Magazine de l'Édition n° 05 (soir). Micro-retouche factuelle sur Sone Aluko (« ouvre une page remarquée sur un banc de Premier League » sans extrapoler sur d'autres entraîneurs africains). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Co-Une Magazine de l'Édition n° 05 (soir) de ÇabukÇabuk. Contrôle final validé en l'état : commande spéciale week-end Europe pleinement honorée, recoupement exact des 7 sources sur tous les scores, minutes, clubs et nationalités, et excellent rythme narratif pour une ouverture magazine sportive dominicale."
+                  }
+            },
+            {
+                  "id": "ed05_p1",
+                  "placement": "POLITIQUE · DOSSIER",
+                  "placementShort": "Politique · Dossier",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Sahel : à Alger, la fragile médiation entre N'Djaména et Niamey",
+                  "chapo": "Les 26 et 27 décembre 2026, Alger a réuni les chefs de la diplomatie tchadienne et nigérienne pour tenter d'enrayer une escalade bilatérale alimentée par la crise d'Agadez et les tensions frontalières. Si la rencontre a permis de rouvrir un canal de dialogue au lendemain d'une attaque meurtrière au lac Tchad, aucun accord opérationnel n'a été annoncé à son issue.",
+                  "keyMetric": "3 capitales",
+                  "keyMetricLabel": "Alger · N'Djaména · Niamey (26–27 déc.)",
+                  "motsCles": [
+                        "Sahel",
+                        "Algérie",
+                        "Tchad",
+                        "Niger",
+                        "Ahmed Attaf",
+                        "Ahmed Kogri",
+                        "Bakary Yaou Sangaré",
+                        "Agadez",
+                        "lac Tchad",
+                        "médiation"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une médiation tripartite",
+                              "text": "à l'initiative de l'Algérie, Ahmed Attaf a reçu ses homologues Ahmed Kogri (Tchad) et Bakary Yaou Sangaré (Niger) les 26 et 27 décembre à Alger."
+                        },
+                        {
+                              "label": "Des accusations croisées lourdes",
+                              "text": "Niamey met en cause N'Djaména dans une frappe de drone présumée le 24 octobre à Agadez ; le Tchad dément catégoriquement et dénonce la présence de rebelles tchadiens armés au Niger."
+                        },
+                        {
+                              "label": "Un dégel encore inachevé",
+                              "text": "malgré l'urgence sécuritaire au lac Tchad, les communiqués algériens ne mentionnent aucun accord spécifique ni mesure opérationnelle."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Deux jours de diplomatie à Alger pour rouvrir un canal de dialogue",
+                              "paragraphs": [
+                                    "Dans un espace sahélien fragmenté où les canaux de concertation directe se sont raréfiés, le geste diplomatique compte autant que son résultat immédiat. Samedi 26 et dimanche 27 décembre 2026, la capitale algérienne a accueilli deux journées de concertations tripartites réunissant les ministres des Affaires étrangères d'Algérie, du Tchad et du Niger : Ahmed Attaf, Ahmed Kogri et Bakary Yaou Sangaré.",
+                                    "À l'initiative de cette séquence, la diplomatie algérienne a opté pour une méthode graduelle et prudente. Les échanges ont débuté par des entretiens bilatéraux séparés entre Ahmed Attaf et chacun de ses homologues, avant de s'ouvrir à des discussions élargies associant les délégations respectives. Une architecture classique de médiation, destinée à prendre le pouls de chaque partie avant toute mise en présence directe.",
+                                    "L'objectif affiché par Alger est formulé en termes mesurés : renforcer la concertation, la coordination et les efforts communs au service de la sécurité et de la stabilité dans l'espace sahélien. En se positionnant comme facilitateur entre deux voisins essentiels de sa périphérie méridionale, l'Algérie cherche à prévenir une dégradation durable entre deux capitales qui partagent une frontière stratégique et des défis sécuritaires étroitement imbriqués.",
+                                    "Pour autant, la tenue même de cette réunion dit d'abord la gravité du différend accumulé entre N'Djaména et Niamey au cours des derniers mois. Loin d'une simple visite de courtoisie régionale, la rencontre d'Alger visait à contenir une crise bilatérale entrée dans une phase particulièrement sensible depuis l'automne."
+                              ]
+                        },
+                        {
+                              "heading": "Crise d'Agadez et groupes rebelles : l'engrenage des accusations croisées",
+                              "paragraphs": [
+                                    "Au cœur des tensions figure un dossier explosif : l'accusation formulée par les autorités nigériennes concernant une frappe de drone survenue le 24 octobre dans la région d'Agadez. Selon Niamey, cette opération présumée aurait fait deux morts parmi les civils ainsi que plusieurs blessés.",
+                                    "Les autorités nigériennes ont directement accusé N'Djaména d'être impliqué dans cette frappe, tout en mettant également en cause la France dans cette opération présumée. Une accusation d'une portée politique majeure, puisqu'elle touche simultanément à la souveraineté territoriale, à la sécurité des populations civiles et aux soupçons d'ingérence extérieure dans le Sahel.",
+                                    "La réponse du Tchad a été immédiate et sans équivoque. N'Djaména a rejeté catégoriquement les accusations de Niamey, affirmant n'avoir ni ordonné, ni conduit, ni soutenu d'opération aérienne contre le Niger, et réfutant avoir servi de base arrière pour une telle action.",
+                                    "Mais la réplique tchadienne ne s'est pas limitée à un démenti. Les autorités tchadiennes ont retourné le grief sécuritaire vers leur voisin en dénonçant la présence de groupes rebelles tchadiens armés sur le territoire nigérien, ainsi qu'une insuffisance de coopération de la part de Niamey face à cette menace.",
+                                    "Ce croisement d'accusations — frappe aérienne présumée d'un côté, sanctuarisation reprochée de mouvements armés de l'autre — illustre la profondeur de la défiance installée entre les deux pays. Lorsque chaque capitale soupçonne l'autre de tolérer ou de faciliter des menaces visant sa propre sécurité nationale, la coopération frontalière devient mécaniquement l'une des premières victimes de la crise politique."
+                              ]
+                        },
+                        {
+                              "heading": "Le choc du lac Tchad, test immédiat de la coopération frontalière",
+                              "paragraphs": [
+                                    "Les discussions d'Alger n'ont d'ailleurs pas eu lieu dans le calme relatif d'un différend purement diplomatique. Elles se sont tenues au lendemain d'une attaque meurtrière attribuée à Boko Haram contre une position de l'armée tchadienne dans la région du lac Tchad, à proximité de la frontière nigérienne.",
+                                    "Cet épisode sécuritaire a immédiatement pesé sur l'arrière-plan politique de la rencontre. Le président tchadien, Mahamat Idriss Déby Itno, a en effet affirmé que les assaillants s'étaient repliés vers le Niger à la suite de l'offensive.",
+                                    "Cette déclaration met en lumière le paradoxe central auquel font face N'Djaména et Niamey. Tandis que la crispation politique entre les deux capitales freine les échanges de renseignement et la coordination militaire, les groupes armés actifs dans le bassin du lac Tchad et le long de la bande frontalière tirent parti de la porosité des frontières et des fractures entre États voisins.",
+                                    "Pour le Tchad, la maîtrise de sa frontière occidentale avec le Niger constitue un impératif vital, à la fois face aux incursions de Boko Haram dans le bassin du lac et face aux mouvements rebelles armés que N'Djaména accuse d'opérer depuis le sol nigérien. Pour le Niger, la préservation de l'intégrité de son espace aérien et territorial, en particulier dans la région d'Agadez, demeure une ligne rouge absolue.",
+                                    "Dans cette configuration, l'initiative algérienne cherche précisément à ramener les deux capitales sur le terrain de leur intérêt sécuritaire partagé : aucun des deux pays ne peut stabiliser durablement sa zone frontalière si la méfiance prévaut sur la coordination opérationnelle."
+                              ]
+                        },
+                        {
+                              "heading": "Un canal rouvert, mais aucun accord opérationnel annoncé",
+                              "paragraphs": [
+                                    "À l'issue des deux journées de discussions des 26 et 27 décembre, le bilan officiel demeure marqué par une grande retenue. Les communiqués publiés par la diplomatie algérienne ne font état d'aucun accord spécifique ni d'aucune mesure opérationnelle annoncée pour traduire concrètement la volonté d'apaisement.",
+                                    "Cette absence de dispositif public — qu'il s'agisse d'un mécanisme conjoint de vérification, d'un calendrier de reprise de la coopération frontalière ou d'engagements formels sur les griefs mutuels — souligne la fragilité de la désescalade amorcée à Alger. Les positions restent éloignées sur des faits lourds : Niamey n'a pas retiré ses mises en cause sur Agadez, et N'Djaména maintient son démenti catégorique comme ses critiques sur les groupes rebelles tchadiens.",
+                                    "Reste un acquis diplomatique qu'il convient de ne pas sous-estimer dans le contexte sahélien actuel : le simple fait qu'Ahmed Kogri et Bakary Yaou Sangaré aient accepté de siéger dans le cadre d'une concertation tripartite pilotée par Ahmed Attaf marque la réouverture d'un canal de dialogue direct au plus haut niveau diplomatique. Pour Alger, ce rôle de médiateur permet aussi de réaffirmer sa méthode fondée sur la concertation régionale et la recherche d'une désescalade politique entre voisins directs.",
+                                    "La suite dira si la séquence d'Alger constitue le premier jalon d'une véritable normalisation entre le Tchad et le Niger ou une parenthèse tactique dictée par l'urgence sécuritaire. Tant que les deux capitales ne parviendront pas à convertir ces échanges en mécanismes concrets de confiance et de coordination frontalière, la stabilité de l'axe N'Djaména–Niamey restera suspendue au moindre incident sur le terrain."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Alger accueille des discussions pour apaiser les tensions entre N'Djaména et Niamey » (27 décembre 2026, 11:53)",
+                              "url": "https://fr.apanews.net/diplomacy/alger-accueille-des-discussions-pour-apaiser-les-tensions-entre-ndjamena-et-niamey/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier rédigé le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk. Points de vigilance déontologique et diplomatique signalés au Rédacteur en chef et au Directeur de publication : 1. Équilibre diplomatique strict (Alger / N'Djaména / Niamey) : toutes les accusations et contre-accusations sont explicitement attribuées et modalisées (« Niamey a accusé », « opération présumée », « aurait fait deux morts parmi les civils », « N'Djaména a rejeté catégoriquement », « Mahamat Idriss Déby Itno a affirmé »), sans jamais trancher sur la matérialité des faits contestés. 2. Non-recouvrement et zéro importation externe : l'attaque de Boko Haram au lac Tchad est évoquée strictement dans les termes de la dépêche du 27 décembre 11:53, sans réimporter les bilans détaillés de l'Édition n° 03. 3. Prudence sur l'issue : il est clairement indiqué qu'aucun accord spécifique ni mesure opérationnelle n'a été annoncé à l'issue des deux journées d'Alger.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Équilibre diplomatique irréprochable entre Alger, N'Djaména et Niamey, modalisation rigoureuse des accusations d'Agadez et rappel clair de l'absence d'accord opérationnel annoncé ; calibre solide (1 023 mots corps / 1 182 total). Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle diplomatique et déontologique validé en l'état : équilibre strict entre Alger, N'Djaména et Niamey, modalisation constante sur Agadez et les griefs sécuritaires croisés, et prudence exemplaire sur l'absence d'accord opérationnel annoncé."
+                  }
+            },
+            {
+                  "id": "ed05_c2",
+                  "placement": "CULTURE · PORTRAIT",
+                  "placementShort": "Culture · Portrait",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Portrait",
+                  "readingTime": "5 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Bimbo Ademoye : 15,9 millions de vues qui bousculent Nollywood",
+                  "chapo": "En quarante-sept heures à peine, le long-métrage nigérian A Child Called Stay, mis en ligne gratuitement le 25 décembre sur Bimbo Ademoye TV, a atteint 15,97 millions de vues sur YouTube. À travers ce record fulgurant, l'actrice et productrice Bimbo Ademoye incarne l'essor d'une distribution directe qui redessine les rapports de force à Nollywood — sans effacer les limites économiques d'un modèle encore difficile à comparer aux salles obscures.",
+                  "keyMetric": "15,97 M vues",
+                  "keyMetricLabel": "En 47 h sur YouTube · A Child Called Stay (2 h 33)",
+                  "motsCles": [
+                        "Bimbo Ademoye",
+                        "Nollywood",
+                        "A Child Called Stay",
+                        "YouTube",
+                        "cinéma nigérian",
+                        "A3 Studios",
+                        "streaming"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un démarrage hors norme",
+                              "text": "sorti gratuitement le jour de Noël, A Child Called Stay (2 h 33, présenté par A3 Studios) a signé 7 millions de vues en 23 h 58, puis 15,97 millions dimanche 27 décembre à 11h44 GMT."
+                        },
+                        {
+                              "label": "Une stratégie d'autrice-productrice rodée",
+                              "text": "ce succès prolonge une série de cartons sur Bimbo Ademoye TV, après Where Love Lives (26 millions), Sibe (23 millions) et Mirrors and Reflections (17 millions)."
+                        },
+                        {
+                              "label": "Portée massive, revenus opaques",
+                              "text": "si la diffusion directe touche sans intermédiaire l'Afrique et les diasporas, des millions de vues gratuites ne valent pas un box-office, faute de billets vendus et de données publiques sur la rétention et les recettes publicitaires."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un Noël à 15,97 millions de clics",
+                              "paragraphs": [
+                                    "Il aura suffi d'un week-end de Noël pour faire de Bimbo Ademoye le visage d'un tournant numérique du cinéma nigérian. Vendredi 25 décembre 2026, l'actrice et productrice met en ligne gratuitement sur sa propre chaîne YouTube, Bimbo Ademoye TV, le long-métrage A Child Called Stay. Quarante-sept heures plus tard, dimanche 27 décembre à 11h44 GMT, le compteur affiche déjà 15,97 millions de vues.",
+                                    "La courbe d'audience donne la mesure de l'emballement. En exactement 23 heures et 58 minutes, le film franchit le seuil des 7 millions de vues — un cap que Bimbo Ademoye documente elle-même en partageant une capture analytique de sa chaîne, saluant un nouveau record personnel. Samedi 26 décembre à 22h22 GMT, la barre des 11,5 millions est dépassée, avant que plus de 4 millions de vues supplémentaires ne s'ajoutent en un peu plus de treize heures jusqu'à dimanche en fin de matinée.",
+                                    "Présenté par A3 Studios, le film réunit à l'écran Bimbo Ademoye aux côtés de John Ekanem, BamBam Olawunmi et Ekama Etim-Inyang. Si la productrice concentre la lumière par le nom même de sa chaîne, cette performance repose sur un travail d'équipe et sur une mécanique de lancement calibrée au cordeau pour capter l'attention dès les premières heures."
+                              ]
+                        },
+                        {
+                              "heading": "Bimbo Ademoye TV, une trajectoire bâtie sur la régularité",
+                              "paragraphs": [
+                                    "À y regarder de plus près, l'explosion d'A Child Called Stay n'a rien d'un accident viral isolé. Elle couronne une méthode patiemment construite par Bimbo Ademoye sur sa chaîne YouTube, devenue au fil des sorties un véritable canal de diffusion autonome.",
+                                    "Avant ce record de fin décembre, trois autres titres avaient déjà installé la force de frappe de Bimbo Ademoye TV : Where Love Lives, qui cumule 26 millions de vues un an après sa mise en ligne, Sibe, crédité de 23 millions de vues en cinq mois, et Mirrors and Reflections, qui atteint 17 millions de vues en huit mois. La progression est parlante : ce qu'un film mettait plusieurs mois à rassembler hier se joue désormais en moins de deux jours.",
+                                    "Ce changement de rythme dessine un profil précis au sein de Nollywood. Bimbo Ademoye ne se contente plus d'être une interprète reconnue à l'écran ; en endossant le rôle de productrice et d'éditrice directe de ses films sur sa propre chaîne, elle reprend la main sur le calendrier de sortie, la relation avec ses spectateurs et la valorisation de son catalogue. Son nom fonctionne désormais comme un label capable de déclencher un rendez-vous collectif dès l'instant où une vidéo apparaît en ligne."
+                              ]
+                        },
+                        {
+                              "heading": "Le pari audacieux du format long sur YouTube",
+                              "paragraphs": [
+                                    "Un détail frappe particulièrement dans la performance d'A Child Called Stay : sa durée. Le film s'étend sur deux heures et trente-trois minutes. À une époque où les plateformes numériques poussent massivement les formats brefs et les extraits verticaux, convaincre des millions d'internautes de lancer une fiction de plus de deux heures et demie relève d'un contre-pied assumé.",
+                                    "Le choix de la date éclaire largement cette réussite. En sortant son long-métrage gratuitement le vendredi 25 décembre, Bimbo Ademoye a transformé la plateforme en salon familial planétaire. Là où une sortie en salle suppose un réseau de cinémas, un déplacement et le prix d'un billet, la mise en ligne gratuite permet à un public dispersé — au Nigeria, sur le reste du continent africain et dans les diasporas — de découvrir le film au même moment, sur un téléviseur connecté comme sur un simple smartphone.",
+                                    "Cette accessibilité immédiate bouleverse la géographie traditionnelle de la réception cinématographique. Le bouche-à-oreille ne dépend plus d'un découpage par territoires ni d'une attente entre la sortie nationale et la disponibilité internationale : la conversation culturelle s'allume partout simultanément, alimentant en retour la dynamique algorithmique de YouTube."
+                              ]
+                        },
+                        {
+                              "heading": "Vues gratuites contre box-office : les zones grises du modèle",
+                              "paragraphs": [
+                                    "L'ampleur des chiffres invite toutefois à la prudence. Comme le souligne DNE Africa dans son analyse du phénomène, un compteur de vues sur YouTube ne saurait être assimilé à un score de box-office en salle. La comparaison, souvent tentante dans l'enthousiasme des records numériques, comporte plusieurs angles morts majeurs.",
+                                    "D'abord, l'accès à A Child Called Stay est entièrement gratuit : aucun billet n'est vendu, ce qui abaisse radicalement la barrière d'entrée par rapport à une séance de cinéma ou à un abonnement payant. Ensuite, le chiffre de 15,97 millions de vues ne dit rien, publiquement, de la durée moyenne de visionnage ni de la proportion de spectateurs ayant regardé les deux heures et trente-trois minutes jusqu'au générique de fin.",
+                                    "Enfin, la dimension financière reste largement opaque. Les revenus publicitaires générés par Bimbo Ademoye TV ne sont pas communiqués, et la monétisation sur YouTube varie fortement selon la localisation des audiences et les paramètres publicitaires. Mesurer le succès à la seule aune des millions de clics revient donc à confondre la portée d'une œuvre — indiscutablement massive — avec sa rentabilité nette, qui demeure hors de portée des observateurs extérieurs."
+                              ]
+                        },
+                        {
+                              "heading": "Ce que son succès change pour l'avenir de Nollywood",
+                              "paragraphs": [
+                                    "Même entouré de ces réserves indispensables, le coup d'éclat de Bimbo Ademoye dit quelque chose de profond sur l'évolution contemporaine de Nollywood. En contournant les circuits classiques de distribution, la productrice démontre qu'un studio ou une créatrice peut bâtir un lien direct avec des millions de spectateurs sans dépendre d'intermédiaires traditionnels.",
+                                    "Pour l'industrie nigériane du cinéma, ce modèle direct ouvre une nouvelle ère d'autonomie créative et commerciale. Il permet de tester rapidement l'appétit du public, de capitaliser sur la fidélité construite d'un film à l'autre — de Where Love Lives et Sibe jusqu'à A Child Called Stay — et de faire exister des longs-métrages africains à très grande échelle dès le jour de leur sortie.",
+                                    "Reste désormais l'équation de la maturité. Entre l'attrait de la gratuité sur YouTube, la nécessité de préserver des modèles économiques lisibles pour financer des productions ambitieuses de plus de deux heures et la place des salles de cinéma, Nollywood avance sur une ligne de crête. En franchissant près de seize millions de vues en moins de quarante-huit heures, Bimbo Ademoye n'a pas seulement battu son propre record : elle a confirmé que le centre de gravité du divertissement africain se joue aussi, désormais, dans la maîtrise directe de ses propres canaux."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, « Bimbo Ademoye's 'A Child Called Stay' tops 15 million YouTube views » (27 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/bimbo-ademoye-15m-views/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Long-métrage A Child Called Stay (durée : 2 h 33), mis en ligne gratuitement le vendredi 25 décembre 2026 sur Bimbo Ademoye TV, présenté par A3 Studios avec Bimbo Ademoye, John Ekanem, BamBam Olawunmi et Ekama Etim-Inyang.",
+                              "url": null
+                        },
+                        {
+                              "label": "Courbe d'audience vérifiée : 7 millions de vues en 23 h 58 (capture analytique partagée par l'actrice et productrice annonçant un record personnel), plus de 11,5 millions samedi 26 décembre à 22h22 GMT, et 15,97 millions dimanche 27 décembre à 11h44 GMT (~47 heures après la sortie, soit +4 millions en un peu plus de 13 heures).",
+                              "url": null
+                        },
+                        {
+                              "label": "Historique comparatif sur la chaîne : Where Love Lives (26 M en 1 an), Sibe (23 M en 5 mois), Mirrors and Reflections (17 M en 8 mois).",
+                              "url": null
+                        },
+                        {
+                              "label": "Réserves économiques reprises de DNE Africa : vues gratuites non assimilables au box-office en salle, absence de billets vendus, durée moyenne de visionnage non publique et revenus publicitaires non communiqués. Aucune biographie antérieure, récompense ni estimation de revenus inventées.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Portrait analytique rédigé le 27 décembre 2026 pour l'Édition n° 05 du soir de ÇabukÇabuk (C2). Approche mesurée et rigoureuse (zéro publireportage, zéro donnée biographique ou financière importée hors veille) mettant en perspective le record d'A Child Called Stay et les zones grises économiques du modèle Nollywood sur YouTube.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Portrait remarquablement équilibré, chiffres et horaires exacts (15,97 M à 11h44 GMT), recul anti-publireportage solide sur les limites économiques des vues YouTube. Micro-retouche horaire (« jusqu'à dimanche en fin de matinée » pour 11h44 GMT). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude horaire et chiffrée, recul économique exemplaire évitant tout effet promotionnel sur les vues YouTube gratuites, et zéro extrapolation biographique."
+                  }
+            },
+            {
+                  "id": "ed05_t1",
+                  "placement": "TECHNOLOGIE · DOSSIER",
+                  "placementShort": "Tech · Dossier",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Kenya : un vol de 91,8 M KSh sur M-Pesa expose les SIM prête-noms",
+                  "chapo": "Au Kenya, le détournement présumé de 91,8 millions de shillings sur des comptes professionnels M-Pesa met en lumière une faille humaine au cœur du paiement mobile : les cartes SIM enregistrées au nom de tiers. Tandis que la Direction des enquêtes criminelles (DCI) poursuit ses investigations après deux arrestations, l'affaire rappelle aux abonnés la lourde responsabilité pénale attachée à chaque ligne à leur nom.",
+                  "keyMetric": "91,82 M KSh",
+                  "keyMetricLabel": "~710 000 $ · >200 lignes M-Pesa · 41 SIM tiers",
+                  "motsCles": [
+                        "Kenya",
+                        "M-Pesa",
+                        "Safaricom",
+                        "DCI",
+                        "cybersécurité",
+                        "cartes SIM",
+                        "mobile money",
+                        "fintech"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un détournement présumé rapide",
+                              "text": "entre le 26 et le 28 novembre 2026, 91 822 330 shillings kényans (~710 000 dollars) auraient été soutirés via des short codes M-Pesa puis dispersés vers plus de 200 numéros."
+                        },
+                        {
+                              "label": "Deux suspects en garde à vue",
+                              "text": "la DCI a annoncé le 25 décembre l'arrestation de Zhao Bo et Ma Qian ainsi que la saisie de 81 plaques SIM Safaricom et 41 SIM enregistrées au nom de tiers ; aucune inculpation judiciaire n'a encore été prononcée."
+                        },
+                        {
+                              "label": "Un réflexe vital pour les usagers",
+                              "text": "au Kenya, la loi présume le titulaire d'une SIM responsable des opérations effectuées avec sa ligne ; Safaricom permet de vérifier ses numéros via le code *106#."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "72 heures pour disperser 91,8 millions de shillings sur M-Pesa",
+                              "paragraphs": [
+                                    "L'alerte rendue publique le 25 décembre 2026 par la Direction des enquêtes criminelles du Kenya (DCI) et rapportée le lendemain par DNE Africa touche au nerf du quotidien économique kényan. Au centre du dossier : le vol présumé de 91 822 330 shillings kényans — soit environ 710 000 dollars — sur les comptes M-Pesa d'une société de change et de transfert international d'argent, dont l'identité n'a pas été divulguée par les enquêteurs.",
+                                    "Selon les éléments communiqués par la DCI, l'opération frauduleuse se serait déroulée sur une fenêtre particulièrement courte, entre le 26 et le 28 novembre 2026. Les auteurs présumés auraient d'abord obtenu un accès illégal aux short codes de l'entreprise victime — ces numéros professionnels courts utilisés sur le mobile money pour encaisser des clients ou émettre automatiquement des paiements vers des tiers.",
+                                    "Une fois cette porte d'entrée ouverte, les fonds n'ont pas été dirigés vers un seul compte facilement traçable. D'après la DCI, l'argent a été fragmenté à travers une cascade de transactions vers plus de 200 numéros M-Pesa distincts. Cette technique de dispersion vise classiquement à diluer la piste financière et à multiplier les points de retrait avant que l'alerte ne soit donnée.",
+                                    "Pour les acteurs du paiement mobile, la mécanique décrite par les enquêteurs souligne un double point de fragilité : la sécurisation technique des accès professionnels des entreprises utilisatrices, d'un côté, et la disponibilité de centaines de lignes mobiles relais pour absorber et faire disparaître les sommes détournées, de l'autre."
+                              ]
+                        },
+                        {
+                              "heading": "Saisies matérielles, enquête en cours et présomption d'innocence",
+                              "paragraphs": [
+                                    "Pour remonter le fil de ces transferts multiples, la DCI indique s'être appuyée sur des ordonnances judiciaires adressées à deux établissements financiers. Ces démarches ont permis de localiser deux ressortissants chinois, Zhao Bo et Ma Qian, dont l'arrestation a été annoncée le 25 décembre.",
+                                    "Lors des opérations menées par les enquêteurs, un important matériel de télécommunication et d'informatique a été saisi : 81 plaques de cartes SIM Safaricom, 41 cartes SIM enregistrées aux noms de différentes personnes, 41 téléphones portables, six ordinateurs portables et un iPad. L'ampleur de cet équipement — en particulier la présence de dizaines de cartes SIM rattachées à des identités tierces et d'autant de terminaux — illustre l'infrastructure matérielle généralement associée aux réseaux de dispersion de fonds sur mobile money.",
+                                    "À ce stade, la prudence judiciaire reste toutefois impérative. Les deux hommes demeurent en garde à vue tandis que la DCI poursuit ses investigations et recherche d'éventuels complices. Aucune inculpation judiciaire n'a encore été annoncée et les allégations formulées par les enquêteurs n'ont pas été examinées ni jugées par un tribunal. Zhao Bo et Ma Qian bénéficient donc pleinement de la présomption d'innocence.",
+                                    "Plusieurs zones d'ombre essentielles restent par ailleurs ouvertes. La DCI n'a pas précisé comment les short codes de la société de change et de transfert d'argent ont été compromis — faille informatique, détournement d'identifiants ou complicité interne — ni si tout ou partie des 91,8 millions de shillings détournés a pu être recouvré."
+                              ]
+                        },
+                        {
+                              "heading": "Cartes SIM prête-noms : ce que risque chaque abonné kényan",
+                              "paragraphs": [
+                                    "Au-delà des deux suspects interpellés, la saisie de 41 cartes SIM enregistrées aux noms de différentes personnes renvoie à un problème qui concerne directement des millions d'utilisateurs ordinaires. Dans l'écosystème du mobile money, un fraudeur a besoin de lignes actives pour recevoir, transférer ou retirer des fonds sans exposer sa propre identité. Ces lignes proviennent souvent de pièces d'identité utilisées à l'insu de leur titulaire ou prêtées contre une petite somme.",
+                                    "Or, le droit kényan est particulièrement strict sur ce terrain. L'article 27C du Kenya Information and Communications Act établit un principe lourd de conséquences : tout abonné est présumé responsable des transactions effectuées à l'aide d'une carte SIM enregistrée à son nom, sauf à apporter la preuve contraire. Autrement dit, un citoyen dont l'identité figure sur une ligne utilisée dans une fraude financière peut se retrouver directement inquiété dans une enquête pénale.",
+                                    "Les autorités ont encore durci le cadre légal récemment. Une réglementation adoptée en 2025 interdit explicitement d'enregistrer une carte SIM pour le compte d'un tiers — la seule exception concernant les parents ou tuteurs légaux agissant pour des mineurs. Toute infraction expose son auteur à une amende pouvant aller jusqu'à 1 million de shillings kényans et/ou à une peine de six mois de prison. En pratique, prêter sa pièce d'identité pour activer une puce téléphonique n'est donc plus un simple service anodin, mais un délit passible de sanctions sévères."
+                              ]
+                        },
+                        {
+                              "heading": "M-Pesa à l'échelle régionale : le réflexe *106# et les leçons de l'alerte",
+                              "paragraphs": [
+                                    "L'écho de cette affaire tient aussi au poids systémique de M-Pesa. Opéré par Safaricom, le service est devenu la colonne vertébrale des paiements quotidiens, du règlement des factures et des transports au Kenya, tout en s'étendant aux paiements marchands en Ouganda, au Rwanda et en Tanzanie. À cette échelle régionale, chaque incident visant une société financière connectée à la plateforme rappelle combien la confiance dans le paiement mobile repose sur une chaîne de sécurité continue, des systèmes des entreprises jusqu'à l'identification rigoureuse de chaque abonné.",
+                                    "Pour se prémunir contre l'enregistrement frauduleux de lignes à leur insu, les abonnés Safaricom disposent d'un outil simple et immédiat : composer le code USSD *106# — un code court tapé directement sur le clavier téléphonique qui interroge instantanément le réseau de l'opérateur sans nécessiter de connexion internet — afin de consulter la liste exacte des numéros rattachés à leur pièce d'identité et repérer toute ligne inconnue.",
+                                    "Dans le cadre de cette enquête, la DCI a également rappelé ses canaux d'alerte anonyme pour signaler toute activité suspecte, via le numéro vert 0800 722 203 et la ligne WhatsApp 0709 570 000. Cette double démarche, alliant contrôle individuel des lignes enregistrées et signalement rapide aux enquêteurs, vise à réduire la surface d'exposition des usagers.",
+                                    "Tant que les enquêteurs n'auront pas élucidé le mode exact de compromission des short codes ni le sort des fonds dispersés vers plus de 200 numéros, le dossier servira de piqûre de rappel : dans l'économie du mobile money, la cybersécurité des comptes professionnels et la vigilance individuelle des citoyens sur leurs cartes SIM sont désormais indissociables."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, dossier sur l'arrestation annoncée le 25 décembre 2026 par la DCI kényane dans le détournement présumé de 91,8 millions de shillings sur M-Pesa (26 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/m-pesa-theft-kenya/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier rédigé le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk conformément au brief T1 et à la veille vérifiée. Présomption d'innocence strictement respectée pour Zhao Bo et Ma Qian (garde à vue, aucune inculpation judiciaire annoncée, allégations non jugées). Chiffres et saisies vérifiés à l'unité près (91 822 330 KSh / ~710 000 $, 26–28 nov., >200 numéros, 81 plaques SIM Safaricom, 41 SIM au nom de tiers, 41 téléphones, 6 ordinateurs portables, 1 iPad). Vulgarisation de short codes et code USSD. Cadre juridique vérifié (art. 27C, réglementation 2025 jusqu'à 1 M KSh / 6 mois de prison), réflexe *106# et lignes DCI (0800 722 203, WhatsApp 0709 570 000). Nom de la société victime non inventé ; zones non élucidées (mode de compromission, recouvrement des fonds) explicitement signalées.",
+                        "redacteur": "Relecture et fact-checking juridique renforcé effectués le 27 décembre 2026 (soir). Présomption d'innocence irréprochable pour Zhao Bo et Ma Qian, exactitude complète des saisies, du cadre légal (art. 27C, décret 2025) et des numéros utiles. Micro-retouches éditoriales : suppression des backticks techniques dans le corps de texte pour une finition presse homogène et léger complément analytique portant le corps au-dessus de 1 000 mots. Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle juridique prioritaire pleinement validé en l'état : respect scrupuleux de la présomption d'innocence de Zhao Bo et Ma Qian (statut de garde à vue, absence d'inculpation judiciaire, allégations non jugées), aucune identification extrapolée de la société victime, exactitude intégrale des saisies et forte valeur d'utilité publique (art. 27C, réglementation 2025, code USSD *106# et canaux DCI)."
+                  }
+            },
+            {
+                  "id": "ed05_s2",
+                  "placement": "SPORTS · DÉCRYPTAGE",
+                  "placementShort": "Sports · Décryptage",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Angleterre, Espagne, France : le bilan des grands clubs fin 2026",
+                  "chapo": "Seul grand championnat actif ce week-end, la Premier League a relancé sa course au titre les 26 et 27 décembre avant Crystal Palace–Arsenal dimanche soir. En Espagne et en France, la trêve hivernale confirme la domination du Barça et du PSG avant début janvier.",
+                  "keyMetric": "3 ligues",
+                  "keyMetricLabel": "PL J17 active · Barça 51 pts · PSG 35 pts",
+                  "motsCles": [
+                        "Premier League",
+                        "La Liga",
+                        "Ligue 1",
+                        "Coupe de France",
+                        "Manchester City",
+                        "Arsenal",
+                        "FC Barcelone",
+                        "PSG"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Angleterre (J17)",
+                              "text": "Manchester City (34 pts) gagne à Newcastle (2-1) à trois points d'Arsenal (37 pts, attendu à Crystal Palace dimanche à 19h00 GMT) ; Liverpool (30 pts) cale à Hull (1-1)."
+                        },
+                        {
+                              "label": "Espagne (trêve jusqu'au 2 janv.)",
+                              "text": "le FC Barcelone domine la Liga (51 pts) devant le Real Madrid (43 pts) et l'Atlético (38 pts)."
+                        },
+                        {
+                              "label": "France (trêve jusqu'aux 1er–3 janv.)",
+                              "text": "le PSG mène la Ligue 1 (35 pts) devant l'OM (26 pts selon le classement officiel publié par le PSG) ; le Paris FC tombe en Coupe de France."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Angleterre : City met la pression sur Arsenal, United respire",
+                              "paragraphs": [
+                                    "Seul championnat majeur actif ce week-end, la Premier League a offert une 17e journée animée les 26 et 27 décembre. Samedi, Manchester City (dirigé par Enzo Maresca) a gagné 2-1 à Newcastle (Erling Haaland, Jérémy Doku contre Jacob Murphy ; une erreur de Gianluigi Donnarumma évoquée dans la presse).",
+                                    "City grimpe 2e (34 points en 17 matchs) et met la pression sur le champion en titre et leader Arsenal (37 points en 16 matchs). Les Gunners ferment la journée dimanche 27 décembre à 19h00 GMT à Selhurst Park contre Crystal Palace (privé de Jean-Philippe Mateta ; Bukayo Saka forfait côté Arsenal) pour tenter de reprendre six longueurs d'avance.",
+                                    "Derrière, Brighton écrase Fulham (4-0) et pointe 3e (33 pts), devant Liverpool (4e, 30 pts), l'équipe d'Andoni Iraola ayant été tenue en échec à Hull City (1-1, Alexis Mac Allister contre une égalisation contestée de John Egan). Aston Villa suit au 5e rang (28 pts après 2-0 contre Leeds) et Tottenham compte 23 points (1-0 contre Bournemouth, James Maddison 12e).",
+                                    "Dimanche 27 décembre, Chelsea (8e, 26 pts) a dominé Coventry City 3-1 sur un triplé de João Pedro (7e, 56e, 62e, sorti touché au genou droit à la 66e). À Old Trafford, Manchester United a battu Nottingham Forest (2-0, Youri Tielemans 47e, Marcus Rashford 51e) pour quitter la 20e place (11 pts) et sortir de la zone rouge (17e, 14 pts)."
+                              ]
+                        },
+                        {
+                              "heading": "Espagne : le FC Barcelone seul en tête pendant la trêve",
+                              "paragraphs": [
+                                    "La Liga observe sa trêve hivernale jusqu'au 2 janvier 2027 (reprise avec Rayo Vallecano – Atlético de Madrid). Après 18 matchs, le FC Barcelone domine nettement avec 51 points (17V, 0N, 1D ; 71-18, +53).",
+                                    "Le Real Madrid suit à huit longueurs (2e, 43 pts, 14V-1N-3D, +33), vainqueur 3-0 au Deportivo La Corogne le 20 décembre, devant l'Atlético de Madrid (3e, 38 pts, 12V-2N-4D, +17), qui a battu le Celta Vigo 2-0 le même jour. Suivent le Real Betis (4e, 31 pts, battu 2-1 par l'Athletic Club le 21 décembre), Séville FC (5e, 29 pts), l'Athletic Club (6e, 27 pts) et Villarreal (7e, 27 pts)."
+                              ]
+                        },
+                        {
+                              "heading": "France : le PSG patron de la L1, le Paris FC surpris en Coupe",
+                              "paragraphs": [
+                                    "La Ligue 1 est aussi en trêve après la 14e journée jusqu'aux 1er–3 janvier 2027 (reprise J15 avec Brest–OM et Lens–PSG). Selon le classement officiel publié par le PSG, Paris mène nettement avec 35 points (11V-2N-1D, +19), après son derby gagné 2-0 contre le Paris FC (Vitinha, Quentin Ndjantou).",
+                                    "L'Olympique de Marseille suit au 2e rang avec 26 points selon ce tableau du PSG, après sa victoire 2-1 à Lyon (doublé d'Amine Gouiri). Derrière, l'écart est infime : Paris FC (3e, 24 pts), Lyon (4e, 23 pts), Monaco (5e, 23 pts, battu 4-2 à Rennes malgré un doublé de Folarin Balogun), Rennes (6e, 23 pts), Lille (7e, 22 pts, battu 2-0 à Lorient) et Lens (10e, 20 pts, vainqueur 2-1 à Nice).",
+                                    "En 32es de finale de Coupe de France (18–20 décembre), le PSG (6-0 contre La Saint-Pierre de Milizac), l'OM (5-0 à Castanet), Monaco (6-0 contre Riviera FC), Rennes (6-0 à Sablé), Lille (3-1 à Valenciennes) et Lens (2-0 contre Reipertswiller) se sont qualifiés, tandis que Lyon a éliminé Nancy aux tirs au but (2-2, 4-1 tab). Seule surprise en haut de tableau : le Paris FC a chuté à domicile face à Sochaux (2-3)."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "NBC Sports (27 décembre 2026)",
+                              "url": "https://www.nbcsports.com/soccer/news/premier-league-table-for-2026-27-season"
+                        },
+                        {
+                              "label": "beIN SPORTS (27 décembre 2026)",
+                              "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/live-blog-crystal-palace-vs-arsenal-premier-league-2026-12-27"
+                        },
+                        {
+                              "label": "Citi Sports Online (27 décembre 2026)",
+                              "url": "https://citisportsonline.com/2026/12/manchester-united-beat-nottingham-forest-to-escape-relegation-zone/"
+                        },
+                        {
+                              "label": "Citi Sports Online (27 décembre 2026)",
+                              "url": "https://citisportsonline.com/2026/12/joao-pedro-hat-trick-fires-chelsea-past-coventry-city/"
+                        },
+                        {
+                              "label": "Great Park Gazette (27 décembre 2026)",
+                              "url": "https://www.greatparkgazette.co.uk/news/newcastle-united-1-2-manchester-city-boxing-day-match-report-2026"
+                        },
+                        {
+                              "label": "LaLiga Update (vérifié 23 décembre 2026)",
+                              "url": "https://laligaupdate.com/laliga-standings/"
+                        },
+                        {
+                              "label": "PSG.FR (20 décembre 2026)",
+                              "url": "https://www.psg.fr/football-masculin/classements"
+                        },
+                        {
+                              "label": "PSG.FR (20 décembre 2026)",
+                              "url": "https://www.psg.fr/content/resultats-des-32es-de-finale-de-coupe-de-france-psg-coupe-de-france-2026-2027"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 (Édition n° 05 du soir de ÇabukÇabuk). Points critiques vérifiés : (1) Crystal Palace–Arsenal est explicitement indiqué comme programmé dimanche soir à 19h00 GMT, sans aucun score inventé. (2) Les trêves hivernales en Espagne (reprise le 2 janvier 2027) et en France (reprise les 1er–3 janvier 2027) sont clairement précisées. (3) Les 26 points de l'OM sont attribués sobrement au « classement officiel publié par le PSG » sans spéculation ni correction arbitraire.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Exactitude chirurgicale des classements, scores, buteurs, trêves Liga/L1, 32es de Coupe de France et respect absolu de la consigne sur Crystal Palace–Arsenal (19h00 GMT, zéro score inventé). Calibre exact (597 mots corps / 750 total). Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : fiabilité temps réel irréprochable (zéro score anticipé sur Crystal Palace–Arsenal, trêves Liga et Ligue 1 transparentes, attribution rigoureuse du tableau PSG.FR) et exactitude vérifiée sur les trois championnats."
+                  }
+            },
+            {
+                  "id": "ed05_p2",
+                  "placement": "POLITIQUE · DÉCRYPTAGE",
+                  "placementShort": "Politique · Décryptage",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Libye : Dbeibah refuse tout partage du pouvoir sans élections",
+                  "chapo": "À Tripoli, lors du 75e anniversaire de l'indépendance de la Libye le 26 décembre, Abdelhamid Dbeibah a opposé une fin de non-recevoir à tout compromis de partage du pouvoir avec le camp rival de l'Est avant des élections. Cette sortie ferme répond aux tractations diplomatiques conduites par Washington tout en relançant la pression autour de la feuille de route onusienne.",
+                  "keyMetric": "75 ans",
+                  "keyMetricLabel": "Indépendance · Accord 4+4 & appel MANUL",
+                  "motsCles": [
+                        "Libye",
+                        "Abdelhamid Dbeibah",
+                        "Saddam Haftar",
+                        "Khalifa Haftar",
+                        "Massad Boulos",
+                        "MANUL",
+                        "élections",
+                        "accord 4+4"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Un non catégorique à Tripoli",
+                              "text": "le Premier ministre du gouvernement reconnu par l'ONU rejette tout partage du pouvoir sans scrutin et réclame une « vraie réunification, sans tromperie »."
+                        },
+                        {
+                              "label": "Le scénario diplomatique américain",
+                              "text": "le conseiller américain Massad Boulos tente depuis plusieurs mois de réunifier les institutions, autour d'un scénario évoqué associant Saddam Haftar et Abdelhamid Dbeibah."
+                        },
+                        {
+                              "label": "La pression de l'ONU",
+                              "text": "le 24 décembre, la MANUL a exhorté les camps rivaux à appliquer l'accord « 4+4 » du 30 août et à organiser des élections reportées depuis décembre 2021."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "À Tripoli, une ligne rouge tracée devant les urnes",
+                              "paragraphs": [
+                                    "Le message choisi pour le 75e anniversaire de l'indépendance libyenne ne laissait aucune ambiguïté. Samedi 26 décembre à Tripoli, le Premier ministre du gouvernement reconnu par l'ONU, Abdelhamid Dbeibah, a fermé la porte à tout projet de partage du pouvoir avec l'administration rivale de l'Est qui ne passerait pas d'abord par des élections.",
+                                    "Devant son auditoire, le chef du gouvernement de Tripoli a multiplié les formules tranchantes pour écarter toute solution négociée entre factions. « Nous n'acceptons pas de solutions alternatives à la démocratie, ni une approche visant à prolonger la transition », a-t-il lancé.",
+                                    "Abdelhamid Dbeibah a précisé ses conditions en insistant sur la légitimité populaire : « Nous n'accepterons pas le partage du pouvoir entre les parties au conflit. (…) Tout accord doit être écrit et accepté par les Libyens. » Exigeant « une vraie réunification, sans tromperie, qui mette fin à la division des institutions », il s'est néanmoins dit prêt à quitter ses fonctions si des « garanties suffisantes d'une transition directe vers des élections » étaient apportées."
+                              ]
+                        },
+                        {
+                              "heading": "L'ombre de Saddam Haftar et des tractations américaines",
+                              "paragraphs": [
+                                    "Cette prise de position intervient dans un pays coupé en deux depuis 2014, dans le sillage de la chute de Mouammar Kadhafi en 2011, où les équilibres internes à l'Est viennent aussi de bouger. Le maréchal Khalifa Haftar vient en effet de céder les rênes de son armée à son fils cadet, Saddam Haftar, confortant la place de ce dernier au cœur du dispositif oriental.",
+                                    "En parallèle, les efforts diplomatiques américains se sont intensifiés. Depuis plusieurs mois, Massad Boulos, conseiller du président américain pour l'Afrique, tente de rapprocher les deux camps afin de réunifier les institutions libyennes.",
+                                    "Dans ce cadre, un scénario évoqué dans les milieux diplomatiques verrait Saddam Haftar accéder à la tête du Conseil présidentiel tandis qu'Abdelhamid Dbeibah resterait Premier ministre. En rejetant publiquement tout partage du pouvoir sans scrutin, le dirigeant de Tripoli adresse ainsi une réponse directe à ce type d'arrangement négocié au sommet, qui prolongerait une architecture de transition sans passage immédiat par les urnes."
+                              ]
+                        },
+                        {
+                              "heading": "L'accord « 4+4 » et le test de la crédibilité électorale",
+                              "paragraphs": [
+                                    "Le discours du 26 décembre entre également en résonance avec la pression renouvelée des Nations unies. Dans un communiqué publié jeudi 24 décembre, la Mission d'appui des Nations Unies en Libye (MANUL) a exhorté toutes les parties à mettre en œuvre l'accord conclu le 30 août par le comité de dialogue « 4+4 » et à organiser des élections présidentielle et législatives inclusives et crédibles.",
+                                    "Reportés sine die depuis décembre 2021, ces scrutins nationaux demeurent le point de blocage central entre l'Est et l'Ouest. Entre la méthode onusienne appuyée sur l'accord « 4+4 », les initiatives américaines visant une réunification institutionnelle et le refus affiché par Tripoli de tout partage négocié sans vote, les agendas peinent à converger.",
+                                    "En conditionnant son propre départ à des garanties solides vers les urnes, Abdelhamid Dbeibah renvoie désormais la balle aux médiateurs internationaux comme au camp de l'Est : sans consensus écrit et vérifiable sur la voie électorale, la division institutionnelle libyenne risque de s'installer encore davantage dans la durée."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Libye : Abdelhamid Dbeibah contre tout partage du pouvoir sans élections » (27 décembre 2026, 16:55)",
+                              "url": "https://fr.apanews.net/security/libye-abdelhamid-dbeibah-contre-tout-partage-du-pouvoir-sans-elections/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk. Points de vigilance déontologique signalés au Rédacteur en chef et au Directeur de publication : 1. Prudence diplomatique sur le scénario Saddam Haftar / Dbeibah : cette hypothèse est strictement attribuée comme « un scénario évoqué dans les milieux diplomatiques », sans la présenter comme un accord officialisé. 2. Exactitude des citations : les quatre citations d'Abdelhamid Dbeibah sont reproduites verbatim en romain entre guillemets français. 3. Équilibre institutionnel Est/Ouest : exposition factuelle des positions de Tripoli, du changement de commandement à l'Est autour de Saddam Haftar, de la médiation de Massad Boulos et de l'appel de la MANUL sur l'accord « 4+4 ».",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Citations verbatim exactes, prudence diplomatique irréprochable sur le scénario Saddam Haftar / Dbeibah et articulation limpide entre Tripoli, l'Est, Washington et la MANUL. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : citations verbatim exactes, équilibre Est/Ouest respecté et prudence diplomatique irréprochable sur le scénario Saddam Haftar / Dbeibah."
+                  }
+            },
+            {
+                  "id": "ed05_t2",
+                  "placement": "TECHNOLOGIE · DÉCRYPTAGE",
+                  "placementShort": "Tech · Décryptage",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Burkina Faso : 40 experts de neuf pays pour une IA souveraine",
+                  "chapo": "Le Burkina Faso structure son pari sur l'intelligence artificielle. Parmi 152 candidatures, le ministère de la Transition digitale a retenu 40 spécialistes résidant dans neuf pays, diaspora comprise, pour bâtir un modèle national d'IA souveraine. Une organisation précise en cinq équipes, qui devra désormais franchir le cap des données, du calcul et de la mise en service.",
+                  "keyMetric": "40 experts",
+                  "keyMetricLabel": "9 pays · 152 candidatures · 5 équipes IA",
+                  "motsCles": [
+                        "Burkina Faso",
+                        "IA souveraine",
+                        "intelligence artificielle",
+                        "diaspora",
+                        "ELITE-IT",
+                        "transition digitale"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Mobilisation internationale",
+                              "text": "40 experts vivant dans neuf pays — dont des membres de la diaspora — ont été sélectionnés sur 152 dossiers par le ministère burkinabè de la Transition digitale."
+                        },
+                        {
+                              "label": "Architecture en cinq équipes",
+                              "text": "VISION, COORDINATION, ALPHA, CORE et BETA se répartissent la stratégie, les données, l'entraînement et les tests avec les 10 équipes DATA du programme ELITE-IT."
+                        },
+                        {
+                              "label": "Un vivier mobilisable",
+                              "text": "les candidats non retenus intègrent un réservoir de compétences pour la feuille de route nationale, alors que budgets et calendrier restent à préciser."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Quarante profils retenus et une architecture en cinq équipes",
+                              "paragraphs": [
+                                    "Pour passer du discours sur la souveraineté numérique à une organisation opérationnelle, le Burkina Faso a choisi de fédérer ses compétences au-delà de ses frontières. Selon une dépêche d'APAnews publiée le 15 décembre 2026, le ministère de la Transition digitale, des Postes et des Communications électroniques a sélectionné 40 spécialistes résidant dans neuf pays — incluant des membres de la diaspora burkinabè — parmi 152 candidatures reçues.",
+                                    "Leur mission : concevoir le futur modèle d'intelligence artificielle souverain du pays. Pour éviter la dispersion, le dispositif repose sur cinq équipes spécialisées aux rôles distincts.",
+                                    "L'équipe VISION est chargée de définir les orientations stratégiques et les besoins prioritaires. L'équipe COORDINATION assure le pilotage d'ensemble et la cohérence avec la feuille de route nationale consacrée à l'intelligence artificielle. L'équipe ALPHA se concentre sur les usages concrets et l'orientation de conception du modèle.",
+                                    "Le cœur technique revient à l'équipe CORE, qui doit constituer les corpus de données — les ensembles structurés de textes et d'informations indispensables pour instruire un algorithme — puis conduire l'adaptation, l'entraînement, l'évaluation et la mise en service. Enfin, l'équipe BETA mène les tests en lien avec les 10 équipes DATA du programme ELITE-IT du ministère, tout en préparant la relève technique de CORE."
+                              ]
+                        },
+                        {
+                              "heading": "Pourquoi le pari d'une IA « conçue par des Burkinabè »",
+                              "paragraphs": [
+                                    "Le ministère résume l'ambition politique et technologique du chantier en une formule directe : « Une IA qui comprend nos réalités, conçue par des Burkinabè, au service de tous les Burkinabè ». Derrière cette déclaration se joue une question très concrète pour de nombreux pays africains : les grands modèles d'intelligence artificielle internationaux sont majoritairement entraînés sur des données extérieures, peu adaptées aux contextes administratifs, économiques ou linguistiques locaux.",
+                                    "En s'appuyant sur des profils répartis dans neuf pays, Ouagadougou cherche à combiner ancrage national et expertise de la diaspora. Le choix d'intégrer les candidats non retenus parmi les 152 dossiers dans un vivier mobilisable pour la feuille de route nationale vise également à ne pas perdre des compétences rares. De même, l'articulation entre l'équipe BETA et les 10 équipes DATA du programme ELITE-IT montre une volonté de transmission interne pour ne pas dépendre d'un seul noyau d'experts."
+                              ]
+                        },
+                        {
+                              "heading": "Et après ? Données, calcul et gouvernance à l'épreuve du réel",
+                              "paragraphs": [
+                                    "Si l'architecture humaine est désormais posée sur le papier, le plus exigeant commence maintenant. L'annonce relayée par APAnews ne précise ni l'enveloppe financière allouée au projet, ni les infrastructures de calcul mobilisées, ni de date cible pour la mise en service d'une première version.",
+                                    "Or, bâtir un modèle d'IA souverain ne dépend pas uniquement de la qualité des spécialistes réunis. La constitution de corpus de données fiables et représentatifs par l'équipe CORE, la coordination à distance entre 40 experts basés dans neuf pays, le passage de relais promis entre BETA et les équipes DATA d'ELITE-IT ainsi que la capacité à livrer des outils réellement utiles aux citoyens constitueront les véritables juges de paix du dispositif en 2027. La gouvernance de ces futurs jeux de données et la pérennité de l'engagement de la diaspora pèseront tout autant que les choix techniques."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Burkina : 40 experts pour développer une IA souveraine » (15 décembre 2026)",
+                              "url": "https://fr.apanews.net/technologies/burkina-40-experts-pour-developper-une-ia-souveraine/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk conformément au brief T2 et à la veille vérifiée. Chiffres et noms d'équipes vérifiés : 40 spécialistes, 9 pays, 152 candidatures, 5 équipes (VISION, COORDINATION, ALPHA, CORE, BETA), 10 équipes DATA du programme ELITE-IT, vivier des non-retenus, citation exacte du ministère en romain avec guillemets français. Vulgarisation de « corpus de données ». Recul analytique respecté (aucun budget ni date de sortie inventés).",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Exactitude complète des chiffres, des 5 équipes, du programme ELITE-IT et de la citation ministérielle, avec une distance critique bienvenue sur les moyens de calcul, budgets et délais non précisés. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude du dispositif en cinq équipes et distance critique pertinente face à l'absence d'enveloppe budgétaire, de capacités de calcul et d'échéance de déploiement."
+                  }
+            },
+            {
+                  "id": "ed05_s3",
+                  "placement": "SPORTS · BRÈVE ENRICHIE",
+                  "placementShort": "Sports · Flash",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Maroc : le Raja renverse le Wydad (3-2) dans un derby clairsemé",
+                  "chapo": "Le Raja de Casablanca a renversé le Wydad (3-2) dans le 141e derby, jeudi 24 décembre 2026 au Complexe Mohammed V, sur un penalty d'Ayoub El Amloud à la 90e+1. Un choc haletant, mais disputé devant des tribunes quasi vides après un boycott.",
+                  "keyMetric": "3-2 (90e+1)",
+                  "keyMetricLabel": "141e derby · Doublé El Amloud · Raja 5e (15 pts)",
+                  "motsCles": [
+                        "Raja Casablanca",
+                        "Wydad Casablanca",
+                        "derby casablancais",
+                        "Botola Pro",
+                        "Ayoub El Amloud",
+                        "Maroc"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Doublé décisif",
+                              "text": "Ayoub El Amloud (8e, puis 90e+1 sur penalty) offre le succès 3-2 au Raja (11e journée de Botola Pro)."
+                        },
+                        {
+                              "label": "Bond au classement",
+                              "text": "le Raja grimpe de la 10e à la 5e place (15 pts en 9 m.), à égalité avec le Wydad (10 m.)."
+                        },
+                        {
+                              "label": "Tribunes quasi vides",
+                              "text": "de nombreux supporters du Raja ont boycotté le match pour protester contre l'absence conjointe des deux publics."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un 141e derby haletant jusqu'à la 90e+1",
+                              "paragraphs": [
+                                    "Sur la pelouse du Complexe Mohammed V de Casablanca, jeudi soir 24 décembre 2026, le 141e derby entre le Raja et le Wydad n'a pas manqué de rebondissements. Pour cette affiche de la 11e journée de Botola Pro, les Verts ont frappé les premiers dès la 8e minute grâce à Ayoub El Amloud.",
+                                    "La réaction du Wydad a été immédiate et tranchante. Silvère Ganvoula a remis les deux équipes à égalité à la 14e minute, avant qu'Aymane El Hassouni ne donne l'avantage aux Rouges à la 23e minute. Mais juste avant la pause, Youness Dahmani a relancé totalement le suspense en égalisant pour le Raja à la 42e minute (2-2).",
+                                    "Il a finalement fallu attendre le temps additionnel pour voir le derby basculer définitivement. À la 90e+1, Ayoub El Amloud a transformé le penalty décisif, signant un doublé et scellant un succès 3-2 arraché sur le fil."
+                              ]
+                        },
+                        {
+                              "heading": "Le Raja bondit à la 5e place dans un stade presque vide",
+                              "paragraphs": [
+                                    "Sur le plan comptable, l'opération est majeure pour le Raja. Grâce à ces trois points, le club casablancais effectue un bond spectaculaire au classement, passant de la 10e à la 5e place avec 15 points en neuf matchs — tout en conservant une rencontre en retard. Il revient ainsi à hauteur du Wydad, qui compte également 15 points, mais en dix matchs disputés.",
+                                    "Reste un contraste saisissant en dehors du terrain. Alors que la rencontre se déroulait uniquement en présence de supporters du Raja, de nombreux partisans des Verts ont choisi de boycotter ce 141e derby pour protester contre l'absence conjointe des deux publics. Résultat : l'un des chocs les plus passionnés du continent s'est joué devant des tribunes quasi vides."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Maroc / Football : le Raja de Casablanca remporte le derby contre le Wydad (3-2) » (24 décembre 2026)",
+                              "url": "https://fr.apanews.net/society/maroc-football-le-raja-de-casablanca-remporte-le-derby-contre-le-wydad-3-2/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 (Édition n° 05 du soir de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 24 décembre 2026. Exactitude vérifiée sur l'ensemble des minutes et buteurs (El Amloud 8e et 90e+1 pen., Ganvoula 14e, El Hassouni 23e, Dahmani 42e), le classement (Raja de 10e à 5e avec 15 pts en 9 m., Wydad 15 pts en 10 m.) et le motif du boycott des tribunes, sans aucune extrapolation d'incidents hors stade.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Exactitude intégrale des minutes, buteurs et classements ; micro-précision dans le 3e point clé (« Tribunes quasi vides »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude complète des buteurs, minutes, classements et contexte du boycott des tribunes, sans extrapolation."
+                  }
+            },
+            {
+                  "id": "ed05_p3",
+                  "placement": "POLITIQUE · BRÈVE ENRICHIE",
+                  "placementShort": "Politique · Flash",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Bénin : trois réformes dès le 1er janvier pour le budget 2027",
+                  "chapo": "À quelques jours de l'exercice 2027, le Bénin prépare l'entrée en vigueur au 1er janvier de trois réformes majeures d'exécution budgétaire. Annoncées par le ministre délégué au Budget Rodrigue S. Chaou, elles associent décentralisation de personnels, suivi numérique des créances fournisseurs et coordination renforcée des administrations.",
+                  "keyMetric": "3 réformes",
+                  "keyMetricLabel": "Entrée en vigueur 1er janv. 2027 · SIGRHP",
+                  "motsCles": [
+                        "Bénin",
+                        "budget 2027",
+                        "Rodrigue S. Chaou",
+                        "collectivités territoriales",
+                        "SIGRHP",
+                        "finances publiques",
+                        "gouvernance"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Gestion locale",
+                              "text": "la gestion administrative et financière de certains personnels, notamment dans la santé et l'éducation, est transférée aux collectivités territoriales."
+                        },
+                        {
+                              "label": "Transparence fournisseurs",
+                              "text": "une plateforme numérique dédiée au suivi des créances de l'État ouvrira dès début 2027."
+                        },
+                        {
+                              "label": "Outils numériques",
+                              "text": "le déploiement du SIGRHP et la digitalisation de la gestion du carburant accompagneront ce virage vers la gestion par résultats."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Décentralisation, créances numériques et dialogue administratif",
+                              "paragraphs": [
+                                    "Le dispositif entrera en vigueur dès le 1er janvier 2027. Selon APAnews ce dimanche 27 décembre 2026, le ministre délégué chargé du Budget, Rodrigue S. Chaou, a détaillé trois réformes structurantes lors d'un atelier de mise au vert des ordonnateurs et responsables de programmes organisé par la Direction générale du Budget.",
+                                    "Le premier axe porte sur le transfert aux collectivités territoriales de la gestion administrative et financière de certains personnels, en particulier dans les secteurs de la santé et de l'éducation. Les autorités assurent que cette bascule s'opérera sans interruption des services publics ni perturbation pour les agents concernés.",
+                                    "Le deuxième chantier vise directement les partenaires économiques de l'État, avec le lancement annoncé dès début 2027 d'une plateforme numérique permettant aux fournisseurs de suivre l'état d'avancement de leurs dossiers de créances. Le troisième axe instaure un dialogue permanent entre responsables de programmes, ministères, agences et sociétés d'État afin de fluidifier l'exécution budgétaire."
+                              ]
+                        },
+                        {
+                              "heading": "SIGRHP, carburant digitalisé et exigence de résultats",
+                              "paragraphs": [
+                                    "Ces trois piliers s'accompagnent de mesures techniques destinées à moderniser le fonctionnement interne de l'administration. Le gouvernement annonce ainsi une refonte du parcours des agents publics à travers le Système intégré de gestion des ressources humaines et de la paie (SIGRHP), doublée d'une digitalisation de la gestion du carburant dans les services de l'État.",
+                                    "Devant les gestionnaires publics réunis pour cet atelier de préparation, Rodrigue S. Chaou a rappelé les exigences fixées pour l'exercice 2027 : maîtrise des dépenses, transparence, reddition des comptes et exemplarité. Selon le ministre, l'exécution budgétaire doit désormais dépasser la simple consommation des crédits pour se mesurer à l'aune des résultats concrets délivrés aux citoyens et aux administrations dès le 1er janvier."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Bénin : trois réformes annoncées pour améliorer l'exécution du budget 2027 » (27 décembre 2026, 09:35)",
+                              "url": "https://fr.apanews.net/governance/benin-trois-reformes-annoncees-pour-ameliorer-lexecution-du-budget-2027/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk. Points de vigilance signalés au Rédacteur en chef et au Directeur de publication : 1. Attribution stricte : les objectifs affichés (absence de perturbation pour les agents, maîtrise des dépenses, exigence de résultats) sont explicitement attribués au ministre délégué Rodrigue S. Chaou et aux autorités. 2. Zéro extrapolation : aucun montant global du budget 2027, nombre d'agents transférés ni coût des outils numériques absents de la dépêche APAnews n'a été ajouté.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Brève claire, sobre, bien attribuée et strictement conforme à la dépêche APAnews (280 mots corps / 401 total). Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : attributions nettes aux autorités, exactitude du calendrier du 1er janvier 2027 et zéro extrapolation budgétaire."
+                  }
+            },
+            {
+                  "id": "ed05_c3",
+                  "placement": "CULTURE · BRÈVE ENRICHIE",
+                  "placementShort": "Culture · Flash",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Égypte : une tombe liée à Ramsès II mise au jour à Saqqarah",
+                  "chapo": "Le gouvernement égyptien a annoncé le 21 décembre 2026 la mise au jour, à Saqqarah, d'un ensemble funéraire qui serait associé au prince héritier Khâemouaset et à sa mère, la reine Isis-Néféret. Saluée au sommet de l'État, la découverte repose encore sur de premières analyses.",
+                  "keyMetric": "Saqqarah",
+                  "keyMetricLabel": "Granit rose · Prince Khâemouaset & Isis-Néféret",
+                  "motsCles": [
+                        "Égypte",
+                        "Saqqarah",
+                        "Ramsès II",
+                        "archéologie",
+                        "Khâemouaset",
+                        "Isis-Néféret",
+                        "patrimoine"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Lieu",
+                              "text": "tombe dégagée à Saqqarah (gouvernorat de Gizeh), à environ 30 km au sud du Caire, dans l'ancienne nécropole de Memphis."
+                        },
+                        {
+                              "label": "Piste royale au conditionnel",
+                              "text": "selon les premières analyses, les sarcophages seraient liés à Khâemouaset, fils de Ramsès II, et à la reine Isis-Néféret."
+                        },
+                        {
+                              "label": "Pièce remarquable",
+                              "text": "un sarcophage princier en granit rose, « coloré à l'intérieur comme à l'extérieur » selon l'égyptologue Hisham al-Leithy."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une découverte saluée au sommet de l'État égyptien",
+                              "paragraphs": [
+                                    "Le site archéologique de Saqqarah continue de retenir l'attention des chercheurs et des autorités égyptiennes. Annoncée lundi 21 décembre 2026 par le gouvernement, la mise au jour d'un nouvel ensemble funéraire au sud du Caire a pris d'emblée une forte portée institutionnelle et patrimoniale pour l'Égypte, comme en témoigne la mobilisation du sommet de l'exécutif lors de sa présentation.",
+                                    "Situé dans le gouvernorat de Gizeh, à environ 30 kilomètres au sud de la capitale, le vaste complexe de Saqqarah correspond à l'ancienne nécropole de Memphis. Présent en conférence de presse pour dévoiler cette annonce, le Premier ministre égyptien Mostafa Madbouly a directement souligné la valeur historique potentielle de la trouvaille : « Cette découverte est d'une importance exceptionnelle en raison de son lien avec la famille royale de Ramsès II »."
+                              ]
+                        },
+                        {
+                              "heading": "Granit rose et prudence des premières analyses",
+                              "paragraphs": [
+                                    "Malgré l'écho politique donné à l'annonce, les spécialistes maintiennent la rigueur et la prudence propres au travail archéologique. Selon les premières analyses présentées par les autorités, la tombe contiendrait des sarcophages associés au prince héritier Khâemouaset — fils de Ramsès II qui n'a jamais accédé au trône — ainsi qu'à sa mère, la reine Isis-Néféret, deuxième épouse du pharaon.",
+                                    "Parmi les pièces déjà décrites figure le sarcophage attribué au prince. L'égyptologue Hisham al-Leithy a mis en avant sa facture singulière en précisant qu'il est façonné en granit rose et « coloré à l'intérieur comme à l'extérieur ». Les études scientifiques à venir devront désormais vérifier, documenter et consolider ces premières attributions, afin de confirmer définitivement l'identité des défunts et la place exacte de cet ensemble funéraire dans l'histoire de la famille royale de Ramsès II comme dans le patrimoine de l'ancienne nécropole de Memphis."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Égypte : découverte d'une tombe liée à la famille de Ramsès II » (22 décembre 2026)",
+                              "url": "https://fr.apanews.net/culture/egypte-decouverte-dune-tombe-liee-a-la-famille-de-ramses-ii/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Annonce gouvernementale le lundi 21 décembre 2026 à Saqqarah (gouvernorat de Gizeh, ~30 km au sud du Caire, ancienne nécropole de Memphis).",
+                              "url": null
+                        },
+                        {
+                              "label": "Prudence scientifique conservée (« selon les premières analyses », conditionnel) sur l'attribution des sarcophages au prince héritier Khâemouaset (fils de Ramsès II n'ayant jamais accédé au trône) et à sa mère la reine Isis-Néféret (deuxième épouse du pharaon).",
+                              "url": null
+                        },
+                        {
+                              "label": "Citations exactes du Premier ministre Mostafa Madbouly et de l'égyptologue Hisham al-Leithy (sarcophage en granit rose « coloré à l'intérieur comme à l'extérieur »). Zéro extrapolation archéologique hors veille.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 pour l'Édition n° 05 du soir de ÇabukÇabuk (C3). Conditionnel scrupuleusement maintenu sur les « premières analyses » et citations exactes formatées en romain avec guillemets français.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Exactitude complète des noms, lieu, citations et prudence scientifique sur les « premières analyses ». Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : prudence scientifique maintenue sur les premières attributions archéologiques et exactitude des citations."
+                  }
+            },
+            {
+                  "id": "ed05_t3",
+                  "placement": "TECHNOLOGIE · BRÈVE ENRICHIE",
+                  "placementShort": "Tech · Flash",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "27 décembre 2026 · Soir",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Sénégal : 3,77 milliards FCFA d'amende contre la Sonatel",
+                  "chapo": "Par la décision n° 2026-017 publiée le 26 décembre, l'ARTP inflige 3,77 milliards de FCFA d'amende à la Sonatel pour un forfait 24 Go commercialisé sans autorisation. L'opérateur dispose de deux mois pour saisir la Cour suprême.",
+                  "keyMetric": "3,77 Md FCFA",
+                  "keyMetricLabel": "Décision ARTP 2026-017 · 0,63 % du CA 2025",
+                  "motsCles": [
+                        "Sénégal",
+                        "ARTP",
+                        "Sonatel",
+                        "Orange",
+                        "Max-It",
+                        "régulation télécoms",
+                        "RESTIC"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Amende",
+                              "text": "3 772 506 132 FCFA (0,63 % du CA 2025 déclaré au Sénégal), versés au Trésor public."
+                        },
+                        {
+                              "label": "Infraction",
+                              "text": "forfait Orange 24 Go à 3 000 FCFA non homologué sur Max-It, WhatsApp et réseaux sociaux (récidive constatée le 25 novembre)."
+                        },
+                        {
+                              "label": "Recours",
+                              "text": "deux mois devant la Cour suprême, sans effet suspensif."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un forfait 24 Go commercialisé sans feu vert réglementaire",
+                              "paragraphs": [
+                                    "Par la décision n° 2026-017 — délibérée le 17 décembre, signée le 21 décembre par son président Yamar Samb et rendue publique samedi 26 décembre 2026 —, l'Autorité de régulation des télécommunications et des postes (ARTP) frappe fort. Selon DNE Africa, le régulateur sanctionne la Sonatel à hauteur de 3 772 506 132 FCFA, soit 0,63 % de son chiffre d'affaires 2025 déclaré au Sénégal, sur un plafond légal de 3 % prévu par le Code des communications électroniques. La somme revient au Trésor public.",
+                                    "En cause : la commercialisation sans autorisation préalable d'un forfait de 24 gigaoctets pour 3 000 FCFA (marque Orange) via l'application Max-It, la chaîne WhatsApp Orange et les réseaux sociaux. Sonatel avait envoyé un simple courriel le 26 octobre resté sans approbation, alors qu'une décision de 2023 précise que le silence ne vaut pas accord.",
+                                    "Des agents assermentés ont constaté l'offre le 28 octobre, puis une récidive le 25 novembre après notification des griefs — circonstance jugée aggravante par l'ARTP, qui s'est appuyée sur une mise en demeure du 15 janvier 2026 valable deux ans. Début novembre, le groupement RESTIC avait déjà émis des réserves sur la pression de ces forfaits 24 Go sur les réseaux."
+                              ]
+                        },
+                        {
+                              "heading": "Recours devant la Cour suprême et précédent de 2016",
+                              "paragraphs": [
+                                    "La Sonatel conserve la possibilité de contester la décision n° 2026-017 dans un délai de deux mois devant la Cour suprême. Ce recours est toutefois non suspensif : il ne bloque pas l'exécution immédiate de l'amende. Ce bras de fer réglementaire rappelle le précédent de 2016, où une sanction initiale de 13,96 milliards de FCFA infligée à l'opérateur avait finalement été ramenée à 1,5 milliard de FCFA après recours administratif."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, article sur la décision ARTP n° 2026-017 sanctionnant la Sonatel au Sénégal (26 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/senegal-sonatel-fine-data-offer/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 27 décembre 2026 pour l'Édition n° 05 (soir) de ÇabukÇabuk conformément au brief T3 et à la veille vérifiée. Exactitude chirurgicale des dates et montants vérifiée : décision n° 2026-017 (17 déc. délibérée, 21 déc. signée Yamar Samb, 26 déc. publiée), 3 772 506 132 FCFA (0,63 % CA 2025, plafond 3 %, Trésor public), 24 Go / 3 000 FCFA via Max-It / WhatsApp / réseaux sociaux, courriel 26 oct., décision 2023, constats 28 oct. et 25 nov., mise en demeure 15 janv. 2026, réserves RESTIC, recours non suspensif de 2 mois devant la Cour suprême, précédent 2016 (13,96 Md ramenés à 1,5 Md FCFA).",
+                        "redacteur": "Relecture et fact-checking complets effectués le 27 décembre 2026 (soir). Exactitude irréprochable sur la décision n° 2026-017, le montant à l'unité près, le rappel de la voie de recours devant la Cour suprême et le précédent de 2016. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 27 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : rigueur juridique et chiffrée exemplaire sur la décision n° 2026-017, mention explicite du droit de recours devant la Cour suprême et mise en perspective avec le précédent de 2016."
+                  }
+            }
+      ]
+},
       ed04: {
       "id": "ed04",
       "number": "Édition n° 04",
@@ -2418,8 +3497,8 @@
       }
     };
 
-    // Editorial 16:9 photos for all 24 articles (Ed. 04, Ed. 03, Ed. 02 & Ed. 01)
-    const ARTICLE_PHOTOS = {"ed04_p1": {"src": "./images/ed04-p1-afrique2026.jpg", "alt": "Citoyens votant dans une enceinte institutionnelle africaine baignée de lumière dorée", "caption": "De Banjul à Rabat et Dakar, quinze pays africains ont illustré en 2026 une profonde recomposition institutionnelle et électorale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c1": {"src": "./images/ed04-c1-weloveya.jpg", "alt": "Scène en plein air du festival afro-urbain WeLovEya au crépuscule à Cotonou devant une foule équipée de bracelets lumineux", "caption": "À Cotonou, la 5e édition de WeLovEya conjugue têtes d'affiche internationales, bracelet RFID cashless et financement des EYA Centers.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s1": {"src": "./images/ed04-s1-zemmama.jpg", "alt": "Alpiniste marocaine en équipement polaire sur une crête enneigée d'Antarctique brandissant une théière berrad", "caption": "Du Kilimandjaro (août 2023) au mont Vinson (14 déc. 2026), Hind Zemmama a conclu son défi des « Sept Sommets » avec le berrad marocain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t1": {"src": "./images/ed04-t1-innovation.jpg", "alt": "Jeunes ingénieurs et chercheuses africains travaillant sur l'optique, la robotique et la télémétrie satellitaire en laboratoire", "caption": "IA open source en darija au Maroc, UniPod et spatial au Sénégal, académie d'ingénieurs au Burkina : la carte 2026 de l'innovation africaine.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p2": {"src": "./images/ed04-p2-zambie.jpg", "alt": "Bâtiment de l'Assemblée nationale de Zambie à Lusaka au lever du jour", "caption": "À Lusaka, la motion parlementaire sur la limitation des mandats ravive un vif débat institutionnel à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c2": {"src": "./images/ed04-c2-african1.jpg", "alt": "Studio de radiodiffusion africain moderne avec console de mixage et animateur préparant son conducteur", "caption": "Après le transfert des 52 % libyens voté au Caire le 21 décembre, Libreville retrouve le contrôle majoritaire de la radio historique lancée en 1981.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s2": {"src": "./images/ed04-s2-alahly.jpg", "alt": "Grand stade de football au Caire éclairé de nuit sous les projecteurs avant un match de coupe", "caption": "Le retrait d'Al Ahly expose les zones d'ombre d'une Supercoupe d'Égypte encore sans date, ni pays hôte confirmé, ni règlement financier.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t2": {"src": "./images/ed04-t2-burkina-ethiopie.jpg", "alt": "Ingénieurs mécaniques africains examinant une machine-outil à commande numérique CNC en atelier industriel", "caption": "Entre la SOPAMIB et Bejai Ethio Engineering, Ouagadougou et Addis-Abeba posent les bases d'un transfert technologique Sud-Sud.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p3": {"src": "./images/ed04-p3-haiti.jpg", "alt": "Militaires ouest-africains en formation disciplinée sur le tarmac d'une base aérienne à l'aube devant un avion de transport", "caption": "Après neuf mois de préparation opérationnelle, les Forces armées ivoiriennes engagent leur premier déploiement hors du continent africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c3": {"src": "./images/ed04-c3-soninke.jpg", "alt": "Jeunes délégués maliens et ouest-africains échangeant lors d'un congrès culturel à Bamako", "caption": "Réunie à Bamako les 26 et 27 décembre, la jeunesse soninké articule patrimoine du Wagadou et investissement productif de la diaspora.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s3": {"src": "./images/ed04-s3-munyai.jpg", "alt": "Starting-blocks vides dans le virage d'une piste d'athlétisme à Pretoria au soleil couchant", "caption": "Disparu le 24 décembre à 28 ans, Clarence Munyai laisse un record national du 200 m toujours inégalé depuis 2018.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t3": {"src": "./images/ed04-t3-libye-cyber.jpg", "alt": "Centre d'opérations de cybersécurité télécoms avec écrans de surveillance réseau et baies serveurs", "caption": "La cyberattaque du 19 décembre contre les serveurs de la LTT a perturbé l'accès à plusieurs sites gouvernementaux libyens.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
+    // Editorial 16:9 photos for all 36 articles (Ed. 05 to Ed. 01)
+    const ARTICLE_PHOTOS = {"ed05_c1": {"src": "./images/ed05-c1-yaounde.jpg", "alt": "Abords silencieux et éclairés d'un stade de Yaoundé au crépuscule", "caption": "Devant le stade militaire de Ngoa-Ekellé à Yaoundé, la bousculade de samedi soir relance le débat sur la sécurité des grands rassemblements.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s1": {"src": "./images/ed05-s1-africains-europe.jpg", "alt": "Attaquant international africain célébrant un but sous les projecteurs d'un stade anglais lors du Boxing Day", "caption": "Nicolas Jackson (10e but en Premier League), Noah Sadiki et Noussair Mazraoui ont marqué de leur empreinte ce week-end de Boxing Day.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p1": {"src": "./images/ed05-p1-alger.jpg", "alt": "Table ronde diplomatique tripartite réunissant des délégations africaines à Alger", "caption": "À Alger, Ahmed Attaf, Ahmed Kogri et Bakary Yaou Sangaré ont rouvert un canal de dialogue sans annonce d'accord opérationnel.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c2": {"src": "./images/ed05-c2-nollywood.jpg", "alt": "Actrice et productrice nigériane visionnant un retour caméra sur un plateau de tournage à Lagos", "caption": "Mis en ligne gratuitement le 25 décembre sur Bimbo Ademoye TV, A Child Called Stay confirme la bascule directe de Nollywood sur YouTube.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t1": {"src": "./images/ed05-t1-mpesa-kenya.jpg", "alt": "Smartphone de paiement mobile posé à côté d'une rangée de cartes SIM et d'un poste d'analyse cyber à Nairobi", "caption": "L'enquête de la DCI kényane met en lumière la vulnérabilité des short codes d'entreprise et la responsabilité légale attachée à chaque carte SIM.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s2": {"src": "./images/ed05-s2-europe-clubs.jpg", "alt": "Vue panoramique d'un grand stade européen illuminé un soir d'hiver avant le coup d'envoi", "caption": "Course relancée en Angleterre avant Crystal Palace–Arsenal dimanche soir, trêves hivernales dominées par le FC Barcelone et le PSG.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p2": {"src": "./images/ed05-p2-libye.jpg", "alt": "Pupitre officiel face à la baie de Tripoli au crépuscule devant des caméras de presse", "caption": "À Tripoli, Abdelhamid Dbeibah oppose une fin de non-recevoir aux scénarios de partage du pouvoir sans élections face à l'Est.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t2": {"src": "./images/ed05-t2-burkina-ia.jpg", "alt": "Ingénieurs et chercheuses burkinabè collaborant autour de schémas de réseaux neuronaux à Ouagadougou", "caption": "Structurée en cinq équipes (VISION, COORDINATION, ALPHA, CORE, BETA), la task force burkinabè associe diaspora et programme ELITE-IT.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s3": {"src": "./images/ed05-s3-derby-casa.jpg", "alt": "Duel nocturne entre joueurs en vert et en rouge dans un grand stade casablancais aux tribunes clairsemées", "caption": "Sur un penalty d'Ayoub El Amloud dans le temps additionnel, le Raja remporte le 141e derby devant des tribunes largement boycottées.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p3": {"src": "./images/ed05-p3-benin.jpg", "alt": "Analystes budgétaires béninois examinant des tableaux de suivi financier dans un ministère moderne", "caption": "Transfert de gestion de personnels, suivi numérique des créances fournisseurs et dialogue budgétaire permanent dès janvier 2027.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c3": {"src": "./images/ed05-c3-saqqarah.jpg", "alt": "Chantier archéologique de Saqqarah en Égypte révélant un sarcophage en granit rose près de la pyramide à degrés", "caption": "À 30 km au sud du Caire, les premières analyses relient cet ensemble funéraire au fils de Ramsès II et à la reine Isis-Néféret.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t3": {"src": "./images/ed05-t3-sonatel-dakar.jpg", "alt": "Skyline moderne du Plateau à Dakar et pylône télécoms au coucher du soleil", "caption": "L'ARTP sanctionne la commercialisation sans autorisation d'un forfait 24 Go / 3 000 FCFA sur Max-It ; recours possible sous deux mois.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p1": {"src": "./images/ed04-p1-afrique2026.jpg", "alt": "Citoyens votant dans une enceinte institutionnelle africaine baignée de lumière dorée", "caption": "De Banjul à Rabat et Dakar, quinze pays africains ont illustré en 2026 une profonde recomposition institutionnelle et électorale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c1": {"src": "./images/ed04-c1-weloveya.jpg", "alt": "Scène en plein air du festival afro-urbain WeLovEya au crépuscule à Cotonou devant une foule équipée de bracelets lumineux", "caption": "À Cotonou, la 5e édition de WeLovEya conjugue têtes d'affiche internationales, bracelet RFID cashless et financement des EYA Centers.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s1": {"src": "./images/ed04-s1-zemmama.jpg", "alt": "Alpiniste marocaine en équipement polaire sur une crête enneigée d'Antarctique brandissant une théière berrad", "caption": "Du Kilimandjaro (août 2023) au mont Vinson (14 déc. 2026), Hind Zemmama a conclu son défi des « Sept Sommets » avec le berrad marocain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t1": {"src": "./images/ed04-t1-innovation.jpg", "alt": "Jeunes ingénieurs et chercheuses africains travaillant sur l'optique, la robotique et la télémétrie satellitaire en laboratoire", "caption": "IA open source en darija au Maroc, UniPod et spatial au Sénégal, académie d'ingénieurs au Burkina : la carte 2026 de l'innovation africaine.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p2": {"src": "./images/ed04-p2-zambie.jpg", "alt": "Bâtiment de l'Assemblée nationale de Zambie à Lusaka au lever du jour", "caption": "À Lusaka, la motion parlementaire sur la limitation des mandats ravive un vif débat institutionnel à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c2": {"src": "./images/ed04-c2-african1.jpg", "alt": "Studio de radiodiffusion africain moderne avec console de mixage et animateur préparant son conducteur", "caption": "Après le transfert des 52 % libyens voté au Caire le 21 décembre, Libreville retrouve le contrôle majoritaire de la radio historique lancée en 1981.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s2": {"src": "./images/ed04-s2-alahly.jpg", "alt": "Grand stade de football au Caire éclairé de nuit sous les projecteurs avant un match de coupe", "caption": "Le retrait d'Al Ahly expose les zones d'ombre d'une Supercoupe d'Égypte encore sans date, ni pays hôte confirmé, ni règlement financier.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t2": {"src": "./images/ed04-t2-burkina-ethiopie.jpg", "alt": "Ingénieurs mécaniques africains examinant une machine-outil à commande numérique CNC en atelier industriel", "caption": "Entre la SOPAMIB et Bejai Ethio Engineering, Ouagadougou et Addis-Abeba posent les bases d'un transfert technologique Sud-Sud.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p3": {"src": "./images/ed04-p3-haiti.jpg", "alt": "Militaires ouest-africains en formation disciplinée sur le tarmac d'une base aérienne à l'aube devant un avion de transport", "caption": "Après neuf mois de préparation opérationnelle, les Forces armées ivoiriennes engagent leur premier déploiement hors du continent africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c3": {"src": "./images/ed04-c3-soninke.jpg", "alt": "Jeunes délégués maliens et ouest-africains échangeant lors d'un congrès culturel à Bamako", "caption": "Réunie à Bamako les 26 et 27 décembre, la jeunesse soninké articule patrimoine du Wagadou et investissement productif de la diaspora.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s3": {"src": "./images/ed04-s3-munyai.jpg", "alt": "Starting-blocks vides dans le virage d'une piste d'athlétisme à Pretoria au soleil couchant", "caption": "Disparu le 24 décembre à 28 ans, Clarence Munyai laisse un record national du 200 m toujours inégalé depuis 2018.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t3": {"src": "./images/ed04-t3-libye-cyber.jpg", "alt": "Centre d'opérations de cybersécurité télécoms avec écrans de surveillance réseau et baies serveurs", "caption": "La cyberattaque du 19 décembre contre les serveurs de la LTT a perturbé l'accès à plusieurs sites gouvernementaux libyens.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
 
     function renderEditorialArt(articleId, mode = "card") {
       const photo = ARTICLE_PHOTOS[articleId];
@@ -2452,6 +3531,153 @@
     }
 
     const DATA_SPOTLIGHTS = {
+      // Edition 05 spotlights
+      ed05_europe_clubs: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-mono font-bold text-[var(--primary)]">ANGLETERRE · PL J17 (ACTIF)</span>
+              <span class="text-xs text-[var(--muted-foreground)]">26–27 déc.</span>
+            </div>
+            <ul class="space-y-1.5 text-xs">
+              <li class="flex justify-between"><span><strong>1. Arsenal</strong> (16 m. · Palace 19h GMT)</span><span class="font-mono font-bold">37 pts</span></li>
+              <li class="flex justify-between"><span><strong>2. Man City</strong> (2-1 à Newcastle)</span><span class="font-mono font-bold">34 pts</span></li>
+              <li class="flex justify-between"><span><strong>3. Brighton</strong> (4-0 à Fulham)</span><span class="font-mono">33 pts</span></li>
+              <li class="flex justify-between"><span><strong>4. Liverpool</strong> (1-1 à Hull City)</span><span class="font-mono">30 pts</span></li>
+              <li class="flex justify-between"><span><strong>5. Aston Villa</strong> (2-0 vs Leeds)</span><span class="font-mono">28 pts</span></li>
+              <li class="flex justify-between"><span><strong>8. Chelsea</strong> (3-1 à Coventry, João Pedro ×3)</span><span class="font-mono">26 pts</span></li>
+              <li class="flex justify-between"><span><strong>17. Man United</strong> (2-0 vs Forest, hors zone rouge)</span><span class="font-mono">14 pts</span></li>
+            </ul>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-mono font-bold text-[var(--chart-2)]">ESPAGNE · LA LIGA (TRÊVE)</span>
+              <span class="text-xs text-[var(--muted-foreground)]">Reprise 2 janv.</span>
+            </div>
+            <ul class="space-y-1.5 text-xs">
+              <li class="flex justify-between"><span><strong>1. FC Barcelone</strong> (18 m. · +53)</span><span class="font-mono font-bold">51 pts</span></li>
+              <li class="flex justify-between"><span><strong>2. Real Madrid</strong> (3-0 à La Corogne)</span><span class="font-mono font-bold">43 pts</span></li>
+              <li class="flex justify-between"><span><strong>3. Atlético Madrid</strong> (2-0 au Celta)</span><span class="font-mono">38 pts</span></li>
+              <li class="flex justify-between"><span><strong>4. Real Betis</strong> (17 m.)</span><span class="font-mono">31 pts</span></li>
+              <li class="flex justify-between"><span><strong>5. Séville FC</strong> (17 m.)</span><span class="font-mono">29 pts</span></li>
+              <li class="flex justify-between"><span><strong>6. Athletic Club</strong> (2-1 vs Betis)</span><span class="font-mono">27 pts</span></li>
+            </ul>
+            <p class="text-xs text-[var(--muted-foreground)] mt-2.5 pt-2 border-t border-[var(--card-border)]">172 matchs disputés avant la pause de Noël.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-mono font-bold text-[var(--chart-3)]">FRANCE · L1 (J14) &amp; COUPE</span>
+              <span class="text-xs text-[var(--muted-foreground)]">Reprise 1–3 janv.</span>
+            </div>
+            <ul class="space-y-1.5 text-xs">
+              <li class="flex justify-between"><span><strong>1. Paris SG</strong> (CdF : 6-0 vs Milizac)</span><span class="font-mono font-bold">35 pts</span></li>
+              <li class="flex justify-between"><span><strong>2. OM</strong> (2-1 à Lyon · CdF : 5-0)</span><span class="font-mono font-bold">26 pts*</span></li>
+              <li class="flex justify-between"><span><strong>3. Paris FC</strong> (CdF : éliminé 2-3 Sochaux)</span><span class="font-mono">24 pts</span></li>
+              <li class="flex justify-between"><span><strong>4. OL</strong> (CdF : qualifié tab vs Nancy)</span><span class="font-mono">23 pts</span></li>
+              <li class="flex justify-between"><span><strong>5. AS Monaco</strong> (CdF : 6-0 vs Riviera)</span><span class="font-mono">23 pts</span></li>
+              <li class="flex justify-between"><span><strong>6. Rennes</strong> (4-2 vs Monaco · CdF : 6-0)</span><span class="font-mono">23 pts</span></li>
+            </ul>
+            <p class="text-xs text-[var(--muted-foreground)] mt-2.5 pt-2 border-t border-[var(--card-border)]">*Classement officiel publié sur PSG.FR après J14.</p>
+          </div>
+        </div>
+      `,
+      ed05_africains_boxing: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">SÉNÉGAL · ASTON VILLA</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">10e but PL</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Nicolas Jackson</strong> ouvre le score contre Leeds (2-0) ; Villa 5e, invaincu depuis 13 matchs.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">RD CONGO · SUNDERLAND</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Frappe 70e</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Noah Sadiki</strong> trompe Jordan Pickford à distance lors de la victoire 2-0 sur le terrain d'Everton.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MAROC · MAN UNITED</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1er clean sheet</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Noussair Mazraoui</strong> sauve sur sa ligne devant Gibbs-White lors de MU 2-0 Forest (17e, hors zone rouge).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">NIGERIA · HULL / IPSWICH</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Ajayi &amp; Aluko</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Semi Ajayi</strong> tient Liverpool (1-1) ; <strong>Sone Aluko</strong> stoppe 4 défaites d'Ipswich (0-0) ; revers 0-4 pour Iwobi &amp; Bassey.</p>
+          </div>
+        </div>
+      `,
+      ed05_nollywood_youtube: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 490 210" class="w-full min-w-[320px] h-auto" role="img" aria-label="Comparatif des vues YouTube des films de Bimbo Ademoye">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">BIMBO ADEMOYE TV · VUES YOUTUBE (EN MILLIONS)</text>
+
+              <text x="0" y="54" fill="var(--muted-foreground)" font-size="12">Where Love Lives (1 an)</text>
+              <rect x="175" y="40" width="240" height="20" rx="4" fill="var(--chart-2)" opacity="0.8" />
+              <text x="424" y="54" fill="var(--foreground)" font-size="12" font-weight="600">26,0 M</text>
+
+              <text x="0" y="92" fill="var(--muted-foreground)" font-size="12">Sibe (5 mois)</text>
+              <rect x="175" y="78" width="212" height="20" rx="4" fill="var(--chart-3)" opacity="0.8" />
+              <text x="396" y="92" fill="var(--foreground)" font-size="12" font-weight="600">23,0 M</text>
+
+              <text x="0" y="130" fill="var(--muted-foreground)" font-size="12">Mirrors &amp; Reflections (8 m.)</text>
+              <rect x="175" y="116" width="157" height="20" rx="4" fill="var(--border)" />
+              <text x="341" y="130" fill="var(--foreground)" font-size="12" font-weight="600">17,0 M</text>
+
+              <text x="0" y="168" fill="var(--foreground)" font-size="12" font-weight="700">A Child Called Stay (47 h !)</text>
+              <rect x="175" y="154" width="147" height="20" rx="4" fill="var(--primary)" />
+              <text x="331" y="168" fill="var(--foreground)" font-size="12" font-weight="700">15,97 M</text>
+
+              <text x="0" y="200" fill="var(--muted-foreground)" font-size="12">Source : DNE Africa · Relevé public YouTube dimanche 27 déc. 2026 à 11h44 GMT</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Premières 24 h</div>
+              <div class="font-editorial text-2xl font-bold mt-1">7,0 M</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">En 23 h 58 (record perso)</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Samedi 22h22 GMT</div>
+              <div class="font-editorial text-2xl font-bold mt-1">&gt; 11,5 M</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">+4 M ajoutés en 13 h</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Durée &amp; accès</div>
+              <div class="font-editorial text-lg font-bold mt-1">2 h 33 · Gratuit</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Présenté par A3 Studios</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Limite clé</div>
+              <div class="font-editorial text-lg font-bold mt-1">≠ Box-office</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Revenus &amp; rétention non publiés</div>
+            </div>
+          </div>
+        </div>
+      `,
+      ed05_cyber_tech: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">KENYA · ENQUÊTE DCI</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">91,82 M KSh</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Vol présumé via short codes M-Pesa vers &gt;200 lignes ; <strong>41 SIM tiers saisies</strong> ; code citoyen <code>*106#</code>.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">BURKINA · IA SOUVERAINE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">40 / 152</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Experts de <strong>9 pays</strong> répartis en 5 équipes (VISION, COORDINATION, ALPHA, CORE, BETA + 10 DATA ELITE-IT).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">SÉNÉGAL · ARTP 2026-017</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">3,77 Md FCFA</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Amende contre la <strong>Sonatel</strong> (0,63 % CA 2025) pour forfait 24 Go / 3 000 FCFA non homologué sur Max-It.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">BÉNIN · BUDGET 2027</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1er janv. 2027</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Portail numérique de suivi des créances fournisseurs, SIGRHP et décentralisation de personnels santé/éducation.</p>
+          </div>
+        </div>
+      `,
       // Edition 04 spotlights
       ed04_zemmama: () => `
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
@@ -2920,11 +4146,11 @@
     const EDITION_ORDER = Object.keys(EDITIONS);
 
     let state = {
-      activeEditionId: "ed04",
-      activeArticleEditionId: "ed04",
+      activeEditionId: "ed05",
+      activeArticleEditionId: "ed05",
       activeSection: "all",
       activeArticleId: null,
-      activeChart: "ed04_zemmama",
+      activeChart: "ed05_europe_clubs",
       searchQuery: "",
       readerFontScale: 1.0
     };
@@ -3753,7 +4979,7 @@
     });
 
 
-    const PODCASTS = {"ed04": {"title": "Le Flash Audio — Édition n° 04 (27 déc. · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-04-2026-12-27.mp3", "duration": 87.86, "src": "./podcasts/cabukcabuk-edition-04-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 9.39}, {"id": "actu2", "label": "2. Culture (3)", "time": 29.05}, {"id": "actu3", "label": "3. Sports (3)", "time": 46.21}, {"id": "actu4", "label": "4. Tech (3)", "time": 63.29}]}, "ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
+    const PODCASTS = {"ed05": {"title": "Le Flash Audio — Édition n° 05 (27 déc. soir · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy (+0 %) · Habillage & jingles", "filename": "cabukcabuk-edition-05-2026-12-27.mp3", "duration": 87.96, "src": "./podcasts/cabukcabuk-edition-05-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Culture (3)", "time": 8.92}, {"id": "actu2", "label": "2. Sports (3)", "time": 26.5}, {"id": "actu3", "label": "3. Politique (3)", "time": 51.8}, {"id": "actu4", "label": "4. Tech (3)", "time": 65.91}]}, "ed04": {"title": "Le Flash Audio — Édition n° 04 (27 déc. · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-04-2026-12-27.mp3", "duration": 87.86, "src": "./podcasts/cabukcabuk-edition-04-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 9.39}, {"id": "actu2", "label": "2. Culture (3)", "time": 29.05}, {"id": "actu3", "label": "3. Sports (3)", "time": 46.21}, {"id": "actu4", "label": "4. Tech (3)", "time": 63.29}]}, "ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
 
     const podAudio = document.getElementById("pod-audio");
     const podPlayBtn = document.getElementById("pod-play-btn");
