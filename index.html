@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ÇabukÇabuk — Édition n° 05 · Dimanche 27 décembre 2026 (Soir)</title>
-  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 05 du soir (dimanche 27 décembre 2026, 12 articles, spécial Sports Europe & Afrique), archives Éditions n° 04 à n° 01, infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
+  <title>ÇabukÇabuk — Édition n° 06 · Lundi 28 décembre 2026 (Matinée)</title>
+  <meta name="description" content="ÇabukÇabuk, média digital moderne et dynamique : Édition n° 06 de la matinée (lundi 28 décembre 2026, 12 articles PAD), archives Éditions n° 05 à n° 01 (48 articles), infographies et menu par rubriques et flashs podcasts HD (jusqu'à 1 min 30)." />
   <script src="https://cdn.tailwindcss.com"></script>
   <style>
     :root {
@@ -124,6 +124,14 @@
         <div class="flex items-center gap-2 min-w-0">
           <div class="inline-flex items-center rounded-md border border-[var(--border)] bg-[var(--card)] p-0.5" role="group" aria-label="Choisir l'édition">
             <button
+              id="btn-ed-06"
+              type="button"
+              data-edition="ed06"
+              class="edition-btn px-2 py-0.5 rounded text-xs cursor-pointer transition-colors"
+            >
+              Éd. n° 06 · 28 déc. mat.
+            </button>
+            <button
               id="btn-ed-05"
               type="button"
               data-edition="ed05"
@@ -164,7 +172,7 @@
               Éd. n° 01 · 24 déc.
             </button>
           </div>
-          <span id="header-date-label" class="hidden sm:inline truncate">Dimanche 27 décembre 2026 (Soir)</span>
+          <span id="header-date-label" class="hidden sm:inline truncate">Lundi 28 décembre 2026 (Matinée)</span>
         </div>
 
         <div class="flex items-center gap-2 shrink-0">
@@ -195,7 +203,7 @@
               Çabuk<span class="text-[var(--primary)]">Çabuk</span>
             </span>
             <span id="masthead-badge" class="text-xs font-mono uppercase tracking-widest px-1.5 py-0.5 rounded bg-[var(--secondary)] text-[var(--secondary-foreground)]">
-              Éd. 05 · PAD
+              Éd. 06 · PAD
             </span>
           </div>
           <p class="mt-1 text-xs sm:text-sm text-[var(--muted-foreground)]">
@@ -250,7 +258,7 @@
       <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-[var(--card-border)] text-xs">
         <div class="flex items-center gap-2 min-w-0">
           <span id="thread-edition-pill" class="font-mono uppercase tracking-wider font-semibold px-2 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] shrink-0">
-            Édition n° 05
+            Édition n° 06
           </span>
           <span id="thread-theme-text" class="text-[var(--muted-foreground)] truncate"></span>
         </div>
@@ -497,6 +505,1041 @@
 
   <script>
     const EDITIONS = {
+      ed06: {
+      "id": "ed06",
+      "number": "Édition n° 06",
+      "badge": "Éd. 06 · PAD",
+      "dateLong": "Lundi 28 décembre 2026 (Matinée)",
+      "dateShort": "28/12 mat.",
+      "filConducteur": "Lignes rouges et nouvelles frontières : de Gallabat à Bamako, de Lagos à Rabat",
+      "edito": {
+            "titre": "Des frontières brûlantes aux nouveaux territoires de souveraineté",
+            "excerpt": "Une Info sur la crise Soudan–Éthiopie portée au Conseil de sécurité de l'ONU, Co-Une Magazine sur l'année historique du football féminin africain, 15e Rencontres de Bamako et dossier 54gene : 12 articles validés au PAD.",
+            "paragraphs": [
+                  "Cette <strong>Édition n° 06 du lundi 28 décembre 2026 (Matinée)</strong> s'ouvre sur une alerte diplomatique majeure dans la Corne de l'Afrique. À quelques heures de la réunion du Conseil de sécurité de l'ONU, la crise entre Khartoum et Addis-Abeba autour du poste-frontière de Gallabat fait craindre une régionalisation de la guerre soudanaise. En <strong>Une Info</strong>, notre dossier s'astreint à une discipline de fer : rapporter l'escalade sans l'amplifier, souligner que les accusations réciproques ne sont pas vérifiées de manière indépendante, et relever avec précision les ultimes espaces de retenue — de l'absence de rupture diplomatique formelle à la prudence nominative du Caire, de Washington et de l'Union africaine.",
+                  "En <strong>Co-Une Magazine</strong>, le bilan 2026 du football féminin africain rappelle qu'au-delà des tensions géopolitiques, le continent repousse ses propres frontières : sacre inaugural du Cameroun dans une CAN féminine élargie à 16 équipes, premier titre mondial U-17 africain décroché par le Nigéria et dynastie historique de l'AS FAR avant le Mondial 2027 au Brésil.",
+                  "Enfin, nos deux autres grands formats explorent deux fronts décisifs de souveraineté contemporaine : à Bamako, la 15e Biennale africaine de la photographie défend la vérité de l'archive humaine face à l'intelligence artificielle générative ; à Lagos, l'épilogue judiciaire de 54gene pose la question vertigineuse du contrôle de l'ADN de 100 000 Africains — traitée avec une attribution stricte des versions en litige. De la Côte d'Ivoire à l'Égypte, d'Istanbul à Accra, bonne lecture matinale sur <strong>ÇabukÇabuk</strong>."
+            ]
+      },
+      "defaultChart": "ed06_foot_feminin",
+      "charts": [
+            {
+                  "id": "ed06_foot_feminin",
+                  "label": "Football féminin 2026"
+            },
+            {
+                  "id": "ed06_corne_afrique",
+                  "label": "Tensions & Diplomatie"
+            },
+            {
+                  "id": "ed06_culture_bamako",
+                  "label": "Bamako & Scènes"
+            },
+            {
+                  "id": "ed06_tech_souverainete",
+                  "label": "Tech & Souveraineté"
+            }
+      ],
+      "articles": [
+            {
+                  "id": "ed06_p1",
+                  "placement": "À LA UNE · INFO MATIN",
+                  "placementShort": "Une · Dossier",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Soudan–Éthiopie : Gallabat fermé, la crise portée devant l'ONU",
+                  "chapo": "La guerre au Soudan franchit un seuil régional critique à quelques heures de la réunion du Conseil de sécurité de l'ONU, convoquée ce lundi 28 décembre 2026 à la demande de Khartoum. Après les combats du 25 décembre autour de Gallabat, le Soudan a déclaré l'Éthiopie « État agresseur », fermé leur principal poste-frontière et rappelé son ambassadeur, provoquant un démenti catégorique d'Addis-Abeba, une mise en garde de l'Égypte et un appel urgent de l'Union africaine.",
+                  "keyMetric": "Gallabat fermé",
+                  "keyMetricLabel": "Conseil de sécurité ONU 28 déc. · > 6 000 déplacés",
+                  "motsCles": [
+                        "Soudan",
+                        "Éthiopie",
+                        "Gallabat",
+                        "Conseil de sécurité ONU",
+                        "Abdel Fattah al-Burhan",
+                        "Abiy Ahmed",
+                        "Égypte",
+                        "Union africaine",
+                        "FSR",
+                        "Corne de l'Afrique"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Escalade diplomatique à Khartoum",
+                              "text": "le Soudan qualifie l'Éthiopie d'« État agresseur », ferme le poste de Gallabat-Metema et rappelle son ambassadeur pour consultations, sans toutefois rompre officiellement les relations diplomatiques."
+                        },
+                        {
+                              "label": "Accusations non vérifiées",
+                              "text": "Khartoum accuse Addis-Abeba d'avoir laissé les FSR utiliser son territoire ; l'Éthiopie rejette catégoriquement ces allégations et accuse en retour l'armée soudanaise, sans vérification indépendante des deux versions."
+                        },
+                        {
+                              "label": "Alerte régionale et réunion à l'ONU",
+                              "text": "l'Égypte met en garde contre toute agression externe, six pays appellent au respect des frontières et l'Union africaine réclame ce lundi matin une cessation immédiate des hostilités."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Khartoum hausse le ton : « État agresseur », rappel et fermeture de Gallabat",
+                              "paragraphs": [
+                                    "En l'espace de quarante-huit heures, un accrochage frontalier a fait basculer les relations entre Khartoum et Addis-Abeba dans leur séquence la plus tendue depuis le début de la guerre soudanaise. Dimanche 27 décembre 2026, le Conseil de sécurité et de défense soudanais, réuni au palais républicain sous la présidence du chef de l'armée et du Conseil de souveraineté de transition, Abdel Fattah al-Burhan, a franchi une étape politique lourde en déclarant l'Éthiopie « État agresseur ».",
+                                    "Le communiqué officiel, lu par le ministre de la Défense Hassan Daoud Kabroun, a aussitôt été suivi d'annonces diplomatiques et sécuritaires majeures. Entouré des ministres de la Défense et de l'Information, Khaled al-Aiser, le chef de la diplomatie soudanaise, Mohieldin Salem, a annoncé le rappel de l'ambassadeur du Soudan à Addis-Abeba pour consultations. Khartoum a toutefois pris soin de ne pas décréter de rupture officielle des relations diplomatiques, maintenant un ultime fil de communication.",
+                                    "Dans le même mouvement, les autorités soudanaises ont décidé la fermeture à l'échelle nationale du poste-frontière de Gallabat-Metema, axe commercial et humain stratégique entre les deux voisins, déjà fermé au niveau de l'État frontalier de Gedaref dès le 25 décembre.",
+                                    "Sur le terrain multilatéral, le Soudan a engagé une offensive tous azimuts. Khartoum a saisi le Conseil de sécurité des Nations unies, l'Union africaine (UA), l'Autorité intergouvernementale pour le développement (IGAD) et l'Organisation de la coopération islamique (OCI). Plus sensible encore sur le plan continental, les autorités soudanaises remettent désormais publiquement en cause le statut d'Addis-Abeba comme siège de l'Union africaine."
+                              ]
+                        },
+                        {
+                              "heading": "Accusations croisées autour de Gallabat et démenti catégorique d'Addis-Abeba",
+                              "paragraphs": [
+                                    "À l'origine de cette brusque montée de tension figurent les combats survenus le 25 décembre dans la zone de Gallabat, dans l'État de Gedaref. Sur le plan humanitaire, l'impact a été immédiat : selon les données de l'agence onusienne pour les migrations (OIM), relayées par Radio Tamazuj, plus de 6 000 personnes ont déjà été déplacées par les affrontements autour de cette localité frontalière.",
+                                    "Les autorités soudanaises accusent l'Éthiopie d'avoir permis aux Forces de soutien rapide (FSR) d'utiliser son territoire, ses camps et ses aéroports pour mener l'attaque du 25 décembre. Si les ministres soudanais affirment détenir des preuves à l'appui de leurs accusations, aucun élément matériel n'a été rendu public à ce stade.",
+                                    "La riposte d'Addis-Abeba a été tout aussi catégorique. Dès le 26 décembre, le ministère éthiopien des Affaires étrangères a déclaré « rejeter catégoriquement toute tentative d'attribuer les actions des FSR à l'État éthiopien ». Tout en appelant à un cessez-le-feu immédiat, la diplomatie éthiopienne a renvoyé l'accusation vers Khartoum, reprochant en retour à l'armée soudanaise de soutenir des groupes armés hostiles à l'Éthiopie.",
+                                    "Le Premier ministre éthiopien, Abiy Ahmed, est lui-même monté en première ligne sur la scène internationale. Lors d'un échange avec le président français Emmanuel Macron, il a assuré que l'Éthiopie « n'est pas partie à la guerre au Soudan et ne veut pas le devenir ». Deux jours plus tôt, le 24 décembre, son bureau avait par ailleurs indiqué avoir demandé aux FSR de rester à l'écart de la frontière éthiopienne.",
+                                    "À ce stade de la crise, une prudence factuelle rigoureuse s'impose : ni les accusations soudanaises sur une implication logistique éthiopienne, ni les contre-accusations d'Addis-Abeba visant l'armée soudanaise n'ont pu être vérifiées de manière indépendante."
+                              ]
+                        },
+                        {
+                              "heading": "L'avertissement du Caire et la mobilisation de six capitales",
+                              "paragraphs": [
+                                    "La gravité du dossier tient à son potentiel immédiat d'embrasement régional. Dimanche soir au Caire, l'Égypte a fait entendre un avertissement de portée stratégique lors d'une réunion convoquée par le ministre des Affaires étrangères, Badr Abdelatty, et animée par l'ambassadeur Hany Salah devant les représentants diplomatiques des membres du Conseil de sécurité, de l'Union européenne et du Burundi, qui assure la présidence de l'Union africaine.",
+                                    "La diplomatie égyptienne a prévenu qu'une agression externe contre le Soudan par toute partie régionale constituerait une attaque directe contre l'Égypte, en rappelant l'existence du pacte de défense commun liant Le Caire et Khartoum depuis juillet 1976. Un détail diplomatique compte toutefois : dans sa mise en garde, l'Égypte s'est gardée de nommer explicitement l'Éthiopie.",
+                                    "Cette ligne de fermeté mêlée de retenue nominative s'est retrouvée dans la mobilisation diplomatique élargie de dimanche. Six pays — l'Égypte, le Koweït, le Pakistan, le Qatar, l'Arabie saoudite et la Türkiye — ont publié un communiqué conjoint demandant qu'aucun territoire ne serve de base de lancement contre un pays voisin.",
+                                    "Les chancelleries occidentales ont suivi une posture tout aussi calibrée. Dès le 26 décembre, les États-Unis ont indiqué que les FSR avaient frappé les États soudanais de Gedaref et du Nil Bleu depuis l'étranger, sans nommer l'Éthiopie. De son côté, l'Union européenne appelle les protagonistes à la retenue maximale afin d'éviter un débordement incontrôlé dans la Corne de l'Afrique."
+                              ]
+                        },
+                        {
+                              "heading": "L'appel de l'UA et l'épreuve du Conseil de sécurité de l'ONU",
+                              "paragraphs": [
+                                    "À quelques heures de l'ouverture des discussions à New York, l'organisation continentale a pris la parole ce lundi 28 décembre au matin. Le président de la Commission de l'Union africaine, Mahmoud Ali Youssouf, a exprimé sa « grave inquiétude » face à l'escalade autour de la frontière soudano-éthiopienne et appelé à une cessation immédiate des hostilités.",
+                                    "Dans sa déclaration, le chef de l'exécutif de l'UA a rappelé le devoir de chaque État d'empêcher l'utilisation de son territoire pour mener des actions hostiles contre un voisin, tout en s'abstenant, lui aussi, de désigner l'Éthiopie comme responsable des combats de Gallabat. Une prudence qui reflète la délicatesse institutionnelle d'une crise où l'un des pays mis en cause accueille le siège même de l'organisation.",
+                                    "La réunion du Conseil de sécurité de l'ONU, convoquée ce lundi 28 décembre à la demande du Soudan, fait désormais figure de test diplomatique décisif. L'absence de rupture officielle des relations diplomatiques entre Khartoum et Addis-Abeba, combinée à la retenue nominative affichée jusqu'ici par l'Égypte, les États-Unis et l'Union africaine, ménage encore une marge étroite pour la désescalade.",
+                                    "Entre les accusations non vérifiées échangées par Khartoum et Addis-Abeba, la détresse de plus de 6 000 déplacés autour de Gallabat et la ligne rouge tracée par Le Caire, la communauté internationale se retrouve face à une urgence claire : empêcher que la guerre soudanaise ne bascule dans une confrontation directe entre États de la Corne de l'Afrique."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Soudan-Éthiopie : l'UA appelle à une cessation immédiate des hostilités » (28 décembre 2026, 08:47)",
+                              "url": "https://fr.apanews.net/diplomacy/soudan-ethiopie-lua-appelle-a-une-cessation-immediate-des-hostilites/"
+                        },
+                        {
+                              "label": "DNE Africa, « Sudan recalls ambassador to Ethiopia over border attack » (28 décembre 2026, 00:10)",
+                              "url": "https://africa.dailynewsegypt.com/sudan-recalls-ambassador-ethiopia-border/"
+                        },
+                        {
+                              "label": "DNE Africa, « Sudan declares Ethiopia aggressor state » (27 décembre 2026, 20:18)",
+                              "url": "https://africa.dailynewsegypt.com/sudan-ethiopia-aggressor-state/"
+                        },
+                        {
+                              "label": "DNE Africa, « Egypt warns external aggression against Sudan would be direct attack » (27 décembre 2026, 22:06)",
+                              "url": "https://africa.dailynewsegypt.com/egypt-attack-on-sudan-warning/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier Une Info rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk. Points de vigilance déontologique et diplomatique signalés au Rédacteur en chef et au Directeur de publication : 1. Équilibre diplomatique strict et non-vérification indépendante : il est explicitement précisé que ni les accusations de Khartoum (usage du territoire, camps et aéroports éthiopiens par les FSR ; preuves non publiées) ni les contre-accusations d'Addis-Abeba (soutien soudanais à des groupes hostiles) n'ont pu être vérifiées de manière indépendante. 2. Nuances diplomatiques respectées : rappel explicite de l'absence de rupture officielle des relations diplomatiques par Khartoum, et du fait que ni l'Égypte (dans sa mise en garde), ni les États-Unis (26 déc.), ni l'UA (28 déc.) n'ont nommément désigné l'Éthiopie comme responsable. 3. Citations vérifiées : toutes les citations (Communiqué soudanais, MAE éthiopien, Abiy Ahmed, Mahmoud Ali Youssouf) sont en romain entre guillemets français.",
+                        "redacteur": "Relecture et fact-checking diplomatique complets effectués le 28 décembre 2026 (matin). Équilibre irréprochable entre Khartoum, Addis-Abeba, Le Caire, l'UA et Washington, avec rappel explicite de la non-vérification indépendante des accusations réciproques et de l'absence de désignation nominative par l'Égypte, les États-Unis et l'UA ; confirmé comme Article de Une Info de l'Édition n° 06. Micro-retouche temporelle dans le chapô (« à quelques heures de la réunion » au lieu de « à la veille », la réunion ayant lieu ce lundi 28 décembre). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Article de Une Info de l'Édition n° 06 (matinée) de ÇabukÇabuk. Équilibre diplomatique et déontologique irréprochable sur une crise à haut risque d'escalade : double rappel explicite de la non-vérification indépendante des accusations réciproques de Khartoum et d'Addis-Abeba, précision conservée sur l'absence de rupture diplomatique formelle et respect scrupuleux de la retenue nominative de l'Égypte, des États-Unis et de l'Union africaine."
+                  }
+            },
+            {
+                  "id": "ed06_s1",
+                  "placement": "CO-UNE · DOSSIER MAGAZINE",
+                  "placementShort": "Co-Une · Dossier",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Football féminin : 2026, l'année des sacres historiques africains",
+                  "chapo": "De la première CAN féminine à 16 équipes remportée par le Cameroun au sacre mondial inédit du Nigéria en U-17, jusqu'à la couronne conservée par l'AS FAR en Ligue des champions, 2026 a redessiné la carte du football féminin africain. Un changement d'échelle qui ouvre des horizons nouveaux à l'approche du Mondial 2027 au Brésil.",
+                  "keyMetric": "3 sacres",
+                  "keyMetricLabel": "Cameroun CAN à 16 · Nigéria U-17 · AS FAR 3e LDC",
+                  "motsCles": [
+                        "football féminin",
+                        "CAN féminine 2026",
+                        "Cameroun",
+                        "Nigéria U-17",
+                        "AS FAR",
+                        "Mondial 2027",
+                        "CAF"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une CAN féminine 2026 historique",
+                              "text": "au Maroc (25 juillet – 16 août), la première édition élargie à 16 équipes sacre le Cameroun pour la première fois (3-0 contre le Malawi à Rabat), devant l'Algérie 3e."
+                        },
+                        {
+                              "label": "Un premier titre mondial pour l'Afrique",
+                              "text": "le Nigéria remporte la Coupe du monde féminine U-17 au Maroc en battant le Japon (2-1) sur des buts d'Awawu Bashiru et d'Oluebube Umejiaku."
+                        },
+                        {
+                              "label": "Une dynastie en clubs",
+                              "text": "l'AS FAR du Maroc s'offre une 3e Ligue des champions féminine de la CAF à Ismaïlia face à Mamelodi Sundowns (3-1) et devient le premier club à conserver son titre."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une CAN féminine à 16 équipes qui rebat les cartes du continent",
+                              "paragraphs": [
+                                    "S'il fallait résumer la saison 2026 du football féminin africain par un seul symbole, l'été marocain s'imposerait d'évidence. Disputée au Maroc du 25 juillet au 16 août 2026, la Coupe d'Afrique des nations féminine inaugurait un format élargi à seize sélections. Ce saut quantitatif n'a pas dilué le niveau sportif : il a au contraire libéré une hiérarchie longtemps figée.",
+                                    "Au bout du tournoi, à Rabat, le Cameroun a enfin brisé son plafond de verre. Les Lionnes indomptables ont décroché le tout premier titre continental de leur histoire en s'imposant nettement 3-0 en finale face au Malawi. Pour une nation habituée aux grands rendez-vous africains mais toujours sevrée de sacre suprême jusqu'ici, ce triomphe consacre une patience de longue haleine.",
+                                    "L'autre grande histoire de cette CAN porte les couleurs de l'adversaire battu en finale. Pour sa toute première participation à la compétition, le Malawi a déjoué tous les pronostics en se hissant jusqu'à la dernière marche à Rabat. Un parcours sensationnel qui valide l'élargissement à seize équipes et démontre que le réservoir de compétitivité déborde désormais largement les bastions traditionnels.",
+                                    "Le podium a confirmé ce vent de renouveau. Au terme d'un duel accroché contre le Maroc, pays hôte, conclu sur un match nul 1-1, l'Algérie a arraché la troisième place à l'issue de la séance de tirs au but. Ce dernier carré renouvelé redistribue aussi les billets pour l'échéance mondiale : le Cameroun, le Malawi, le Maroc et l'Algérie ont tous quatre validé leur qualification directe pour la Coupe du monde féminine 2027 au Brésil. Derrière eux, deux valeurs sûres du continent, le Ghana et l'Afrique du Sud, gardent encore une chance de rejoindre le rendez-vous brésilien en passant par les barrages intercontinentaux."
+                              ]
+                        },
+                        {
+                              "heading": "Au Maroc, le Nigéria U-17 offre à l'Afrique son premier toit du monde",
+                              "paragraphs": [
+                                    "À peine les échos de la CAN s'étaient-ils apaisés que le football féminin africain franchissait un cap encore plus vertigineux, cette fois à l'échelle planétaire. Lors de la Coupe du monde féminine des moins de 17 ans, organisée elle aussi au Maroc, le Nigéria a écrit une page inédite pour tout le continent.",
+                                    "En finale, les jeunes Nigérianes ont pris le meilleur sur le Japon (2-1), référence mondiale de la discipline chez les jeunes, grâce aux réalisations d'Awawu Bashiru et d'Oluebube Umejiaku. Par ce succès, le Nigéria est devenu le premier pays africain à remporter ce tournoi mondial.",
+                                    "L'impact de cette victoire dépasse largement le seul palmarès d'une catégorie d'âge. Il démontre qu'à l'étape clé de la formation, les sélections africaines ne se contentent plus de briller par leurs qualités athlétiques ou de viser des parcours honorables : elles rivalisent tactiquement et mentalement avec les meilleures écoles du monde jusqu'au dernier match. Pour le Nigéria, ce titre mondial U-17 envoie aussi un signal rassurant quant à la relève disponible pour les prochaines saisons seniors."
+                              ]
+                        },
+                        {
+                              "heading": "L'AS FAR, première dynastie de la Ligue des champions féminine",
+                              "paragraphs": [
+                                    "Le troisième pilier de cette année 2026 s'est joué sur la scène des clubs, où la structuration professionnelle progresse à grands pas. À Ismaïlia, en Égypte, la finale de la Ligue des champions féminine de la CAF a opposé deux géants continentaux : l'AS FAR du Maroc et les Sud-Africaines de Mamelodi Sundowns.",
+                                    "Dans ce choc au sommet, le club marocain a pris le dessus avec autorité pour l'emporter 3-1, porté par un doublé d'Imane Touriss et un but d'Hiba Youssifi. Ce succès porte à trois le total de trophées de l'AS FAR dans l'épreuve. Surtout, après son sacre de 2025, la formation marocaine entre dans l'histoire en devenant la première équipe à conserver son titre depuis la création de la compétition en 2021.",
+                                    "Cette régularité en clubs souligne l'importance décisive des structures durables. En quelques saisons, l'AS FAR s'est imposée comme la référence continentale capable d'enchaîner les campagnes au plus haut niveau, tout en illustrant la place singulière occupée par le Maroc en 2026 : à la fois terre d'accueil de la CAN féminine et du Mondial U-17, demi-finaliste continental qualifié pour le Brésil et moteur majeur des compétitions africaines de clubs.",
+                                    "Repères : les trois grands sacres africains de 2026",
+                                    "- CAN féminine 2026 (Maroc, 25 juillet – 16 août) : Cameroun champion (3-0 contre le Malawi à Rabat), Algérie 3e aux tirs au but contre le Maroc (1-1) ; quatre qualifiés directs pour le Mondial 2027 au Brésil (Cameroun, Malawi, Maroc, Algérie), Ghana et Afrique du Sud en barrages.",
+                                    "- Coupe du monde féminine U-17 (Maroc) : Nigéria champion du monde face au Japon (2-1, buts d'Awawu Bashiru et Oluebube Umejiaku), premier sacre africain dans l'épreuve.",
+                                    "- Ligue des champions féminine de la CAF (Ismaïlia) : AS FAR vainqueure de Mamelodi Sundowns (3-1, doublé d'Imane Touriss, but d'Hiba Youssifi), troisième titre et premier doublé consécutif de l'histoire du tournoi créé en 2021."
+                              ]
+                        },
+                        {
+                              "heading": "Cap sur le Brésil 2027 : transformer l'année des premières en élan durable",
+                              "paragraphs": [
+                                    "Pris ensemble, ces trois temps forts dessinent une année sans équivalent pour le football féminin africain. En l'espace de quelques mois, le continent a fêté un nouveau champion d'Afrique senior, une révélation finaliste dès ses débuts, un premier sacre mondial U-17 et la première défense de titre victorieuse en Ligue des champions de la CAF.",
+                                    "Cette convergence des résultats à tous les étages — équipes nationales A, sélections de jeunes et compétitions de clubs — marque la fin d'une époque où la visibilité du football féminin africain reposait sur un cercle très étroit d'acteurs. De Yaoundé à Lilongwe, d'Alger à Rabat, d'Abuja à Ismaïlia, la géographie des performances s'élargit à vue d'œil.",
+                                    "L'horizon 2027 va immédiatement tester la solidité de cette dynamique. Au Brésil, le quatuor déjà qualifié — Cameroun, Malawi, Maroc et Algérie — portera une carte africaine renouvelée sur la plus grande scène mondiale, en attendant l'issue des barrages intercontinentaux pour le Ghana et l'Afrique du Sud.",
+                                    "Pour confirmer ce changement de statut, le défi sera désormais double : accompagner la transition vers l'élite senior de la génération U-17 sacrée avec le Nigéria, et multiplier sur le continent les modèles de clubs structurés à l'image de l'AS FAR ou de Mamelodi Sundowns. L'année 2026 a prouvé que le plafond de verre avait sauté ; 2027 dira à quelle vitesse le football féminin africain peut s'installer durablement au sommet mondial."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Football féminin : les faits marquants de 2026 en Afrique » (28 décembre 2026, 08:19)",
+                              "url": "https://fr.apanews.net/maroc/football-feminin-les-faits-marquants-de-2026-en-afrique/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier Co-Une Magazine rédigé le 28 décembre 2026 (Édition n° 06 du matin de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 28 décembre 2026 (08:19). Vérifications effectuées : dates exactes de la CAN féminine (25 juillet – 16 août 2026 au Maroc, 1re édition à 16 équipes), finale Cameroun–Malawi 3-0 à Rabat, 3e place de l'Algérie aux tirs au but contre le Maroc après 1-1, quatre qualifiés directs pour le Mondial 2027 au Brésil + Ghana et Afrique du Sud en barrages, finale U-17 Nigéria–Japon 2-1 (Awawu Bashiru, Oluebube Umejiaku), et finale de Ligue des champions féminine AS FAR–Mamelodi Sundowns 3-1 à Ismaïlia (doublé d'Imane Touriss, but d'Hiba Youssifi, 3e titre et 1re conservation depuis 2021). Aucun nom, stade ou score non sourcé ajouté.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Dossier dynamique, structuré et 100 % conforme à la veille (orthographe exacte des buteuses, scores, dates et qualifications 2027) ; confirmé en Co-Une Magazine de l'Édition n° 06. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\") — Confirmé en Co-Une Magazine de l'Édition n° 06 (matinée) de ÇabukÇabuk. Contrôle final validé en l'état : exactitude irréprochable des scores, buteuses, dates et qualifications pour le Brésil 2027, et superbe mise en valeur du football féminin africain en ouverture magazine."
+                  }
+            },
+            {
+                  "id": "ed06_c1",
+                  "placement": "CULTURE · GRAND FORMAT",
+                  "placementShort": "Culture · Grand format",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Grand format",
+                  "readingTime": "5 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Rencontres de Bamako : la photo africaine défie l'ère de l'IA",
+                  "chapo": "Du 26 novembre 2026 au 26 janvier 2027, la 15e édition des Rencontres de Bamako réunit 49 artistes autour du thème « Refabulation(s) », sous la direction d'Armelle Dakouo. Entre archives inédites de Malick Sidibé, première africaine d'un projet majeur sur l'apartheid et débat frontal sur l'intelligence artificielle, la doyenne des biennales africaines de la photographie défend l'image comme mémoire vivante et irremplaçable.",
+                  "keyMetric": "49 artistes",
+                  "keyMetricLabel": "Dont 25 femmes · 15e Biennale · « Refabulation(s) »",
+                  "motsCles": [
+                        "Rencontres de Bamako",
+                        "photographie africaine",
+                        "Armelle Dakouo",
+                        "Malick Sidibé",
+                        "Santu Mofokeng",
+                        "intelligence artificielle",
+                        "Mali",
+                        "archives"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une 15e édition paritaire et diasporique",
+                              "text": "fondée en 1994, la biennale rassemble 49 artistes retenus parmi plusieurs centaines de candidatures — dont 25 femmes — venus du continent et des diasporas (Brésil, Martinique, Guadeloupe)."
+                        },
+                        {
+                              "label": "Des archives historiques au premier plan",
+                              "text": "hommages à Malick Sidibé (clichés inédits et pièce L'Œil de Bamako) et toute première présentation sur le continent africain de Returning Home, de Santu Mofokeng et Paul Weinberg."
+                        },
+                        {
+                              "label": "Un manifeste face à l'IA",
+                              "text": "pour la commissaire générale Armelle Dakouo, une image générée par intelligence artificielle ne peut fabriquer une archive ni remplacer « l'écriture culturelle en images » de la photographie humaine."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "« Refabulation(s) », une 15e édition en pleine mue",
+                              "paragraphs": [
+                                    "À Bamako, la photographie africaine n'a rien d'un musée figé. Fondées en 1994, les Rencontres de Bamako déroulent jusqu'au 26 janvier 2027 leur quinzième édition, ouverte le 26 novembre dernier autour d'un mot-valise aussi poétique que politique : « Refabulation(s) ». Le concept invite artistes et visiteurs à interroger la manière dont se construisent les récits, se réactivent les archives et se réinventent les mémoires collectives.",
+                                    "Pour orchestrer cette édition, la commissaire générale Armelle Dakouo s'est entourée de trois co-commissaires aux sensibilités complémentaires : Sandrine Honliasso, Ange-Frédéric Koffi et le dramaturge malien Lamine Diarra, fondateur des Pratiquables. Ensemble, ils ont examiné plusieurs centaines de candidatures avant de retenir 49 artistes, en affichant une parité assumée puisque 25 femmes figurent dans la sélection.",
+                                    "L'horizon de cette 15e biennale dépasse délibérément les seules frontières géographiques du continent. Aux créateurs basés en Afrique répondent les voix des diasporas, venues notamment de Martinique, de Guadeloupe ou du Brésil, où s'illustre l'artiste Ayrson Heráclito. Ce dialogue atlantique prolonge une conviction ancienne des Rencontres : l'histoire visuelle africaine s'écrit au pluriel, dans les circulations entre terres d'origine et imaginaires diasporiques."
+                              ]
+                        },
+                        {
+                              "heading": "De Malick Sidibé à Santu Mofokeng, la force des archives",
+                              "paragraphs": [
+                                    "Si « Refabulation(s) » regarde vers demain, son ancrage repose d'abord sur la redécouverte de patrimoines majeurs. À Bamako, la mémoire de Malick Sidibé continue d'irradier la ville et la biennale. Cette quinzième édition lui consacre une exposition de photographies inédites, commissariée par son fils, accompagnée de la création théâtrale L'Œil de Bamako. Le croisement entre tirages d'époque et scène vivante illustre une autre marque de fabrique de cette édition : la porosité assumée des médiums, où la photographie dialogue librement avec l'installation, la vidéo, le son, la sculpture et l'autoportrait.",
+                                    "L'autre grand rendez-vous patrimonial de cette édition vient d'Afrique australe. Pour la toute première fois sur le continent africain, le public peut découvrir Returning Home, projet collaboratif réalisé dans les années 1980, sous l'apartheid, par Santu Mofokeng et Paul Weinberg. Montrée seulement trois fois depuis sa création, cette œuvre historique trouve à Bamako un écrin symbolique puissant : ramener sur le sol africain une archive visuelle conçue au cœur de la lutte contre la ségrégation, afin qu'elle parle directement aux jeunes générations d'artistes.",
+                                    "En mettant côte à côte la joie des studios maliens et la tension documentaire de l'Afrique du Sud des années 1980, la programmation rappelle que la photographie africaine n'a jamais été un simple exercice esthétique. Elle a documenté des sociétés en transformation, saisi des dignités menacées et bâti, cliché après cliché, une contre-histoire face aux regards extérieurs."
+                              ]
+                        },
+                        {
+                              "heading": "L'archive humaine contre le mirage de l'intelligence artificielle",
+                              "paragraphs": [
+                                    "C'est précisément à cette croisée entre mémoire et création que surgit le débat le plus brûlant de cette fin 2026 : la montée en puissance de l'intelligence artificielle générative. Dans un entretien accordé à DakArtNews, Armelle Dakouo ne cède ni au rejet technophobe ni à la fascination naïve. Elle envisage l'intelligence artificielle comme un simple outil, à la condition expresse qu'il demeure soumis aux règles du droit d'auteur et à l'exigence de transparence.",
+                                    "Mais la commissaire générale trace une ligne rouge limpide dès qu'il est question de mémoire et de vérité historique. « On ne peut pas créer une archive de quelque chose qui n'a jamais existé grâce à une image générée par intelligence artificielle. Ce n'est pas un fait ; ce n'est pas une histoire », tranche-t-elle. Face à la prolifération de visuels synthétiques détachés de toute expérience vécue, elle définit la photographie humaine comme une « écriture culturelle en images ».",
+                                    "La formule résume à elle seule la portée contemporaine des Rencontres de Bamako. À l'heure où des algorithmes peuvent simuler en quelques secondes des visages ou des paysages africains artificiels, préserver l'acte photographique — la rencontre physique entre un regard, un sujet, une lumière et un instant — devient un enjeu de souveraineté culturelle. L'archive n'est pas une texture visuelle imitable ; c'est la trace irréfutable d'un monde qui a existé."
+                              ]
+                        },
+                        {
+                              "heading": "Des quartiers de Bamako à la Biennale de Venise",
+                              "paragraphs": [
+                                    "Pour tenir cette promesse, la biennale veille aussi à ne pas s'enfermer dans un entre-soi réservé aux professionnels de l'art contemporain. À Bamako, la 15e édition cultive un ancrage local concret à travers des collaborations avec la designer textile Hawa Maïté et le plasticien Amadou Salogo, mais aussi grâce aux Nuits de la photo, qui organisent des projections en plein air directement dans les quartiers de la capitale. L'image retrouve ainsi la rue et ses habitants, fidèle à l'esprit populaire qui a façonné l'histoire photographique malienne.",
+                                    "Cette vitalité de terrain explique pourquoi Bamako conserve, trois décennies après sa création, un rôle de tremplin international difficile à égaler. Le parcours de Léonard Pongo en offre un exemple éloquent : découvert lors de l'édition 2019 des Rencontres, le photographe a ensuite rejoint la Biennale de Venise sous le commissariat de Koyo Kouoh.",
+                                    "En prenant les rênes de cette quinzième édition, Armelle Dakouo et son équipe s'inscrivent dans une lignée prestigieuse de commissaires qui ont façonné le regard contemporain sur le continent, d'Igo Diarra et Bonaventure Ndikung à Marianne Yamsi, Laura Serani, Simon Njami et Bisi Silva. Chacun à sa manière a contribué à faire de la capitale malienne un laboratoire où se redéfinit ce que peut et doit être une image africaine."
+                              ]
+                        },
+                        {
+                              "heading": "Jusqu'au 26 janvier, quel avenir pour l'image africaine ?",
+                              "paragraphs": [
+                                    "À un mois de la clôture, fixée au 26 janvier 2027, la 15e édition des Rencontres de Bamako pose donc bien plus qu'un jalon artistique dans le calendrier culturel hivernal. En conjuguant parité, ouverture aux diasporas, porosité des disciplines et retour d'archives majeures sur le continent, « Refabulation(s) » dessine les contours d'une photographie africaine adulte, consciente de son histoire et résolument libre dans ses formes.",
+                                    "Le défi qui s'ouvre au-delà de janvier est déjà clairement identifié : comment défendre la valeur juridique, éthique et documentaire du regard humain dans un paysage médiatique mondial saturé d'images générées par algorithme ? En réaffirmant à Bamako que la photographie reste une écriture culturelle en images — ancrée dans les faits, les corps et les territoires —, la biennale rappelle que la technologie peut transformer les outils, mais qu'elle ne saurait remplacer la mémoire."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DakArtNews (entretien avec Armelle Dakouo), « What Can African Photography Still Be? Armelle Dakouo on Refabulation(s), Memory, and the Image in Motion »",
+                              "url": "https://dakartnews.com/2026/08/26/what-can-african-photography-still-be-armelle-dakouo-on-refabulations-memory-and-the-image-in-motion/"
+                        },
+                        {
+                              "label": "Biennial Foundation, Bamako Encounters",
+                              "url": "https://biennialfoundation.org/biennials/bamako-encounters/"
+                        },
+                        {
+                              "label": "Africa News Agency (26 décembre 2026), « Bamako Encounters: African Photography Reimagines the Continent's Stories »",
+                              "url": "https://africa-news-agency.com/bamako-encounters-african-photography-reimagines-the-continents-stories/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "15e édition (26 novembre 2026 – 26 janvier 2027, biennale fondée en 1994), thème « Refabulation(s) », commissaire générale Armelle Dakouo, co-commissaires Sandrine Honliasso, Ange-Frédéric Koffi et Lamine Diarra (fondateur des Pratiquables), 49 artistes dont 25 femmes, diasporas (Ayrson Heráclito au Brésil, Martinique, Guadeloupe).",
+                              "url": null
+                        },
+                        {
+                              "label": "Hommages et œuvres vérifiés : inédits de Malick Sidibé (commissariés par son fils), pièce L'Œil de Bamako, première présentation sur le continent africain de Returning Home de Santu Mofokeng et Paul Weinberg (années 1980, montré trois fois depuis sa création).",
+                              "url": null
+                        },
+                        {
+                              "label": "Ancrage et lignée : Hawa Maïté, Amadou Salogo, Nuits de la photo, Léonard Pongo (2019 → Biennale de Venise / Koyo Kouoh), anciens commissaires (Igo Diarra, Bonaventure Ndikung, Marianne Yamsi, Laura Serani, Simon Njami, Bisi Silva).",
+                              "url": null
+                        },
+                        {
+                              "label": "Citations exactes d'Armelle Dakouo sur l'archive face à l'IA et « l'écriture culturelle en images » ; zéro lieu d'exposition ni chiffre de visiteurs extrapolé.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Grand format rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk (C1). Récit structuré autour du fil « Refabulation(s) » et du débat sur l'archive face à l'IA, strictement fidèle aux trois sources de la veille (aucun lieu ou chiffre de fréquentation inventé).",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Grand format d'une belle tenue critique et documentaire, 100 % exact sur tous les noms, œuvres, citations d'Armelle Dakouo et repères historiques. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : grand format culturel d'excellente tenue critique autour de l'archive humaine face à l'IA, exactitude complète des noms, œuvres et citations."
+                  }
+            },
+            {
+                  "id": "ed06_t1",
+                  "placement": "TECHNOLOGIE · DOSSIER",
+                  "placementShort": "Tech · Dossier",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Dossier",
+                  "readingTime": "5 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "54gene au Nigeria : qui contrôle l'ADN de 100 000 Africains ?",
+                  "chapo": "Au Nigeria, le fondateur de la biotech 54gene, Abasi Ene-Obong, renonce à faire appel après une bataille judiciaire autour de la biobanque qu'il avait bâtie. Si le feuilleton devant les tribunaux se referme, une question brûlante demeure : qui contrôle désormais les quelque 100 000 échantillons d'ADN nigérians collectés, et dans quel cadre seront-ils exploités ?",
+                  "keyMetric": "~100 000 ADN",
+                  "keyMetricLabel": "Biobanque 54gene · < 1 % d'ADN africain mondial",
+                  "motsCles": [
+                        "Nigeria",
+                        "54gene",
+                        "biobanque",
+                        "génomique",
+                        "ADN",
+                        "souveraineté des données",
+                        "NDPC",
+                        "biotech"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Fin de la bataille en appel",
+                              "text": "Abasi Ene-Obong ne contestera pas la décision de la Haute Cour fédérale de Lagos afin d'éviter un blocage judiciaire de plusieurs années sur la biobanque de 54gene."
+                        },
+                        {
+                              "label": "Un trésor scientifique disputé",
+                              "text": "fondée en 2019 (45 M$ levés, valorisation pic de 170 M$) et fermée en 2023, l'entreprise détenait environ 100 000 échantillons et consentements ; ses actifs avaient été gelés en août 2025 alors qu'ils étaient proposés à 3 M$."
+                        },
+                        {
+                              "label": "Souveraineté biologique",
+                              "text": "alors que la part africaine dans la génomique mondiale est tombée sous 1 %, l'affaire teste l'application concrète du Data Protection Act 2023 nigérian."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un renoncement judiciaire pour ne pas geler la biobanque",
+                              "paragraphs": [
+                                    "Le dossier semblait parti pour s'enliser pendant des années devant les juridictions nigérianes. Il vient de connaître un coup d'arrêt inattendu. Comme l'a rapporté Techpoint Africa le 26 décembre 2026 — et relayé DNE Africa le lendemain —, Abasi Ene-Obong, fondateur de la société de génomique 54gene, a annoncé qu'il ne ferait pas appel de la décision rendue par la Haute Cour fédérale de Lagos.",
+                                    "Son argument tient d'abord au calendrier judiciaire. Un recours en appel au Nigeria peut s'étirer sur deux à quatre ans, voire cinq à dix ans s'il remonte jusqu'à la Cour suprême. Un tel délai aurait prolongé l'immobilisation de la biobanque — cet entrepôt sécurisé conservant des échantillons biologiques et les données médicales associées — au risque de la rendre inutilisable pour la recherche scientifique. En référence au jugement de Salomon, Abasi Ene-Obong a résumé son choix en une phrase : « je préfère que l'enfant vive ».",
+                                    "Selon son récit de l'audience, le juge a estimé qu'il avait renoncé à ses droits d'actionnaire dans un accord de séparation signé après son départ de la direction générale en 2022, tout en limitant les dépens à 200 000 nairas, soit environ 130 dollars. La fermeture de cette voie judiciaire ne règle toutefois pas le débat de fond sur la gouvernance d'un actif scientifique sans équivalent au Nigeria."
+                              ]
+                        },
+                        {
+                              "heading": "De 170 millions de valorisation à la bataille des créanciers",
+                              "paragraphs": [
+                                    "L'histoire de 54gene résume à la fois l'essor fulgurant et les fragilités de la biotech africaine. Lancée en 2019 avec l'ambition d'intégrer l'ADN africain à la recherche pharmaceutique mondiale, la start-up avait séduit les investisseurs en levant environ 45 millions de dollars, jusqu'à atteindre une valorisation record de 170 millions de dollars. Durant la pandémie, elle avait également pris part au réseau nigérian de tests Covid-19, avant que l'effondrement de ces revenus n'entraîne sa fermeture en 2023.",
+                                    "Ce qui subsiste de l'entreprise pèse pourtant bien au-delà de sa valeur financière résiduelle : une biobanque rassemblant environ 100 000 échantillons génétiques et consentements recueillis au Nigeria. En août 2025, la justice avait ordonné le gel de la vente de ces actifs, alors proposés à 3 millions de dollars selon TechCabal.",
+                                    "Autour du contrôle actuel de cette biobanque, les versions divergent et imposent une attribution rigoureuse. Désormais à la tête d'une autre entreprise, Syndicate Bio, mais toujours investigateur principal de l'étude initiale, Abasi Ene-Obong affirme que deux investisseurs majeurs devenus créanciers seniors — c'est-à-dire prioritaires en cas de remboursement ou de réalisation d'actifs —, Adjuvant Capital et Cathay AfricInvest, contrôlent aujourd'hui la biobanque. Selon sa version des faits, cette prise de contrôle découlerait d'un prêt allégué d'environ 600 000 dollars garanti sur les actifs de la filiale nigériane.",
+                                    "Face à ces affirmations, la position des investisseurs est partiellement connue. Lors du dépôt de la plainte initiale en juillet 2025, un représentant d'Adjuvant Capital avait indiqué à TechCabal ne pas commenter une procédure en cours, tout en soulignant que le fonds agissait dans l'intérêt de ses sociétés partenaires et avait pour priorité de maintenir la biobanque en sécurité et « disponible au bénéfice du Nigeria et du continent africain ». De son côté, Cathay AfricInvest n'avait pas répondu aux sollicitations de TechCabal."
+                              ]
+                        },
+                        {
+                              "heading": "Souveraineté génomique : un patrimoine biologique irremplaçable",
+                              "paragraphs": [
+                                    "Si le sort d'une start-up liquidée suscite autant d'attention, c'est parce qu'une base d'ADN ne se compare à aucune autre base de données commerciale. En génomique — l'étude de l'ensemble du matériel génétique d'individus ou de populations pour concevoir des diagnostics et des traitements ciblés —, la nature même de l'information change l'échelle du risque. Abasi Ene-Obong le formule de façon limpide : « on peut changer de mot de passe, mais pas de génome ».",
+                                    "Au Nigeria, l'étude conduite par 54gene avait reçu l'aval du Conseil national d'éthique de la recherche en santé, sur la base de consentements recueillis pour développer la médecine de précision principalement au Nigeria. Depuis, le cadre légal s'est encore précisé : le Data Protection Act de 2023, supervisé par la NDPC, l'autorité nigériane de protection des données, classe explicitement les données génétiques et biométriques dans la catégorie des données sensibles.",
+                                    "Toute réutilisation, cession ou exploitation scientifique de la biobanque devra donc composer avec ce double verrou : les termes exacts des consentements signés par quelque 100 000 donneurs nigérians, et les obligations imposées par la loi de 2023 sur la protection des données.",
+                                    "Parallèlement, le retard scientifique du continent rend cet actif d'autant plus stratégique. D'après les chiffres rappelés par le fondateur de 54gene, la part africaine dans les études génomiques mondiales est passée d'environ 2 % lors du lancement de l'entreprise en 2019 à moins de 1 % aujourd'hui. Perdre l'usage de ces 100 000 échantillons — ou voir leur exploitation échapper aux priorités sanitaires locales — accentuerait encore ce déséquilibre dans la recherche médicale internationale."
+                              ]
+                        },
+                        {
+                              "heading": "L'Afrique face à la gouvernance de ses données de santé",
+                              "paragraphs": [
+                                    "L'épilogue judiciaire de 54gene intervient dans un climat continental de plus en plus attentif à la souveraineté sanitaire et numérique. En décembre, la Haute Cour du Kenya a ainsi annulé un accord sanitaire conclu avec les États-Unis, tandis qu'au Nigeria même, une faille confirmée sur des données de passeports a récemment ravivé les inquiétudes sur la sécurité des informations sensibles.",
+                                    "Dans ce contexte, la biobanque issue de 54gene devient un cas d'école pour l'écosystème tech et biomédical africain. Elle pose une question que le droit commercial classique peine à trancher seul : comment protéger l'intérêt public et le consentement des citoyens lorsque les actifs d'une start-up de santé changent de mains au gré d'une restructuration ou d'une liquidation ?",
+                                    "Désormais libérée de la menace d'un appel de cinq à dix ans, la biobanque attend des garanties concrètes sur son avenir opérationnel. Entre la promesse d'Adjuvant Capital de la garder utile au Nigeria et au continent, la vigilance de la NDPC et l'attente des chercheurs africains, 2027 dira si ces 100 000 génomes servent enfin la médecine de précision locale — ou restent le symbole inachevé d'une ambition biotech fragilisée."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, enquête sur la fin de la procédure judiciaire autour de la biobanque de 54gene au Nigeria (27 décembre 2026, citant Techpoint Africa du 26 décembre 2026 et TechCabal de juillet–août 2025)",
+                              "url": "https://africa.dailynewsegypt.com/nigeria-54gene-biobank/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Dossier rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk conformément au brief T1 et à la veille vérifiée. Attribution juridique stricte respectée : récit de l'audience, accord de séparation 2022 et prêt allégué de ~600 000 $ explicitement attribués à Abasi Ene-Obong ; position d'Adjuvant Capital (TechCabal, juillet 2025) citée exactement ; absence de réponse de Cathay AfricInvest signalée. Vulgarisation sobre de biobanque, génomique et créanciers seniors. Chiffres et dates vérifiés (2019, 45 M$, pic 170 M$, fermeture 2023, gel août 2025 à 3 M$, ~100 000 échantillons, 200 000 nairas / ~130 $, Data Protection Act 2023 / NDPC, part africaine de ~2 % à <1 %, échos Kenya et passeports Nigeria). Sobriété typographique appliquée (zéro backtick, pas de gras excessif dans le corps).",
+                        "redacteur": "Relecture et fact-checking juridique complets effectués le 28 décembre 2026 (matin). Attribution juridique irréprochable des versions divergentes (Abasi Ene-Obong vs Adjuvant Capital / non-réponse de Cathay AfricInvest), vulgarisation fluide et sobriété typographique exemplaire. Micro-retouche juridique fidèle à la veille (« alors proposés à 3 millions de dollars » au lieu d'« évalués »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle juridique prioritaire pleinement validé en l'état : séparation rigoureuse entre le récit d'Abasi Ene-Obong (audience, accord de 2022, prêt allégué de ~600 000 $), la déclaration officielle d'Adjuvant Capital et la non-réponse de Cathay AfricInvest, avec une mise en perspective pertinente sur la souveraineté génomique et le Data Protection Act 2023."
+                  }
+            },
+            {
+                  "id": "ed06_p2",
+                  "placement": "POLITIQUE · DÉCRYPTAGE",
+                  "placementShort": "Politique · Décryptage",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Côte d'Ivoire : la direction du PDCI suspendue, le PPA-CI réagit",
+                  "chapo": "En Côte d'Ivoire, la gouvernance du PDCI-RDA est plongée dans une zone de turbulences judiciaires après deux décisions rendues en décembre par le tribunal de première instance d'Abidjan-Plateau, visant la réélection de Tidjane Thiam puis les activités de la direction actuelle. Le 26 décembre, le PPA-CI de Laurent Gbagbo est monté au créneau en exhumant une jurisprudence de 2018 pour critiquer la démarche judiciaire.",
+                  "keyMetric": "17 & 24 déc.",
+                  "keyMetricLabel": "Tribunal Abidjan-Plateau · Réplique du PPA-CI",
+                  "motsCles": [
+                        "Côte d'Ivoire",
+                        "PDCI-RDA",
+                        "Tidjane Thiam",
+                        "PPA-CI",
+                        "Laurent Gbagbo",
+                        "Emmanuel Monnet",
+                        "Abidjan-Plateau",
+                        "RHDP",
+                        "Henri Konan Bédié"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Deux actes judiciaires",
+                              "text": "le tribunal d'Abidjan-Plateau a invalidé le 17 décembre les résolutions du IXe Congrès extraordinaire du PDCI-RDA et la réélection de Tidjane Thiam, avant de suspendre provisoirement le 24 décembre les activités de la direction actuelle."
+                        },
+                        {
+                              "label": "L'argument de 2018",
+                              "text": "le PPA-CI compare cette décision à un jugement du 10 août 2018 dans lequel le même tribunal s'était déclaré incompétent sur un différend interne entre le PDCI et le RHDP."
+                        },
+                        {
+                              "label": "Ligne de fracture politique",
+                              "text": "le parti de Laurent Gbagbo dénonce une « justice à géométrie variable » et apporte son soutien au PDCI, tandis que la juridiction n'a pas commenté cette prise de position politique."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Deux décisions de justice qui figent la direction du PDCI-RDA",
+                              "paragraphs": [
+                                    "La fin d'année s'annonce particulièrement tendue pour le Parti démocratique de Côte d'Ivoire (PDCI-RDA). En une semaine, deux décisions successives du tribunal de première instance d'Abidjan-Plateau sont venues remettre en cause l'organisation dirigeante du parti historique, selon les éléments rapportés le 28 décembre 2026 par APAnews.",
+                                    "Dans un premier temps, le 17 décembre 2026, la juridiction abidjanaise a invalidé les résolutions issues du IXe Congrès extraordinaire du PDCI-RDA ainsi que la réélection de son président, Tidjane Thiam.",
+                                    "Sept jours plus tard, le 24 décembre, le même tribunal est allé plus loin par le biais d'une ordonnance de référé d'heure à heure — une procédure judiciaire d'extrême urgence destinée à prendre des mesures provisoires rapides. Celle-ci a ordonné la suspension provisoire des activités de l'actuelle direction du parti, gelant de fait le fonctionnement de son état-major."
+                              ]
+                        },
+                        {
+                              "heading": "Le PPA-CI exhume la jurisprudence du 10 août 2018",
+                              "paragraphs": [
+                                    "La séquence judiciaire a immédiatement provoqué une vive réaction dans les rangs de l'opposition. Dans une déclaration lue le 26 décembre 2026 par son président exécutif, Emmanuel Monnet, le Parti des peuples africains – Côte d'Ivoire (PPA-CI), fondé par Laurent Gbagbo, s'est saisi du dossier en le replaçant sur le terrain de la jurisprudence.",
+                                    "Le PPA-CI a mis en parallèle les décisions de décembre 2026 avec un précédent remontant au 10 août 2018, à la veille de la rupture de la coalition RHDP. À l'époque, le PDCI, alors présidé par feu Henri Konan Bédié, avait saisi le même tribunal d'Abidjan pour demander le retrait de son emblème de l'éléphant du logo du RHDP.",
+                                    "Selon le rappel effectué par le PPA-CI, la juridiction s'était alors déclarée incompétente pour trancher des différends politiques internes. Pour la formation de Laurent Gbagbo, la suspension actuelle de la direction du PDCI se situe en « totale contradiction avec cette jurisprudence »."
+                              ]
+                        },
+                        {
+                              "heading": "Solidarité d'opposition et silence judiciaire",
+                              "paragraphs": [
+                                    "Dans sa déclaration politique, le PPA-CI a durci le ton contre le traitement judiciaire réservé à la direction du PDCI-RDA. Le parti évoque un « étau judiciaire » et une « ingérence », dénonçant une « justice à géométrie variable qui sape les fondements de l'État de droit en Côte d'Ivoire ».",
+                                    "Poussant plus loin la critique, le texte lu par Emmanuel Monnet compare la jurisprudence à une « porte à tambour que l'on ouvre ou ferme au gré des contingences du moment ». Rappelant l'avertissement de Laurent Gbagbo — « il faut sauver le PDCI » —, le PPA-CI a exprimé « sa solidarité agissante et son plein soutien à la direction légitime du PDCI-RDA ».",
+                                    "Ces qualifications sévères relèvent toutefois strictement d'une prise de position politique émanant d'un parti d'opposition. De son côté, le tribunal de première instance d'Abidjan-Plateau n'a pas commenté publiquement cette déclaration du PPA-CI.",
+                                    "Entre l'invalidation des résolutions du IXe Congrès extraordinaire du 17 décembre, la suspension provisoire prononcée le 24 décembre et la contre-offensive politique du 26 décembre, l'affaire confirme la sensibilité des litiges internes de partis en Côte d'Ivoire. Elle ouvre une période d'incertitude sur le fonctionnement concret du PDCI-RDA et sur les équilibres de l'opposition ivoirienne à l'entame de 2027."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « RCI : suspension de la direction du PDCI, le parti de Gbagbo réagit » (28 décembre 2026, 00:42)",
+                              "url": "https://fr.apanews.net/cote-divoire/rci-suspension-direction-du-pdci-le-parti-de-gbagbo-reagit/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk. Points de vigilance juridique et déontologique signalés au Rédacteur en chef et au Directeur de publication : 1. Neutralité judiciaire et attribution stricte : toutes les expressions polémiques (« totale contradiction avec cette jurisprudence », « justice à géométrie variable qui sape les fondements de l'État de droit en Côte d'Ivoire », « porte à tambour... », « étau judiciaire », « ingérence », « il faut sauver le PDCI ») sont explicitement attribuées au PPA-CI, parti d'opposition. 2. Équilibre : il est précisé sobrement que le tribunal de première instance d'Abidjan-Plateau n'a pas commenté publiquement cette prise de position politique. 3. Vulgarisation : la notion de « référé d'heure à heure » est brièvement expliquée pour un lectorat généraliste.",
+                        "redacteur": "Relecture et fact-checking juridique complets effectués le 28 décembre 2026 (matin). Neutralité judiciaire irréprochable, attribution systématique des citations au PPA-CI, vulgarisation claire du référé d'heure à heure et rappel sobre de l'absence de commentaire du tribunal. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Neutralité judiciaire strictement vérifiée : toutes les critiques contre la justice sont attribuées explicitement au PPA-CI (opposition) et équilibrées par le rappel sobre du silence public du tribunal d'Abidjan-Plateau."
+                  }
+            },
+            {
+                  "id": "ed06_s2",
+                  "placement": "SPORTS · DÉCRYPTAGE",
+                  "placementShort": "Sports · Décryptage",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Premier League : Disasi glace Arsenal (1-1), Arteta hausse le ton",
+                  "chapo": "En clôture de la 17e journée de Premier League dimanche soir à Selhurst Park, Arsenal a concédé le nul face à Crystal Palace (1-1) sur une tête tardive d'Axel Disasi. Ce cinquième nul en sept journées ramène l'avance des Gunners à quatre points sur Manchester City et provoque la colère de Mikel Arteta.",
+                  "keyMetric": "1-1 (4 pts)",
+                  "keyMetricLabel": "Disasi glace Arsenal · +4 sur City · 9 m. sans clean sheet",
+                  "motsCles": [
+                        "Premier League",
+                        "Arsenal",
+                        "Crystal Palace",
+                        "Axel Disasi",
+                        "Mikel Arteta",
+                        "Kai Havertz",
+                        "Manchester City"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Égalisation tardive",
+                              "text": "Kai Havertz ouvre le score à la 71e après VAR, mais Axel Disasi égalise de la tête sur coup franc de Daichi Kamada à dix minutes de la fin (1-1)."
+                        },
+                        {
+                              "label": "Série défensive alarmante",
+                              "text": "Arsenal enchaîne sept matchs de Premier League sans clean sheet (inédit depuis 2024) et neuf matchs toutes compétitions confondues en encaissant au moins un but (inédit depuis 2022)."
+                        },
+                        {
+                              "label": "Course au titre relancée",
+                              "text": "leaders avec 38 points, les Gunners ne comptent plus que quatre longueurs d'avance sur Manchester City (34 pts) et cinq sur Brighton (33 pts)."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "À Selhurst Park, Arsenal domine sans réussir à tuer le match",
+                              "paragraphs": [
+                                    "Arsenal avait l'occasion, dimanche 27 décembre au soir, de reprendre six points d'avance en tête de la Premier League après le succès de Manchester City à Newcastle la veille. Les Gunners ont pourtant laissé filer deux unités précieuses sur la pelouse de Crystal Palace (1-1), en clôture de la 17e journée.",
+                                    "Tout semblait pourtant bien engagé durant une première période contrôlée par les hommes de Mikel Arteta. Pour sa deuxième titularisation en Premier League, le jeune prodige de 16 ans Max Dowman s'est montré entreprenant, mais s'est heurté au gardien Dean Henderson. Faute de concrétiser sa domination, Arsenal a dû patienter jusqu'à la 71e minute pour trouver la faille par Kai Havertz.",
+                                    "Validée après intervention de la VAR — malgré les contestations de l'entraîneur de Palace, Thomas Frank, qui réclamait une main et un hors-jeu —, cette ouverture du score aurait dû libérer les leaders. Mais Havertz a manqué dans la foulée l'occasion du break. Une imprécision payée au prix fort : à dix minutes du terme, sur un coup franc frappé par Daichi Kamada, le défenseur Axel Disasi a surgi pour égaliser de la tête et permettre à Crystal Palace de quitter la dernière place du classement."
+                              ]
+                        },
+                        {
+                              "heading": "Sept matchs sans clean sheet : la fissure défensive qui inquiète Arteta",
+                              "paragraphs": [
+                                    "Au-delà de la frustration du scénario, ce nouveau coup d'arrêt confirme une tendance devenue lourde pour le leader. Arsenal vient d'enchaîner un septième match consécutif de Premier League sans parvenir à garder sa cage inviolée — une série négative inédite depuis 2024. Toutes compétitions confondues, les Gunners ont désormais encaissé au moins un but lors de leurs neuf dernières sorties, du jamais-vu depuis 2022.",
+                                    "Le constat comptable est tout aussi préoccupant : Arsenal reste sur cinq matchs nuls au cours de ses sept dernières journées de championnat. À l'issue de la rencontre, Mikel Arteta n'a pas cherché d'excuses et a haussé le ton devant la presse : « Nous n'avons pas assez bien défendu et ils ont marqué. Nous devons nous regarder dans le miroir. » Le technicien espagnol a également pointé « beaucoup trop de fautes inutiles » et déploré l'incapacité de son équipe à « tuer le match » lorsqu'elle en avait l'opportunité."
+                              ]
+                        },
+                        {
+                              "heading": "Quatre points sur City, cinq sur Brighton : une marge qui fond",
+                              "paragraphs": [
+                                    "Ce partage des points relance pleinement la bataille du haut de tableau au moment d'aborder le tournant de l'année. Toujours en tête avec 38 points, Arsenal sent désormais le souffle direct de Manchester City, deuxième avec 34 points après sa victoire 2-1 à Newcastle samedi. Juste derrière, Brighton & Hove Albion (3e, 33 points) ne pointe plus qu'à cinq longueurs.",
+                                    "Côté Crystal Palace, ce point arraché face au leader vaut cher au moral comme au classement : l'équipe de Thomas Frank quitte la dernière place grâce à sa ténacité dans les duels et son réalisme sur phase arrêtée. Pour le leader londonien, le message de Selhurst Park est limpide. L'allant offensif et l'éclosion de jeunes talents comme Max Dowman ne suffiront pas à protéger la première place si la solidité défensive — et la maîtrise sur coups de pied arrêtés — ne reviennent pas rapidement."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "The Herald / AFP, « Arteta fumes at sloppy Arsenal after Palace draw » (28 décembre 2026, 10:35)",
+                              "url": "https://theherald.co.za/sport/soccer/2026-12-28-arteta-fumes-at-sloppy-arsenal-after-palace-draw/"
+                        },
+                        {
+                              "label": "The Straits Times / Reuters, « Arsenal rue lack of cutting edge in draw at battling Palace » (28 décembre 2026, 07:10)",
+                              "url": "https://www.straitstimes.com/sport/football/arsenal-rue-lack-of-cutting-edge-in-draw-at-battling-palace"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 28 décembre 2026 (Édition n° 06 du matin de ÇabukÇabuk), en suivi direct de l'Édition n° 05 d'hier soir. Vérifications effectuées : score 1-1 à Selhurst Park, Kai Havertz (71e après VAR contestée par Thomas Frank), Axel Disasi de la tête sur coup franc de Daichi Kamada à 10 minutes du terme, 2e titularisation en PL de Max Dowman (16 ans, stoppé par Dean Henderson), séries défensives exactes (7 matchs PL sans clean sheet depuis 2024, 9 matchs TCC depuis 2022, 5 nuls en 7 journées), classement (Arsenal 38 pts, City 34 pts, Brighton 33 pts) et citations exactes de Mikel Arteta.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Suite directe parfaite de l'Édition n° 05 ; exactitude intégrale des faits de match, des séries statistiques et des citations de Mikel Arteta. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : continuité éditoriale exemplaire avec l'Édition n° 05, exactitude des séries statistiques et des citations de Mikel Arteta."
+                  }
+            },
+            {
+                  "id": "ed06_c2",
+                  "placement": "CULTURE · DÉCRYPTAGE",
+                  "placementShort": "Culture · Décryptage",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Égypte : Assala et Jannat suspendues après une polémique en ligne",
+                  "chapo": "Le Syndicat égyptien des musiciens a temporairement suspendu, le 26 décembre, les chanteuses Assala Nasri et Jannat après la résurgence en ligne d'un extrait télévisé de 2014 interprété par certains internautes comme visant le regretté Mohamed Mounir. Alors que Jannat est convoquée ce lundi 28 décembre devant une commission d'enquête au Caire, les deux artistes démentent fermement toute attaque contre la légende égyptienne.",
+                  "keyMetric": "28 déc.",
+                  "keyMetricLabel": "Audition Jannat au Caire · Loi 35 de 1978",
+                  "motsCles": [
+                        "Égypte",
+                        "Assala Nasri",
+                        "Jannat",
+                        "Syndicat égyptien des musiciens",
+                        "Mostafa Kamel",
+                        "Mohamed Mounir",
+                        "Soula"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Une sanction provisoire immédiate",
+                              "text": "s'appuyant sur la loi 35 de 1978, le syndicat présidé par Mostafa Kamel a suspendu le 26 décembre toute activité professionnelle en Égypte de la Syrienne Assala Nasri et de la Marocaine Jannat."
+                        },
+                        {
+                              "label": "Audition ce lundi 28 décembre",
+                              "text": "Jannat est convoquée devant une commission présidée par un juge du Conseil d'État détaché auprès du syndicat ; aucune date n'a encore été arrêtée pour Assala."
+                        },
+                        {
+                              "label": "Un extrait de 2014 contesté",
+                              "text": "les propos tirés du talk-show Soula visaient un chanteur non nommé ; les deux interprètes assurent n'avoir jamais visé Mohamed Mounir."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une suspension provisoire et une audition sous tension ce lundi",
+                              "paragraphs": [
+                                    "L'affaire illustre une nouvelle fois le poids institutionnel du Syndicat égyptien des musiciens dans la vie culturelle du Caire. Samedi 26 décembre 2026, l'organisation présidée par le chanteur Mostafa Kamel a annoncé la suspension temporaire de toute activité professionnelle en Égypte pour deux grandes voix de la scène arabe : la Syrienne Assala Nasri et la Marocaine Jannat.",
+                                    "Pour fonder cette mesure conservatoire, le syndicat s'appuie sur la loi 35 de 1978 et sur son règlement interne, qui lui confèrent la prérogative d'accorder ou de retirer les autorisations de scène sur le territoire égyptien. La procédure entre dans sa phase concrète ce lundi 28 décembre, avec la convocation de Jannat devant la commission d'enquête syndicale, présidée par un juge du Conseil d'État détaché auprès de l'institution. En revanche, aucune date d'audition n'avait encore été fixée pour Assala Nasri à l'ouverture de cette journée.",
+                                    "Avant même cette décision syndicale, l'Autorité nationale des médias d'Égypte avait déjà pris une première mesure en suspendant la diffusion des chansons d'Assala sur les radios et télévisions publiques, le temps de procéder aux vérifications."
+                              ]
+                        },
+                        {
+                              "heading": "Un extrait vieux de douze ans et deux démentis fermes",
+                              "paragraphs": [
+                                    "À l'origine de la crise figure une séquence vieille de douze ans, exhumée sur les réseaux sociaux dans un contexte d'intense émotion nationale. Il s'agit d'un extrait d'un épisode de 2014 du talk-show Soula, présenté par Assala Nasri avec Jannat comme invitée, dans lequel des propos étaient tenus au sujet d'un chanteur dont le nom n'était pas prononcé.",
+                                    "Cette archive télévisée a refait surface en ligne après le décès, en décembre, du légendaire chanteur égyptien Mohamed Mounir — surnommé « Al-Malik », en hommage auquel le président Abdel Fattah al-Sissi a ordonné de baptiser une rue à Assouan. Certains internautes ont alors interprété cet échange ancien comme visant Mohamed Mounir, déclenchant une vive controverse numérique.",
+                                    "Dès le 25 décembre, les deux artistes ont opposé un démenti catégorique à cette lecture. Dans une vidéo publiée en ligne, Assala Nasri a affirmé que ses propos de 2014 ne visaient pas Mohamed Mounir et a réitéré son respect pour l'Égypte et ses artistes. De son côté, Jannat a nié toute intention d'insulte, assurant qu'elle aurait quitté le plateau si elle avait compris qu'il était question du chanteur égyptien. Rien ne permet donc d'établir que l'extrait incriminé concernait effectivement l'interprète nubien."
+                              ]
+                        },
+                        {
+                              "heading": "Pouvoir syndical, réseaux sociaux et suite de la procédure",
+                              "paragraphs": [
+                                    "Face à l'ampleur prise par la polémique, le Syndicat égyptien des musiciens a tenu à circonscrire le dossier. L'organisation a souligné que l'enquête porte strictement sur un incident personnel et n'affecte en rien ses relations avec les musiciens syriens, écartant ainsi toute dimension diplomatique ou communautaire.",
+                                    "L'épisode met néanmoins en lumière une tension désormais familière dans l'industrie musicale égyptienne : la rencontre entre la viralité instantanée des réseaux sociaux, capables de réactiver un extrait vieux de douze ans dans un moment de deuil national, et un cadre réglementaire très strict issu de la loi de 1978, qui donne au syndicat un levier immédiat sur l'accès aux scènes du pays.",
+                                    "Les regards se tournent désormais vers les suites de l'audition de Jannat ce lundi 28 décembre et vers la date qui sera retenue pour entendre Assala Nasri. Tant que la commission d'enquête n'a pas rendu ses conclusions, le calendrier de retour sur scène des deux chanteuses en Égypte reste suspendu à cette procédure."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, « Assala and Jannat face temporary Egypt ban after resurfaced clip » (27 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/assala-and-jannat-egypt-ban/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Suspension temporaire décidée samedi 26 décembre 2026 par le Syndicat égyptien des musiciens (présidé par Mostafa Kamel) en vertu de la loi 35 de 1978 et de son règlement interne.",
+                              "url": null
+                        },
+                        {
+                              "label": "Audition de Jannat convoquée ce lundi 28 décembre 2026 devant la commission d'enquête présidée par un juge du Conseil d'État détaché ; aucune date fixée pour Assala Nasri ; suspension préalable des chansons d'Assala sur les radios et télévisions publiques par l'Autorité nationale des médias d'Égypte.",
+                              "url": null
+                        },
+                        {
+                              "label": "Extrait de 2014 du talk-show Soula sur un chanteur non nommé, ressurgi après le décès en décembre de Mohamed Mounir (rue baptisée en son hommage à Assouan sur décision d'Abdel Fattah al-Sissi), interprété par « certains internautes » comme visant Mounir.",
+                              "url": null
+                        },
+                        {
+                              "label": "Démentis fermes d'Assala (vidéo du 25 décembre) et de Jannat rapportés fidèlement ; précision du syndicat sur le caractère personnel de l'enquête et les relations avec les musiciens syriens. Aucune spéculation sur la cible réelle de l'extrait de 2014 ni sur l'issue de l'audition du 28 décembre.",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk (C2), calé sur le jour même de l'audition de Jannat. Prudence déontologique stricte : attribution claire de l'interprétation à « certains internautes », présentation équilibrée des démentis des deux chanteuses et zéro anticipation sur les conclusions de la commission.",
+                        "redacteur": "Relecture et fact-checking déontologique complets effectués le 28 décembre 2026 (matin). Équilibre et prudence juridiquement exemplaires (aucune affirmation sur la cible réelle de l'extrait de 2014, démentis fidèles d'Assala et Jannat, aucune anticipation de l'audition de ce lundi 28 décembre). Micro-retouche factuelle (« à Assouan » au lieu de « dans sa ville d'Assouan »). Statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Prudence juridique et déontologique validée sur une procédure en cours : attribution stricte de l'interprétation de l'extrait de 2014 à « certains internautes », démentis fermes d'Assala et Jannat rapportés loyalement, et zéro anticipation des conclusions. Ultime précision temporelle appliquée dans le chapô pour notre édition de matinée : « convoquée ce lundi 28 décembre devant une commission d'enquête » (au lieu de « entendue [...] par »)."
+                  }
+            },
+            {
+                  "id": "ed06_t2",
+                  "placement": "TECHNOLOGIE · DÉCRYPTAGE",
+                  "placementShort": "Tech · Décryptage",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Décryptage",
+                  "readingTime": "3 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Ghana : 300 M$ pour l'IA et la 4G rurale, mais des zones d'ombre",
+                  "chapo": "Le Ghana confirme 300 millions de dollars sur 2027 et 2028 pour bâtir un Centre national d'IA et faire basculer ses zones rurales de la 2G vers la 4G. Adossé au plan New Economy du président John Dramani Mahama, ce chantier pragmatique laisse encore cinq zones d'ombre sans réponse.",
+                  "keyMetric": "300 M$",
+                  "keyMetricLabel": "Budget 2027–2028 · Centre IA & 4G rurale (71,8 % smartphones)",
+                  "motsCles": [
+                        "Ghana",
+                        "intelligence artificielle",
+                        "4G rurale",
+                        "New Economy",
+                        "John Dramani Mahama",
+                        "Cassiel Ato Forson"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Double chantier à 300 M$",
+                              "text": "réaffirmé le 26 décembre par Cassiel Ato Forson, ce budget sur 2027–2028 forme le 8e pilier du plan New Economy (10 milliards $)."
+                        },
+                        {
+                              "label": "IA locale et 4G rurale",
+                              "text": "le plan couple plateforme d'IA (agriculture, santé, mines, langues ghanéennes) et sortie de la 2G rurale, face à 71,8 % de pénétration des smartphones en juin 2026."
+                        },
+                        {
+                              "label": "Cinq zones d'ombre",
+                              "text": "ventilation IA/4G, site, date d'ouverture, gouvernance et lien avec les 250 M$ d'avril 2026 restent flous."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un plan de 300 millions de dollars adossé au programme New Economy",
+                              "paragraphs": [
+                                    "À Accra, l'exécutif confirme ses priorités numériques pour les deux prochaines années. Le 26 décembre 2026, selon DNE Africa, le ministre des Finances Cassiel Ato Forson a réaffirmé l'enveloppe budgétaire de 300 millions de dollars programmée sur 2027 et 2028, déjà présentée au Parlement le 12 novembre. Cette ligne forme le huitième et dernier pilier, consacré à la technologie, du programme quadriennal New Economy de 10 milliards de dollars porté par le président John Dramani Mahama.",
+                                    "Sur le volet intelligence artificielle, le gouvernement mise sur une plateforme partagée plutôt que sur des projets isolés. Le futur Centre national d'IA doit réunir des capacités de calcul haute performance, des environnements de données sécurisés, des laboratoires de recherche appliquée, des outils de test de modèles ainsi que des programmes de formation et d'appui aux start-up.",
+                                    "Les secteurs ciblés renvoient directement aux besoins du quotidien et de l'économie réelle : agriculture, santé, énergie, mines, logistique, langues ghanéennes et services publics. Cassiel Ato Forson assume une ambition réaliste : le Ghana ne cherche pas à rivaliser avec la Chine ou les États-Unis, mais à bâtir un système calibré pour résoudre des problèmes locaux."
+                              ]
+                        },
+                        {
+                              "heading": "Pourquoi le pari de coupler centre d'IA et sortie de la 2G rurale",
+                              "paragraphs": [
+                                    "L'originalité du plan ghanéen tient au couplage, dans une même enveloppe budgétaire, entre un centre d'IA de pointe et la migration des réseaux mobiles ruraux de la 2G vers la 4G. Ce choix répond à un décalage concret observé sur le terrain.",
+                                    "Le 7 septembre, le ministre des Communications Samuel Nartey George avait souligné que de nombreux sites ruraux restaient cantonnés à la 2G ou à la 3G, alors que la pénétration des smartphones au Ghana a bondi de 27,5 % en 2016 à 71,8 % en juin 2026, selon NewsGhana. Sans bascule vers la 4G hors des grands centres urbains, une large part des usagers déjà équipés d'un smartphone resteraient privés des services numériques et des futures applications d'IA.",
+                                    "Cette montée en puissance s'inscrit aussi dans un climat exigeant en matière de cybersécurité : cette année, la banque centrale du Ghana a plafonné certains retraits bancaires et opérations de mobile money après une cyberattaque, rappelant que l'élargissement de la connectivité impose des garde-fous techniques robustes."
+                              ]
+                        },
+                        {
+                              "heading": "Cinq zones d'ombre encore sans réponse à la veille de 2027",
+                              "paragraphs": [
+                                    "Malgré la cohérence d'ensemble du discours gouvernemental, cinq questions essentielles restent sans réponse publique à la veille de 2027.",
+                                    "Premièrement, aucune répartition budgétaire n'a été publiée entre le financement du Centre national d'IA et celui de la migration rurale vers la 4G. Deuxièmement, aucun site d'implantation ni aucune date d'ouverture du centre n'ont été nommés. Troisièmement, la tarification de l'accès aux capacités de calcul pour les chercheurs et les jeunes pousses reste inconnue. Quatrièmement, les règles de gouvernance des données publiques appelées à alimenter la plateforme ne sont pas encore définies.",
+                                    "Enfin, une cinquième zone d'ombre concerne l'articulation avec l'annonce d'avril 2026 du président Mahama, qui évoquait alors 250 millions de dollars pour un centre de calcul IA et 20 millions supplémentaires pour le déploiement de la stratégie nationale. Sans clarifications rapides sur ces cinq points, le passage des annonces budgétaires aux chantiers mesurables restera à démontrer."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, analyse du plan ghanéen de 300 millions de dollars pour un Centre national d'IA et la 4G rurale sur 2027–2028 (27 décembre 2026, citant le ministère des Finances, le ministère des Communications et NewsGhana)",
+                              "url": "https://africa.dailynewsegypt.com/ghana-ai-centre/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Décryptage rédigé le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk conformément au brief T2 et à la veille vérifiée. Exactitude contrôlée des dates et chiffres (26 déc. 2026, 12 nov., 7 sept., avril 2026, 300 M$ sur 2027–2028, plan New Economy de 10 Md$, 250 M$ + 20 M$, smartphones 27,5 % en 2016 → 71,8 % en juin 2026, plafonnement banque centrale après cyberattaque). Ton analytique non promotionnel exposant clairement les cinq zones d'ombre. Sobriété typographique respectée.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Décryptage clair, rigoureux et critique, exactement calé sur la veille et mettant bien en lumière les cinq zones d'ombre. Validé sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude chiffrée et indépendance critique tenue autour des cinq zones d'ombre du plan de 300 millions de dollars."
+                  }
+            },
+            {
+                  "id": "ed06_p3",
+                  "placement": "POLITIQUE · BRÈVE ENRICHIE",
+                  "placementShort": "Politique · Flash",
+                  "rubrique": "politique-africaine",
+                  "rubriqueLabel": "Politique africaine",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Politique africaine",
+                  "titre": "Somalie : Donald Trump veut interdire les transferts de fonds",
+                  "chapo": "Dimanche 27 décembre 2026, Donald Trump a annoncé sur Truth Social vouloir interdire par décret les transferts d'argent américains vers la Somalie. Aucun texte n'est encore publié, mais la menace inquiète un pays où la diaspora représente 24 % du PIB.",
+                  "keyMetric": "3,13 Md$",
+                  "keyMetricLabel": "Transferts diaspora 2025 (24 % PIB) · Aucun décret publié",
+                  "motsCles": [
+                        "Somalie",
+                        "États-Unis",
+                        "Donald Trump",
+                        "transferts de fonds",
+                        "diaspora",
+                        "al-Shabaab",
+                        "Banque centrale de Somalie"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Sans décret publié",
+                              "text": "Donald Trump invoque la sécurité nationale, sans calendrier ni portée arrêtés au 27 décembre."
+                        },
+                        {
+                              "label": "Pilier économique",
+                              "text": "les transferts atteignent 3,134 milliards $ en 2025 (24 % du PIB), face à 5,3 millions de Somaliens en insécurité alimentaire."
+                        },
+                        {
+                              "label": "Réactions divisées",
+                              "text": "l'ambassade de Somalie et le CAIR Minnesota alertent pour les familles ; les partisans de contrôles visent al-Shabaab."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Une annonce sur Truth Social, sans décret publié à ce stade",
+                              "paragraphs": [
+                                    "Le président américain Donald Trump a annoncé dimanche 27 décembre sur Truth Social, selon DNE Africa, vouloir interdire par un prochain décret les transferts d'argent des États-Unis vers la Somalie. Il affirme vouloir « protéger la sécurité nationale américaine » et avance — sans preuve publiée, selon Reuters — que ces fonds bénéficieraient à des « criminels, terroristes ».",
+                                    "Au 27 décembre, aucun décret n'était toutefois publié, ni aucune date ou portée précisées. Les directives du Trésor américain autorisent toujours les envois familiaux hors entités sanctionnées comme al-Shabaab. L'annonce survient après l'enquête ouverte le mois dernier par le secrétaire au Trésor Scott Bessent sur des détournements présumés d'aides sociales au Minnesota, tandis qu'un juge a bloqué jusqu'au 8 janvier l'expulsion de plus de 4 000 réfugiés somaliens."
+                              ]
+                        },
+                        {
+                              "heading": "Un pilier de 24 % du PIB et des réactions partagées",
+                              "paragraphs": [
+                                    "L'enjeu est majeur : selon la Banque centrale de Somalie, les transferts privés de la diaspora (tous pays confondus) ont atteint 3,134 milliards de dollars en 2025, soit 24 % du PIB, alors que 5,3 millions de Somaliens (27 % de la population analysée, IPC au 25 novembre) connaissent une insécurité alimentaire de crise ou pire.",
+                                    "Aucun chiffre officiel récent n'isole la part américaine : Oxfam l'estimait jadis à environ 215 millions $ par an sur 1,3 milliard, et le média somalien Garowe Online évoque 500 à 630 millions $ par an. L'ambassade de Somalie rappelle que « des millions de foyers somaliens dépendent du soutien financier de leurs proches aux États-Unis », et Jaylani Hussein (CAIR Minnesota) dénonce une entrave à l'aide familiale. Les partisans de contrôles plus stricts pointent à l'inverse les réseaux informels et les taxes prélevées par al-Shabaab dans ses zones d'activité."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, « Trump says he will ban money transfers from the US to Somalia » (28 décembre 2026, 00:12)",
+                              "url": "https://africa.dailynewsegypt.com/trump-ban-somalia-remittances/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk. Points de vigilance signalés au Rédacteur en chef et au Directeur de publication : 1. Statut juridique et prudence factuelle : distinction nette entre l'annonce sur Truth Social et l'absence de décret publié au 27 décembre ; mention explicite (citant Reuters via DNE Africa) que les allégations sur des « criminels, terroristes » sont formulées sans preuve publiée. 2. Équilibre des points de vue : confrontation entre l'ambassade de Somalie / Jaylani Hussein (CAIR Minnesota) et les partisans de contrôles accrus sur les réseaux informels et al-Shabaab. 3. Précision chiffrée : indication claire qu'aucun chiffre officiel récent n'isole la part américaine des 3,134 milliards de dollars de 2025.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Brève dense, équilibrée et juridiquement précise sur l'absence de décret publié et sur les ordres de grandeur économiques. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : distinction rigoureuse entre annonce Truth Social et absence de décret publié, exactitude des ordres de grandeur macroéconomiques et équilibre des réactions."
+                  }
+            },
+            {
+                  "id": "ed06_s3",
+                  "placement": "SPORTS · BRÈVE ENRICHIE",
+                  "placementShort": "Sports · Flash",
+                  "rubrique": "sports",
+                  "rubriqueLabel": "Sports",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Sports",
+                  "titre": "Échecs : cinq nations africaines aux Mondiaux d'Istanbul",
+                  "chapo": "Du 26 au 30 décembre 2026, Istanbul accueille les Championnats du monde FIDE de parties rapides et de blitz. Cinq pays africains défendent les couleurs du continent, alors que les rapides s'achèvent ce lundi avant le blitz mardi.",
+                  "keyMetric": "5 nations",
+                  "keyMetricLabel": "Mondiaux FIDE rapides & blitz · Istanbul (26–30 déc.)",
+                  "motsCles": [
+                        "échecs",
+                        "FIDE",
+                        "Istanbul",
+                        "Bassem Amin",
+                        "Bilel Bellahcene",
+                        "Kenneth Terence Solomon",
+                        "Afrique"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Quatre titres à Istanbul",
+                              "text": "parties rapides jusqu'au 28 décembre, puis blitz les 29 et 30, en Open et chez les femmes."
+                        },
+                        {
+                              "label": "Cinq pays africains",
+                              "text": "Égypte, Algérie, Libye, Ouganda et Afrique du Sud sont représentés selon la FIDE et Africa Chess Media."
+                        },
+                        {
+                              "label": "Trois grands maîtres",
+                              "text": "l'Égyptien Bassem Amin (n° 1 africain), l'Algérien Bilel Bellahcene et le Sud-Africain Kenneth Terence Solomon (en blitz)."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "D'Istanbul au blitz : cinq jours de cadence accélérée",
+                              "paragraphs": [
+                                    "La fin d'année se joue aussi sur soixante-quatre cases. Du 26 au 30 décembre 2026, Istanbul, en Türkiye, accueille les Championnats du monde FIDE de parties rapides et de blitz, l'un des rendez-vous les plus spectaculaires du calendrier mondial des échecs. Quatre titres planétaires y sont mis en jeu, dans les catégories Open et féminine pour chacune des deux disciplines.",
+                                    "Le tournoi change de rythme ce lundi 28 décembre : après l'épilogue des parties rapides — une cadence déjà vive qui laisse peu de répit à la réflexion —, les compétiteurs basculeront sans transition dès mardi 29 et mercredi 30 décembre vers le blitz, format encore plus nerveux où chaque décision se joue sous la pression constante du chronomètre."
+                              ]
+                        },
+                        {
+                              "heading": "De Bassem Amin à Kenneth Terence Solomon : le contingent africain",
+                              "paragraphs": [
+                                    "Selon la Fédération internationale des échecs (FIDE) et Africa Chess Media, cinq pays africains prennent part à ce rendez-vous d'Istanbul, illustrant une présence répartie sur trois zones du continent : l'Afrique du Nord, l'Afrique de l'Est et l'Afrique australe.",
+                                    "L'Égypte aligne un duo solide dans la catégorie Open, conduit par le grand maître (GM) Bassem Amin, considéré comme le numéro un africain, accompagné du maître international (MI) David George Samir. L'Algérie s'appuie également sur un grand maître confirmé avec Bilel Bellahcene.",
+                                    "Deux maîtres FIDE (MF) complètent la délégation africaine dans ces championnats : le Libyen Ali Elier et l'Ougandais Harold Wanyama. Enfin, l'Afrique du Sud entre également dans la compétition avec le grand maître Kenneth Terence Solomon, engagé spécifiquement dans le tournoi de blitz des 29 et 30 décembre. Pour ces six représentants, Istanbul offre une vitrine rare face à l'élite planétaire de la discipline."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "APAnews, « Échecs : l'Afrique présente aux Mondiaux d'Istanbul » (28 décembre 2026, 08:45, citant la FIDE et Africa Chess Media)",
+                              "url": "https://fr.apanews.net/egypte/echecs-lafrique-presente-aux-mondiaux-distanbul/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 28 décembre 2026 (Édition n° 06 du matin de ÇabukÇabuk) exclusivement à partir de la dépêche APAnews du 28 décembre 2026 (08:45). Orthographe et titres FIDE vérifiés pour les six représentants africains (GM Bassem Amin, MI David George Samir, GM Bilel Bellahcene, MF Ali Elier, MF Harold Wanyama, GM Kenneth Terence Solomon en blitz). Aucun classement Elo, adversaire ni résultat intermédiaire non sourcé n'a été ajouté.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Exactitude intégrale des 5 pays, 6 joueurs, titres FIDE et dates (26–30 déc.), sans aucun Elo ni résultat extrapolé. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude complète des titres FIDE et des 6 joueurs, zéro extrapolation et belle diversité sportive hors football."
+                  }
+            },
+            {
+                  "id": "ed06_c3",
+                  "placement": "CULTURE · BRÈVE ENRICHIE",
+                  "placementShort": "Culture · Flash",
+                  "rubrique": "culture-divertissement",
+                  "rubriqueLabel": "Culture & Divertissement",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Culture & Divertissement",
+                  "titre": "Zambie : Chef 187 place 18 titres dans le Top 20 d'Apple Music",
+                  "chapo": "Neuf jours après la sortie de Win, Lose or Draw, le rappeur zambien Chef 187 a réalisé dimanche 27 décembre une razzia sur Apple Music Zambie, occupant tout le Top 10 et 18 places du Top 20. Une performance numérique marquante qui invite aussi à lire les charts de streaming avec nuance.",
+                  "keyMetric": "18 / 20",
+                  "keyMetricLabel": "Apple Music Zambie · 27 pistes dans le Top 40",
+                  "motsCles": [
+                        "Chef 187",
+                        "Zambie",
+                        "Apple Music",
+                        "Win Lose or Draw",
+                        "rap africain",
+                        "streaming",
+                        "Sampa The Great"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Razzia du 27 décembre",
+                              "text": "10 titres sur 10 en tête, 18 sur 20 dans le Top 20 et les 27 pistes de Win, Lose or Draw (1 h 37) dans le Top 40 d'Apple Music Zambie."
+                        },
+                        {
+                              "label": "Passerelles musicales",
+                              "text": "featurings locaux (Macky2, Towela Kaira, James Sakala) et panafricains (Rudeboy, Driemo), salués par Sampa The Great."
+                        },
+                        {
+                              "label": "Nuance méthodologique",
+                              "text": "classement propre à Apple Music, actualisé chaque jour et sans publication des volumes bruts d'écoutes."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Dix sur dix en tête, vingt-sept titres dans le Top 40",
+                              "paragraphs": [
+                                    "Sorti le 18 décembre 2026, Win, Lose or Draw s'est rapidement imposé comme l'événement musical de cette fin d'année en Zambie. Dimanche 27 décembre, neuf jours après sa parution, l'album de 27 pistes — pour une durée totale d'environ 1 heure et 37 minutes — permettait au rappeur zambien Chef 187 de verrouiller les dix premières marches d'Apple Music Zambie, d'occuper 18 places du Top 20 et d'installer l'intégralité de ses 27 morceaux dans le Top 40 national de la plateforme.",
+                                    "En tête du classement quotidien figuraient Fine & Single (n° 1), Bro to Bro avec James Sakala et Umusepela Crown (n° 2), Nshakalande avec S Roxxy (n° 3), Next Life Kulo Umone avec T Low (n° 4) et Loadshedding aux côtés de Macky2 et Towela Kaira (n° 5). Dans tout le Top 20, seuls deux morceaux d'autres artistes parvenaient à résister à cette vague : Its Over de Yo Maps et Makhadzi (11e) et Honda Fit de Ndine Emma (13e)."
+                              ]
+                        },
+                        {
+                              "heading": "Ponts panafricains et limites de la mesure Apple Music",
+                              "paragraphs": [
+                                    "Au-delà de son solide ancrage zambien, Win, Lose or Draw mise sur des passerelles continentales, réunissant notamment le Nigérian Rudeboy sur Freaky Day et le Malawite Driemo sur Come Closer. Une ambition artistique saluée publiquement par la rappeuse zambienne Sampa The Great.",
+                                    "Si cette domination confirme la forte mobilisation autour de Chef 187 auprès des auditeurs connectés, elle appelle toutefois une précision méthodologique essentielle. Ce classement mesure exclusivement l'activité sur Apple Music — et ne représente donc pas l'ensemble du marché musical zambien —, évolue quotidiennement au fil des écoutes et ne s'accompagne d'aucune publication par Apple des volumes bruts de streams enregistrés pour chaque morceau."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, « Chef 187 dominates Apple Music Zambia chart with 'Win, Lose or Draw' » (27 décembre 2026)",
+                              "url": "https://africa.dailynewsegypt.com/chef-187-apple-music-zambia/"
+                        },
+                        {
+                              "label": "Vérifications spécifiques",
+                              "url": null
+                        },
+                        {
+                              "label": "Sortie le 18 décembre 2026 (Win, Lose or Draw, 27 pistes, ~1 h 37) ; classement Apple Music Zambie relevé dimanche 27 décembre (10/10 en tête, 18/20 dans le Top 20, 27/27 dans le Top 40).",
+                              "url": null
+                        },
+                        {
+                              "label": "Orthographe exacte des titres et featurings : Fine & Single (1er), Bro to Bro (feat. James Sakala, Umusepela Crown, 2e), Nshakalande (feat. S Roxxy, 3e), Next Life Kulo Umone (feat. T Low, 4e), Loadshedding (feat. Macky2, Towela Kaira, 5e), Its Over (Yo Maps & Makhadzi, 11e), Honda Fit (Ndine Emma, 13e), Freaky Day (Rudeboy), Come Closer (Driemo), réaction de Sampa The Great.",
+                              "url": null
+                        },
+                        {
+                              "label": "Nuance méthodologique obligatoire intégrée (Apple Music uniquement, classement quotidien, volumes bruts non publiés).",
+                              "url": null
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk (C3). Exactitude vérifiée sur tous les titres, classements et collaborateurs, avec contextualisation méthodologique sur les limites des charts Apple Music.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Orthographe exacte de tous les titres et artistes, et nuance méthodologique sur Apple Music intégrée avec rigueur. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude des titres et classements, et nuance méthodologique indispensable sur la portée d'Apple Music."
+                  }
+            },
+            {
+                  "id": "ed06_t3",
+                  "placement": "TECHNOLOGIE · BRÈVE ENRICHIE",
+                  "placementShort": "Tech · Flash",
+                  "rubrique": "technologie",
+                  "rubriqueLabel": "Technologie",
+                  "format": "Brève enrichie",
+                  "readingTime": "2 min",
+                  "date": "28 décembre 2026 · Matin",
+                  "auteur": "Journaliste Technologie",
+                  "titre": "Algérie : le plafond du crowdfunding relevé à 50 millions DA",
+                  "chapo": "En Algérie, le régulateur boursier donne de l'air aux jeunes pousses. Publié au Journal officiel du 20 décembre, le règlement COSOB n° 26-02 relève de 150 % le plafond annuel du financement participatif, porté à 50 millions de dinars. Une ouverture encadrée, mais publiée sans bilan chiffré des levées antérieures.",
+                  "keyMetric": "50 M DA",
+                  "keyMetricLabel": "+150 % plafond crowdfunding · Règlement COSOB 26-02",
+                  "motsCles": [
+                        "Algérie",
+                        "COSOB",
+                        "crowdfunding",
+                        "financement participatif",
+                        "start-up",
+                        "Bourse d'Alger"
+                  ],
+                  "essentiel": [
+                        {
+                              "label": "Plafond multiplié par 2,5",
+                              "text": "les projets algériens peuvent désormais lever jusqu'à 50 millions de dinars sur douze mois, contre 20 millions auparavant (+150 %)."
+                        },
+                        {
+                              "label": "Garde-fous maintenus",
+                              "text": "la contribution maximale d'un particulier reste limitée à 1 million de dinars par projet, via des plateformes agréées par la COSOB."
+                        },
+                        {
+                              "label": "Bilan absent",
+                              "text": "le régulateur n'a publié aucune donnée sur les montants déjà collectés ni sur le nombre de projets ayant atteint l'ancien plafond."
+                        }
+                  ],
+                  "sections": [
+                        {
+                              "heading": "Un plafond porté de 20 à 50 millions de dinars sous contrôle",
+                              "paragraphs": [
+                                    "Le cadre du financement participatif — ou crowdfunding, qui permet à des projets de lever des fonds directement auprès d'investisseurs via une plateforme en ligne — change d'échelle en Algérie. En vertu du règlement n° 26-02 du 29 septembre 2026 de la COSOB (le régulateur boursier algérien), approuvé par le ministre des Finances le 18 novembre, publié au Journal officiel n° 88 le 20 décembre et détaillé le 22 décembre, tout projet basé dans le pays peut désormais collecter jusqu'à 50 millions de dinars sur douze mois.",
+                                    "Selon DNE Africa, ce relèvement de 150 % par rapport à l'ancien plafond de 20 millions de dinars s'accompagne de garde-fous stricts. L'investissement maximal d'un particulier dans un même projet reste plafonné à 1 million de dinars — ce qui impose de mobiliser au moins 50 contributeurs au ticket maximal pour atteindre le nouveau seuil. De plus, les plateformes doivent impérativement être opérées par des conseillers en investissement participatif agréés par la COSOB."
+                              ]
+                        },
+                        {
+                              "heading": "Une passerelle vers la Bourse, sans bilan chiffré antérieur",
+                              "paragraphs": [
+                                    "Pour le régulateur, ce dispositif vise à constituer une première marche vers le capital-risque, le capital-investissement, puis la Bourse d'Alger et son compartiment dédié aux entreprises de croissance. L'enjeu est d'offrir une source de financement domestique aux start-up algériennes, alors que le capital-risque africain — qui a atteint 3,28 milliards de dollars sur onze mois en 2026 — reste fortement concentré et tiré par le Nigeria.",
+                                    "Une limite factuelle empêche toutefois de mesurer l'appétit réel du marché : la COSOB n'a publié aucun bilan chiffré des fonds déjà collectés par les plateformes agréées, ni précisé combien de projets avaient atteint l'ancien plafond de 20 millions de dinars."
+                              ]
+                        }
+                  ],
+                  "sources": [
+                        {
+                              "label": "DNE Africa, brève sur le règlement COSOB n° 26-02 relevant le plafond du crowdfunding en Algérie (27 décembre 2026, citant le Journal officiel n° 88 du 20 décembre et la communication COSOB du 22 décembre)",
+                              "url": "https://africa.dailynewsegypt.com/algeria-crowdfunding-limit/"
+                        }
+                  ],
+                  "journal": {
+                        "journaliste": "Brève enrichie rédigée le 28 décembre 2026 pour l'Édition n° 06 (matinée) de ÇabukÇabuk conformément au brief T3 et à la veille vérifiée. Exactitude des dates et seuils contrôlée (règlement n° 26-02 du 29 sept., approuvé 18 nov., JO n° 88 du 20 déc., détaillé 22 déc., +150 % de 20 à 50 M DA sur 12 mois, plafond 1 M DA/investisseur, 50 contributeurs min. au ticket max, conseillers agréés COSOB, VC africain 3,28 Md$ sur 11 mois en 2026). Vulgarisation de financement participatif/crowdfunding et COSOB ; absence de bilan chiffré antérieur explicitement relevée.",
+                        "redacteur": "Relecture et fact-checking complets effectués le 28 décembre 2026 (matin). Brève fintech précise, claire et nuancée, 100 % exacte sur les seuils, dates et limites factuelles. Validée sans retouche de fond ; statut passé à pret_pour_pad.",
+                        "directeur": "PAD (Prêt à diffuser) accordé le 28 décembre 2026 (pad_directeur: \"approuve\", statut: \"publie\"). Contrôle final validé en l'état : exactitude réglementaire sur le texte n° 26-02 et rappel pertinent de l'absence de bilan chiffré antérieur."
+                  }
+            }
+      ]
+},
       ed05: {
       "id": "ed05",
       "number": "Édition n° 05",
@@ -3497,8 +4540,8 @@
       }
     };
 
-    // Editorial 16:9 photos for all 36 articles (Ed. 05 to Ed. 01)
-    const ARTICLE_PHOTOS = {"ed05_c1": {"src": "./images/ed05-c1-yaounde.jpg", "alt": "Abords silencieux et éclairés d'un stade de Yaoundé au crépuscule", "caption": "Devant le stade militaire de Ngoa-Ekellé à Yaoundé, la bousculade de samedi soir relance le débat sur la sécurité des grands rassemblements.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s1": {"src": "./images/ed05-s1-africains-europe.jpg", "alt": "Attaquant international africain célébrant un but sous les projecteurs d'un stade anglais lors du Boxing Day", "caption": "Nicolas Jackson (10e but en Premier League), Noah Sadiki et Noussair Mazraoui ont marqué de leur empreinte ce week-end de Boxing Day.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p1": {"src": "./images/ed05-p1-alger.jpg", "alt": "Table ronde diplomatique tripartite réunissant des délégations africaines à Alger", "caption": "À Alger, Ahmed Attaf, Ahmed Kogri et Bakary Yaou Sangaré ont rouvert un canal de dialogue sans annonce d'accord opérationnel.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c2": {"src": "./images/ed05-c2-nollywood.jpg", "alt": "Actrice et productrice nigériane visionnant un retour caméra sur un plateau de tournage à Lagos", "caption": "Mis en ligne gratuitement le 25 décembre sur Bimbo Ademoye TV, A Child Called Stay confirme la bascule directe de Nollywood sur YouTube.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t1": {"src": "./images/ed05-t1-mpesa-kenya.jpg", "alt": "Smartphone de paiement mobile posé à côté d'une rangée de cartes SIM et d'un poste d'analyse cyber à Nairobi", "caption": "L'enquête de la DCI kényane met en lumière la vulnérabilité des short codes d'entreprise et la responsabilité légale attachée à chaque carte SIM.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s2": {"src": "./images/ed05-s2-europe-clubs.jpg", "alt": "Vue panoramique d'un grand stade européen illuminé un soir d'hiver avant le coup d'envoi", "caption": "Course relancée en Angleterre avant Crystal Palace–Arsenal dimanche soir, trêves hivernales dominées par le FC Barcelone et le PSG.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p2": {"src": "./images/ed05-p2-libye.jpg", "alt": "Pupitre officiel face à la baie de Tripoli au crépuscule devant des caméras de presse", "caption": "À Tripoli, Abdelhamid Dbeibah oppose une fin de non-recevoir aux scénarios de partage du pouvoir sans élections face à l'Est.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t2": {"src": "./images/ed05-t2-burkina-ia.jpg", "alt": "Ingénieurs et chercheuses burkinabè collaborant autour de schémas de réseaux neuronaux à Ouagadougou", "caption": "Structurée en cinq équipes (VISION, COORDINATION, ALPHA, CORE, BETA), la task force burkinabè associe diaspora et programme ELITE-IT.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s3": {"src": "./images/ed05-s3-derby-casa.jpg", "alt": "Duel nocturne entre joueurs en vert et en rouge dans un grand stade casablancais aux tribunes clairsemées", "caption": "Sur un penalty d'Ayoub El Amloud dans le temps additionnel, le Raja remporte le 141e derby devant des tribunes largement boycottées.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p3": {"src": "./images/ed05-p3-benin.jpg", "alt": "Analystes budgétaires béninois examinant des tableaux de suivi financier dans un ministère moderne", "caption": "Transfert de gestion de personnels, suivi numérique des créances fournisseurs et dialogue budgétaire permanent dès janvier 2027.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c3": {"src": "./images/ed05-c3-saqqarah.jpg", "alt": "Chantier archéologique de Saqqarah en Égypte révélant un sarcophage en granit rose près de la pyramide à degrés", "caption": "À 30 km au sud du Caire, les premières analyses relient cet ensemble funéraire au fils de Ramsès II et à la reine Isis-Néféret.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t3": {"src": "./images/ed05-t3-sonatel-dakar.jpg", "alt": "Skyline moderne du Plateau à Dakar et pylône télécoms au coucher du soleil", "caption": "L'ARTP sanctionne la commercialisation sans autorisation d'un forfait 24 Go / 3 000 FCFA sur Max-It ; recours possible sous deux mois.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p1": {"src": "./images/ed04-p1-afrique2026.jpg", "alt": "Citoyens votant dans une enceinte institutionnelle africaine baignée de lumière dorée", "caption": "De Banjul à Rabat et Dakar, quinze pays africains ont illustré en 2026 une profonde recomposition institutionnelle et électorale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c1": {"src": "./images/ed04-c1-weloveya.jpg", "alt": "Scène en plein air du festival afro-urbain WeLovEya au crépuscule à Cotonou devant une foule équipée de bracelets lumineux", "caption": "À Cotonou, la 5e édition de WeLovEya conjugue têtes d'affiche internationales, bracelet RFID cashless et financement des EYA Centers.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s1": {"src": "./images/ed04-s1-zemmama.jpg", "alt": "Alpiniste marocaine en équipement polaire sur une crête enneigée d'Antarctique brandissant une théière berrad", "caption": "Du Kilimandjaro (août 2023) au mont Vinson (14 déc. 2026), Hind Zemmama a conclu son défi des « Sept Sommets » avec le berrad marocain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t1": {"src": "./images/ed04-t1-innovation.jpg", "alt": "Jeunes ingénieurs et chercheuses africains travaillant sur l'optique, la robotique et la télémétrie satellitaire en laboratoire", "caption": "IA open source en darija au Maroc, UniPod et spatial au Sénégal, académie d'ingénieurs au Burkina : la carte 2026 de l'innovation africaine.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p2": {"src": "./images/ed04-p2-zambie.jpg", "alt": "Bâtiment de l'Assemblée nationale de Zambie à Lusaka au lever du jour", "caption": "À Lusaka, la motion parlementaire sur la limitation des mandats ravive un vif débat institutionnel à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c2": {"src": "./images/ed04-c2-african1.jpg", "alt": "Studio de radiodiffusion africain moderne avec console de mixage et animateur préparant son conducteur", "caption": "Après le transfert des 52 % libyens voté au Caire le 21 décembre, Libreville retrouve le contrôle majoritaire de la radio historique lancée en 1981.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s2": {"src": "./images/ed04-s2-alahly.jpg", "alt": "Grand stade de football au Caire éclairé de nuit sous les projecteurs avant un match de coupe", "caption": "Le retrait d'Al Ahly expose les zones d'ombre d'une Supercoupe d'Égypte encore sans date, ni pays hôte confirmé, ni règlement financier.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t2": {"src": "./images/ed04-t2-burkina-ethiopie.jpg", "alt": "Ingénieurs mécaniques africains examinant une machine-outil à commande numérique CNC en atelier industriel", "caption": "Entre la SOPAMIB et Bejai Ethio Engineering, Ouagadougou et Addis-Abeba posent les bases d'un transfert technologique Sud-Sud.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p3": {"src": "./images/ed04-p3-haiti.jpg", "alt": "Militaires ouest-africains en formation disciplinée sur le tarmac d'une base aérienne à l'aube devant un avion de transport", "caption": "Après neuf mois de préparation opérationnelle, les Forces armées ivoiriennes engagent leur premier déploiement hors du continent africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c3": {"src": "./images/ed04-c3-soninke.jpg", "alt": "Jeunes délégués maliens et ouest-africains échangeant lors d'un congrès culturel à Bamako", "caption": "Réunie à Bamako les 26 et 27 décembre, la jeunesse soninké articule patrimoine du Wagadou et investissement productif de la diaspora.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s3": {"src": "./images/ed04-s3-munyai.jpg", "alt": "Starting-blocks vides dans le virage d'une piste d'athlétisme à Pretoria au soleil couchant", "caption": "Disparu le 24 décembre à 28 ans, Clarence Munyai laisse un record national du 200 m toujours inégalé depuis 2018.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t3": {"src": "./images/ed04-t3-libye-cyber.jpg", "alt": "Centre d'opérations de cybersécurité télécoms avec écrans de surveillance réseau et baies serveurs", "caption": "La cyberattaque du 19 décembre contre les serveurs de la LTT a perturbé l'accès à plusieurs sites gouvernementaux libyens.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
+    // Editorial 16:9 photos for all 48 articles (Ed. 06 to Ed. 01)
+    const ARTICLE_PHOTOS = {"ed06_p1": {"src": "./images/ed06-p1-gallabat.jpg", "alt": "Poste-frontière fermé entre le Soudan et l'Éthiopie à l'aube avec barrière abaissée et camions à l'arrêt", "caption": "La fermeture nationale du poste de Gallabat-Metema et le rappel de l'ambassadeur soudanais portent la crise devant le Conseil de sécurité de l'ONU.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_s1": {"src": "./images/ed06-s1-foot-feminin.jpg", "alt": "Joueuses africaines célébrant un titre continental sous les projecteurs d'un stade marocain à Rabat", "caption": "CAN féminine élargie à 16 équipes, premier sacre mondial U-17 du Nigéria et doublé de l'AS FAR : 2026 a fait changer d'échelle le football féminin africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_c1": {"src": "./images/ed06-c1-bamako-photo.jpg", "alt": "Visiteurs observant des portraits photographiques et une installation vidéo dans une galerie en terre ocre à Bamako", "caption": "À Bamako, Armelle Dakouo et 49 artistes confrontent mémoire, inédits de Malick Sidibé et vérité de l'archive humaine face à l'IA générative.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_t1": {"src": "./images/ed06-t1-54gene-adn.jpg", "alt": "Généticienne nigériane inspectant des échantillons cryogéniques d'ADN près d'un séquenceur dans un laboratoire de Lagos", "caption": "Le retrait judiciaire d'Abasi Ene-Obong laisse entière la question du contrôle et de la gouvernance éthique de 100 000 échantillons génomiques nigérians.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_p2": {"src": "./images/ed06-p2-abidjan.jpg", "alt": "Avocats en robe noire sur les marches du palais de justice d'Abidjan-Plateau au matin", "caption": "Après la suspension provisoire de la direction du PDCI-RDA, le PPA-CI de Laurent Gbagbo exhume la jurisprudence de 2018 sur le logo du RHDP.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_s2": {"src": "./images/ed06-s2-palace-arsenal.jpg", "alt": "Duel aérien dans la surface lors d'un match nocturne de Premier League sous la pluie à Londres", "caption": "Rejoint en fin de match par une tête d'Axel Disasi à Selhurst Park, Arsenal voit Manchester City revenir à quatre points en tête de Premier League.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_c2": {"src": "./images/ed06-c2-caire-musique.jpg", "alt": "Micro de scène solitaire sous un projecteur doré dans une grande salle de concert du Caire", "caption": "Le Syndicat égyptien des musiciens suspend Assala Nasri et convoque Jannat ce lundi 28 décembre après la résurgence d'un extrait télévisé de 2014.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_t2": {"src": "./images/ed06-t2-ghana-ia.jpg", "alt": "Agronome ghanéenne consultant son smartphone devant un pylône 4G dominant des cultures au lever du soleil", "caption": "Accra lie son futur Centre national d'IA à la migration 2G vers 4G en zone rurale, mais la ventilation exacte des 300 millions de dollars reste attendue.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_p3": {"src": "./images/ed06-p3-somalie.jpg", "alt": "Habitants de Mogadiscio consultant leurs téléphones devant une agence locale de transfert d'argent", "caption": "L'annonce sur Truth Social d'un futur décret américain inquiète en Somalie, où les transferts de la diaspora représentent près d'un quart du PIB.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_s3": {"src": "./images/ed06-s3-echecs-istanbul.jpg", "alt": "Grand maître d'échecs africain concentré devant son échiquier dans une grande salle de tournoi à Istanbul", "caption": "Bassem Amin, Bilel Bellahcene et quatre autres représentants africains défendent les couleurs du continent aux Mondiaux FIDE d'Istanbul.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_c3": {"src": "./images/ed06-c3-zambie-rap.jpg", "alt": "Infographie musicale illustrant les 18 titres de Chef 187 dans le Top 20 Apple Music Zambie", "caption": "Avec Win, Lose or Draw, Chef 187 signe un raz-de-marée sur Apple Music Zambie — un baromètre partiel dont les volumes bruts ne sont pas publiés.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed06_t3": {"src": "./images/ed06-t3-alger-fintech.jpg", "alt": "Infographie financière présentant la hausse de 20 à 50 millions de dinars du plafond du crowdfunding en Algérie", "caption": "La COSOB relève de 20 à 50 millions de dinars le plafond par projet sur 12 mois, tout en maintenant la limite d'un million de dinars par investisseur.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c1": {"src": "./images/ed05-c1-yaounde.jpg", "alt": "Abords silencieux et éclairés d'un stade de Yaoundé au crépuscule", "caption": "Devant le stade militaire de Ngoa-Ekellé à Yaoundé, la bousculade de samedi soir relance le débat sur la sécurité des grands rassemblements.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s1": {"src": "./images/ed05-s1-africains-europe.jpg", "alt": "Attaquant international africain célébrant un but sous les projecteurs d'un stade anglais lors du Boxing Day", "caption": "Nicolas Jackson (10e but en Premier League), Noah Sadiki et Noussair Mazraoui ont marqué de leur empreinte ce week-end de Boxing Day.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p1": {"src": "./images/ed05-p1-alger.jpg", "alt": "Table ronde diplomatique tripartite réunissant des délégations africaines à Alger", "caption": "À Alger, Ahmed Attaf, Ahmed Kogri et Bakary Yaou Sangaré ont rouvert un canal de dialogue sans annonce d'accord opérationnel.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c2": {"src": "./images/ed05-c2-nollywood.jpg", "alt": "Actrice et productrice nigériane visionnant un retour caméra sur un plateau de tournage à Lagos", "caption": "Mis en ligne gratuitement le 25 décembre sur Bimbo Ademoye TV, A Child Called Stay confirme la bascule directe de Nollywood sur YouTube.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t1": {"src": "./images/ed05-t1-mpesa-kenya.jpg", "alt": "Smartphone de paiement mobile posé à côté d'une rangée de cartes SIM et d'un poste d'analyse cyber à Nairobi", "caption": "L'enquête de la DCI kényane met en lumière la vulnérabilité des short codes d'entreprise et la responsabilité légale attachée à chaque carte SIM.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s2": {"src": "./images/ed05-s2-europe-clubs.jpg", "alt": "Vue panoramique d'un grand stade européen illuminé un soir d'hiver avant le coup d'envoi", "caption": "Course relancée en Angleterre avant Crystal Palace–Arsenal dimanche soir, trêves hivernales dominées par le FC Barcelone et le PSG.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p2": {"src": "./images/ed05-p2-libye.jpg", "alt": "Pupitre officiel face à la baie de Tripoli au crépuscule devant des caméras de presse", "caption": "À Tripoli, Abdelhamid Dbeibah oppose une fin de non-recevoir aux scénarios de partage du pouvoir sans élections face à l'Est.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t2": {"src": "./images/ed05-t2-burkina-ia.jpg", "alt": "Ingénieurs et chercheuses burkinabè collaborant autour de schémas de réseaux neuronaux à Ouagadougou", "caption": "Structurée en cinq équipes (VISION, COORDINATION, ALPHA, CORE, BETA), la task force burkinabè associe diaspora et programme ELITE-IT.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_s3": {"src": "./images/ed05-s3-derby-casa.jpg", "alt": "Duel nocturne entre joueurs en vert et en rouge dans un grand stade casablancais aux tribunes clairsemées", "caption": "Sur un penalty d'Ayoub El Amloud dans le temps additionnel, le Raja remporte le 141e derby devant des tribunes largement boycottées.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_p3": {"src": "./images/ed05-p3-benin.jpg", "alt": "Analystes budgétaires béninois examinant des tableaux de suivi financier dans un ministère moderne", "caption": "Transfert de gestion de personnels, suivi numérique des créances fournisseurs et dialogue budgétaire permanent dès janvier 2027.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_c3": {"src": "./images/ed05-c3-saqqarah.jpg", "alt": "Chantier archéologique de Saqqarah en Égypte révélant un sarcophage en granit rose près de la pyramide à degrés", "caption": "À 30 km au sud du Caire, les premières analyses relient cet ensemble funéraire au fils de Ramsès II et à la reine Isis-Néféret.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed05_t3": {"src": "./images/ed05-t3-sonatel-dakar.jpg", "alt": "Skyline moderne du Plateau à Dakar et pylône télécoms au coucher du soleil", "caption": "L'ARTP sanctionne la commercialisation sans autorisation d'un forfait 24 Go / 3 000 FCFA sur Max-It ; recours possible sous deux mois.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p1": {"src": "./images/ed04-p1-afrique2026.jpg", "alt": "Citoyens votant dans une enceinte institutionnelle africaine baignée de lumière dorée", "caption": "De Banjul à Rabat et Dakar, quinze pays africains ont illustré en 2026 une profonde recomposition institutionnelle et électorale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c1": {"src": "./images/ed04-c1-weloveya.jpg", "alt": "Scène en plein air du festival afro-urbain WeLovEya au crépuscule à Cotonou devant une foule équipée de bracelets lumineux", "caption": "À Cotonou, la 5e édition de WeLovEya conjugue têtes d'affiche internationales, bracelet RFID cashless et financement des EYA Centers.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s1": {"src": "./images/ed04-s1-zemmama.jpg", "alt": "Alpiniste marocaine en équipement polaire sur une crête enneigée d'Antarctique brandissant une théière berrad", "caption": "Du Kilimandjaro (août 2023) au mont Vinson (14 déc. 2026), Hind Zemmama a conclu son défi des « Sept Sommets » avec le berrad marocain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t1": {"src": "./images/ed04-t1-innovation.jpg", "alt": "Jeunes ingénieurs et chercheuses africains travaillant sur l'optique, la robotique et la télémétrie satellitaire en laboratoire", "caption": "IA open source en darija au Maroc, UniPod et spatial au Sénégal, académie d'ingénieurs au Burkina : la carte 2026 de l'innovation africaine.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p2": {"src": "./images/ed04-p2-zambie.jpg", "alt": "Bâtiment de l'Assemblée nationale de Zambie à Lusaka au lever du jour", "caption": "À Lusaka, la motion parlementaire sur la limitation des mandats ravive un vif débat institutionnel à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c2": {"src": "./images/ed04-c2-african1.jpg", "alt": "Studio de radiodiffusion africain moderne avec console de mixage et animateur préparant son conducteur", "caption": "Après le transfert des 52 % libyens voté au Caire le 21 décembre, Libreville retrouve le contrôle majoritaire de la radio historique lancée en 1981.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s2": {"src": "./images/ed04-s2-alahly.jpg", "alt": "Grand stade de football au Caire éclairé de nuit sous les projecteurs avant un match de coupe", "caption": "Le retrait d'Al Ahly expose les zones d'ombre d'une Supercoupe d'Égypte encore sans date, ni pays hôte confirmé, ni règlement financier.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t2": {"src": "./images/ed04-t2-burkina-ethiopie.jpg", "alt": "Ingénieurs mécaniques africains examinant une machine-outil à commande numérique CNC en atelier industriel", "caption": "Entre la SOPAMIB et Bejai Ethio Engineering, Ouagadougou et Addis-Abeba posent les bases d'un transfert technologique Sud-Sud.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_p3": {"src": "./images/ed04-p3-haiti.jpg", "alt": "Militaires ouest-africains en formation disciplinée sur le tarmac d'une base aérienne à l'aube devant un avion de transport", "caption": "Après neuf mois de préparation opérationnelle, les Forces armées ivoiriennes engagent leur premier déploiement hors du continent africain.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_c3": {"src": "./images/ed04-c3-soninke.jpg", "alt": "Jeunes délégués maliens et ouest-africains échangeant lors d'un congrès culturel à Bamako", "caption": "Réunie à Bamako les 26 et 27 décembre, la jeunesse soninké articule patrimoine du Wagadou et investissement productif de la diaspora.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_s3": {"src": "./images/ed04-s3-munyai.jpg", "alt": "Starting-blocks vides dans le virage d'une piste d'athlétisme à Pretoria au soleil couchant", "caption": "Disparu le 24 décembre à 28 ans, Clarence Munyai laisse un record national du 200 m toujours inégalé depuis 2018.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ed04_t3": {"src": "./images/ed04-t3-libye-cyber.jpg", "alt": "Centre d'opérations de cybersécurité télécoms avec écrans de surveillance réseau et baies serveurs", "caption": "La cyberattaque du 19 décembre contre les serveurs de la LTT a perturbé l'accès à plusieurs sites gouvernementaux libyens.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "tchad": {"src": "./images/ed03-tchad.jpg", "alt": "Pirogues en bois au crépuscule sur les rives et îlots marécageux du lac Tchad", "caption": "Bassin du lac Tchad : après l'attaque meurtrière de Ligui 3 (56 soldats tués selon le bilan officiel), civils et patrouilles restent exposés à une insurrection cyclique.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mounir": {"src": "./images/ed03-mounir.jpg", "alt": "Oud, tambour traditionnel et microphone vintage dans une maison nubienne donnant sur le Nil à Assouan", "caption": "De la Nubie d'Assouan jusqu'au Caire, Mohamed Mounir (« Al-Malik ») a inscrit sa culture d'origine au cœur de la chanson égyptienne.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "afrobasket": {"src": "./images/ed03-afrobasket.jpg", "alt": "Deux joueuses africaines de basketball disputant un tir sous le panier dans une salle comble", "caption": "Du 23 juillet au 1er août 2027, le Palais polyvalent des sports de Yaoundé accueillera la 28e édition de l'AfroBasket féminin.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "mali": {"src": "./images/ed03-mali.jpg", "alt": "Agents cadastraux à Bamako examinant un plan parcellaire numérique sur ordinateur à côté d'anciens registres fonciers", "caption": "Avec foncier.finances.ml, Bamako tente de numériser les titres fonciers dans la capitale et neuf cercles pour désengorger la justice.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "ouganda": {"src": "./images/ed02-ouganda.jpg", "alt": "Vue crépusculaire d'une avenue institutionnelle à Kampala, en Ouganda", "caption": "Kampala à la tombée du jour : la question de l'après-Yoweri Museveni relance les débats politiques à l'horizon 2031.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "patrimoine": {"src": "./images/ed02-culture.jpg", "alt": "Galerie d'art contemporain africain juxtaposant sculpture et mosaïque de zellige", "caption": "Entre création contemporaine et artisanat patrimonial, la culture africaine affirme ses récits de Marrakech à Dakar.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "athletisme": {"src": "./images/ed02-athletisme.jpg", "alt": "Athlète africaine franchissant la rivière du 3 000 m steeple en nocturne", "caption": "Sur le 3 000 m steeple comme sur les haies, les athlètes africains dominent le bilan 2026 de World Athletics.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "truecaller": {"src": "./images/ed02-truecaller.jpg", "alt": "Jeune professionnel consultant son smartphone au crépuscule à Lagos, au Nigeria", "caption": "À Lagos, la sécurisation des usages mobiles devient cruciale face à des dizaines de milliards d'appels indésirables.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "politique": {"src": "./images/ed01-politique.jpg", "alt": "Palais des congrès et drapeaux africains lors d'un sommet diplomatique en Afrique de l'Ouest", "caption": "D'Abuja à Abidjan, les capitales ouest-africaines redessinent un dialogue pragmatique autour de la Cédéao, de l'AES et de l'UEMOA.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "culture": {"src": "./images/ed01-culture.jpg", "alt": "Festival de musique afrobeats en plein air de nuit pendant le Detty December", "caption": "En décembre, concerts et méga-festivals transforment Lagos, Abidjan et Cotonou en capitales festives des diasporas.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "sports": {"src": "./images/ed01-sports.jpg", "alt": "Jeunes footballeurs africains célébrant un but dans un stade plein au coucher du soleil", "caption": "Portée par des comptes au vert et la vague U17, la CAF met le cap sur la CAN 2027 et le retour à la périodicité biennale.", "credit": "Illustration éditoriale · ÇabukÇabuk"}, "technologie": {"src": "./images/ed01-tech.jpg", "alt": "Équipe de jeunes fondateurs dans un hub technologique africain moderne", "caption": "Dans les hubs tech africains, le rebond de novembre (281 M$) s'accompagne d'une sélectivité accrue des investisseurs.", "credit": "Illustration éditoriale · ÇabukÇabuk"}};
 
     function renderEditorialArt(articleId, mode = "card") {
       const photo = ARTICLE_PHOTOS[articleId];
@@ -3531,6 +4574,128 @@
     }
 
     const DATA_SPOTLIGHTS = {
+      // Edition 06 spotlights
+      ed06_foot_feminin: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">CAN FÉMININE 2026 (MAROC)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Cameroun 3-0</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">1re édition à <strong>16 équipes</strong> : 1er titre des Lionnes face au Malawi à Rabat ; Algérie 3e aux tab face au Maroc (1-1).</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MONDIAL 2027 (BRÉSIL)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">4 + 2 nations</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Qualifiés directs : <strong>Cameroun, Malawi, Maroc, Algérie</strong>. En barrages intercontinentaux : Ghana et Afrique du Sud.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">MONDIAL U-17 (MAROC)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Nigéria 2-1</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">1er pays africain sacré (vs Japon) grâce à <strong>Awawu Bashiru</strong> et <strong>Oluebube Umejiaku</strong>.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">LDC FÉMININE CAF (ISMAÏLIA)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">AS FAR 3-1</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">3e titre (vs Mamelodi Sundowns, doublé d'<strong>Imane Touriss</strong> &amp; Hiba Youssifi), 1er club à conserver son trophée.</p>
+          </div>
+        </div>
+      `,
+      ed06_corne_afrique: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">SOUDAN · ÉTHIOPIE (ONU)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">&gt; 6 000 déplacés</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Gallabat-Metema fermé, ambassadeur rappelé, Addis-Abeba dément ; le <strong>Conseil de sécurité</strong> se réunit ce 28 déc.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">LE CAIRE · UA (28 DÉC.)</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Lignes rouges</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">L'Égypte avertit qu'une attaque externe contre le Soudan la vise directement ; <strong>Mahmoud Ali Youssouf</strong> appelle au calme.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">SOMALIE · TRANSFERTS US</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">3,134 Md$</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>24 % du PIB somalien</strong> en 2025 ; 5,3 M de personnes en insécurité alimentaire (IPC) ; aucun décret US encore publié.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">CÔTE D'IVOIRE · JUSTICE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">PDCI-RDA</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Direction suspendue en référé le 24 déc. ; le <strong>PPA-CI</strong> invoque la jurisprudence du 10 août 2018.</p>
+          </div>
+        </div>
+      `,
+      ed06_culture_bamako: () => `
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">15e RENCONTRES DE BAMAKO</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">25 / 49 femmes</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1">Thème <em>Refabulation(s)</em> (26 nov.–26 janv.), parité assumée par <strong>Armelle Dakouo</strong> et ouverture diasporique.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">ARCHIVES &amp; MÉMOIRE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">1re africaine</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><em>Returning Home</em> (Santu Mofokeng &amp; Paul Weinberg) et inédits de <strong>Malick Sidibé</strong> face aux images générées par IA.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">LE CAIRE · MUSIQUE</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">Audition 28 déc.</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Assala</strong> et <strong>Jannat</strong> suspendues par le Syndicat (loi 35/1978) après un extrait de 2014 ; les deux artistes démentent.</p>
+          </div>
+          <div class="p-4 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+            <div class="text-xs font-mono text-[var(--muted-foreground)]">ZAMBIE · APPLE MUSIC</div>
+            <div class="font-editorial text-2xl font-bold mt-1.5">18 / 20 titres</div>
+            <p class="text-xs text-[var(--muted-foreground)] mt-1"><strong>Chef 187</strong> occupe le Top 10 et place 27 pistes de <em>Win, Lose or Draw</em> dans le Top 40 (streams non publiés).</p>
+          </div>
+        </div>
+      `,
+      ed06_tech_souverainete: () => `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+          <div class="lg:col-span-7 overflow-x-auto">
+            <svg viewBox="0 0 490 210" class="w-full min-w-[320px] h-auto" role="img" aria-label="Repères tech et souveraineté numérique Édition 06">
+              <text x="0" y="16" fill="var(--muted-foreground)" font-size="12" font-family="monospace">GHANA · PÉNÉTRATION SMARTPHONES &amp; ALGÉRIE · CROWDFUNDING</text>
+
+              <text x="0" y="54" fill="var(--muted-foreground)" font-size="12">Ghana smartphones (2016)</text>
+              <rect x="195" y="40" width="88" height="20" rx="4" fill="var(--border)" />
+              <text x="292" y="54" fill="var(--foreground)" font-size="12" font-weight="600">27,5 %</text>
+
+              <text x="0" y="90" fill="var(--foreground)" font-size="12" font-weight="700">Ghana smartphones (juin 26)</text>
+              <rect x="195" y="76" width="230" height="20" rx="4" fill="var(--primary)" />
+              <text x="433" y="90" fill="var(--foreground)" font-size="12" font-weight="700">71,8 %</text>
+
+              <text x="0" y="136" fill="var(--muted-foreground)" font-size="12">Algérie plafond avant 2026</text>
+              <rect x="195" y="122" width="92" height="20" rx="4" fill="var(--chart-2)" opacity="0.7" />
+              <text x="296" y="136" fill="var(--foreground)" font-size="12" font-weight="600">20 M DA</text>
+
+              <text x="0" y="172" fill="var(--foreground)" font-size="12" font-weight="700">Algérie COSOB 26-02 (+150 %)</text>
+              <rect x="195" y="158" width="230" height="20" rx="4" fill="var(--chart-3)" />
+              <text x="433" y="172" fill="var(--foreground)" font-size="12" font-weight="700">50 M DA</text>
+
+              <text x="0" y="202" fill="var(--muted-foreground)" font-size="12">Sources : NewsGhana / DNE Africa · COSOB Algérie (JO n° 88)</text>
+            </svg>
+          </div>
+          <div class="lg:col-span-5 grid grid-cols-2 gap-3">
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">54gene · Biobanque</div>
+              <div class="font-editorial text-xl font-bold mt-1">~100 000 ADN</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Part Afrique &lt; 1 % mondial</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Ghana · IA &amp; 4G</div>
+              <div class="font-editorial text-xl font-bold mt-1">300 M$</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">2027–2028 · Ventilation floue</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Premier League</div>
+              <div class="font-editorial text-xl font-bold mt-1">38 vs 34 pts</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Arsenal tenu 1-1 à Palace</div>
+            </div>
+            <div class="p-3.5 rounded-lg border border-[var(--card-border)] bg-[var(--background)]">
+              <div class="text-xs text-[var(--muted-foreground)]">Échecs · Istanbul</div>
+              <div class="font-editorial text-xl font-bold mt-1">5 pays · 6 joueurs</div>
+              <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Rapides &amp; blitz FIDE</div>
+            </div>
+          </div>
+        </div>
+      `,
       // Edition 05 spotlights
       ed05_europe_clubs: () => `
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-4">
@@ -4146,11 +5311,11 @@
     const EDITION_ORDER = Object.keys(EDITIONS);
 
     let state = {
-      activeEditionId: "ed05",
-      activeArticleEditionId: "ed05",
+      activeEditionId: "ed06",
+      activeArticleEditionId: "ed06",
       activeSection: "all",
       activeArticleId: null,
-      activeChart: "ed05_europe_clubs",
+      activeChart: "ed06_foot_feminin",
       searchQuery: "",
       readerFontScale: 1.0
     };
@@ -4979,7 +6144,7 @@
     });
 
 
-    const PODCASTS = {"ed05": {"title": "Le Flash Audio — Édition n° 05 (27 déc. soir · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy (+0 %) · Habillage & jingles", "filename": "cabukcabuk-edition-05-2026-12-27.mp3", "duration": 87.96, "src": "./podcasts/cabukcabuk-edition-05-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Culture (3)", "time": 8.92}, {"id": "actu2", "label": "2. Sports (3)", "time": 26.5}, {"id": "actu3", "label": "3. Politique (3)", "time": 51.8}, {"id": "actu4", "label": "4. Tech (3)", "time": 65.91}]}, "ed04": {"title": "Le Flash Audio — Édition n° 04 (27 déc. · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-04-2026-12-27.mp3", "duration": 87.86, "src": "./podcasts/cabukcabuk-edition-04-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 9.39}, {"id": "actu2", "label": "2. Culture (3)", "time": 29.05}, {"id": "actu3", "label": "3. Sports (3)", "time": 46.21}, {"id": "actu4", "label": "4. Tech (3)", "time": 63.29}]}, "ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
+    const PODCASTS = {"ed06": {"title": "Le Flash Audio — Édition n° 06 (28 déc. mat. · 12 articles)", "subtitle": "4 rubriques · 1 min 26 · Voix HD Vivienne & Rémy (+0%) · Habillage & jingles", "filename": "cabukcabuk-edition-06-2026-12-28.mp3", "duration": 86.3, "src": "./podcasts/cabukcabuk-edition-06-2026-12-28.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 8.13}, {"id": "actu2", "label": "2. Sports (3)", "time": 27.63}, {"id": "actu3", "label": "3. Culture (3)", "time": 48.05}, {"id": "actu4", "label": "4. Tech (3)", "time": 64.76}]}, "ed05": {"title": "Le Flash Audio — Édition n° 05 (27 déc. soir · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy (+0 %) · Habillage & jingles", "filename": "cabukcabuk-edition-05-2026-12-27.mp3", "duration": 87.96, "src": "./podcasts/cabukcabuk-edition-05-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Culture (3)", "time": 8.92}, {"id": "actu2", "label": "2. Sports (3)", "time": 26.5}, {"id": "actu3", "label": "3. Politique (3)", "time": 51.8}, {"id": "actu4", "label": "4. Tech (3)", "time": 65.91}]}, "ed04": {"title": "Le Flash Audio — Édition n° 04 (27 déc. · 12 articles)", "subtitle": "4 rubriques · 1 min 27 · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-04-2026-12-27.mp3", "duration": 87.86, "src": "./podcasts/cabukcabuk-edition-04-2026-12-27.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Politique (3)", "time": 9.39}, {"id": "actu2", "label": "2. Culture (3)", "time": 29.05}, {"id": "actu3", "label": "3. Sports (3)", "time": 46.21}, {"id": "actu4", "label": "4. Tech (3)", "time": 63.29}]}, "ed03": {"title": "Le Flash Audio — Édition n° 03 (26 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-03-2026-12-26.mp3", "duration": 57.5, "src": "./podcasts/cabukcabuk-edition-03-2026-12-26.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Tchad", "time": 6.58}, {"id": "actu2", "label": "2. M. Mounir", "time": 18.17}, {"id": "actu3", "label": "3. AfroBasket", "time": 29.38}, {"id": "actu4", "label": "4. Mali Tech", "time": 42.09}]}, "ed02": {"title": "Le Flash Audio — Édition n° 02 (25 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-02-2026-12-25.mp3", "duration": 58.46, "src": "./podcasts/cabukcabuk-edition-02-2026-12-25.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Ouganda", "time": 9.14}, {"id": "actu2", "label": "2. Culture & Unesco", "time": 21.34}, {"id": "actu3", "label": "3. Athlétisme", "time": 31.44}, {"id": "actu4", "label": "4. Nigeria Tech", "time": 43.09}]}, "ed01": {"title": "Le Flash Audio — Édition n° 01 (24 déc.)", "subtitle": "4 actualités vérifiées · Voix HD Vivienne & Rémy · Habillage & jingles", "filename": "cabukcabuk-edition-01-2026-12-24.mp3", "duration": 57.89, "src": "./podcasts/cabukcabuk-edition-01-2026-12-24.mp3", "chapters": [{"id": "intro", "label": "Intro", "time": 1.4}, {"id": "actu1", "label": "1. Cédéao-AES", "time": 7.17}, {"id": "actu2", "label": "2. Detty Dec.", "time": 19.92}, {"id": "actu3", "label": "3. CAF 2026", "time": 30.49}, {"id": "actu4", "label": "4. Startups", "time": 41.78}]}};
 
     const podAudio = document.getElementById("pod-audio");
     const podPlayBtn = document.getElementById("pod-play-btn");
